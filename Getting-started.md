@@ -1,6 +1,6 @@
 ### How to install RSDMX in R
 
-The package installation requires to install the devtools package
+The package installation requires at least R 2.15 and installing the devtools package
 ```r
 install.packages("devtools")
 ```
