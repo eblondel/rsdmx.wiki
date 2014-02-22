@@ -1,0 +1,7 @@
+### [rsdmx 0.1] (https://github.com/opensdmx/rsdmx/issues?milestone=1&state=closed) - ONGOING
+
+* [#6](https://github.com/opensdmx/rsdmx/issues/6) SDMXDataSet as.data.frame function does not work with data having no NS prefix
+* [#5](https://github.com/opensdmx/rsdmx/issues/5) Make SDMXType aligned with SDMX format types 
+* [#4](https://github.com/opensdmx/rsdmx/issues/4) Fix VERSION.SDMXSchema when multiple SDMX namespaces
+* [#3](https://github.com/opensdmx/rsdmx/issues/3) Improve performance of as.data.frame method for SDMX datasets
+* [#1](https://github.com/opensdmx/rsdmx/issues/1) Request for examples with OECD data
