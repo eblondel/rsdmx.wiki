@@ -25,7 +25,8 @@ stats <- as.data.frame(dataset)
 ```
 * Example 2: Read data from [OECD StatExtracts portal](http://stats.oecd.org)
 ```
-sdmx <- readSDMX("http://stats.oecd.org/restsdmx/sdmx.ashx/GetData/MIG/TOT.B11.TOT.AUS+AUT+BEL+CAN+CHL+CZE+DNK+EST+FIN+FRA+DEU+GRC+HUN+ISL+IRL+ISR+ITA+JPN+KOR+LUX+MEX+NLD+NZL+NOR+POL+PRT+SVK+SVN+ESP+SWE+CHE+TUR+GBR+USA/OECD?startTime=2000&endTime=2011")
+dataURL <- "http://stats.oecd.org/restsdmx/sdmx.ashx/GetData/MIG/TOT../OECD?startTime=2000&endTime=2011"
+sdmx <- readSDMX(dataURL)
 stats <- as.data.frame(sdmx)
 head(stats)
 ```
