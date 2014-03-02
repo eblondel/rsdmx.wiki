@@ -38,3 +38,27 @@ Check the [Change History] (https://github.com/opensdmx/rsdmx/wiki/Change-Histor
 
 #### Issue reporting
 Issues can be reported at https://github.com/opensdmx/rsdmx/issues
+
+### Unit tests
+* Each new feature should be accompanied with unit tests, by using the ```testthat``` R package.
+* For each R-script file named ```script.R```, a correspond test file should be created in ```inst/tests``` directory, using the writing convention ```test_<script>.R```
+* The ```test_<script>.R``` should have the following structure:
+```{r, echo = FALSE, message = FALSE}
+require(rsdmx, quietly = TRUE) #load the RFigisGeo package
+require(testthat) # load the testthat package
+context("script") # create a unit test context for the given script file
+
+#unit test 1
+test_that("Test1",{
+   ...
+})
+
+#unit test 2
+test_that("Test2",{
+   ...
+})
+```
+
+### Build tests
+* After any modification of the source code (bug fix, enhancement, added feature), a package build should be tested using the command ```R CMD check rsdmx``` (requires installation of an R instance and RTools). Such program will run a set of check operations required for a proper package build, including the unit tests.
+* It is also recommended to test the package installation in two ways (1) using the command ```R CMD INSTALL rsdmx```, and (2) using ```install_github``` function from ```devtools``` package. Since this requires to have yet pushed commits, this can be done on a clone of the master repository. This second build test is required to ensure users will be able to successfully install the package from Github.
