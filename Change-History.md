@@ -1,5 +1,6 @@
 ### [rsdmx 0.1] (https://github.com/opensdmx/rsdmx/issues?milestone=1&state=closed) - ONGOING
 
+* [#7] (https://github.com/opensdmx/rsdmx/issues/7) Set-up a R Unit testing approach
 * [#6](https://github.com/opensdmx/rsdmx/issues/6) SDMXDataSet as.data.frame function does not work with data having no NS prefix
 * [#5](https://github.com/opensdmx/rsdmx/issues/5) Make SDMXType aligned with SDMX format types 
 * [#4](https://github.com/opensdmx/rsdmx/issues/4) Fix VERSION.SDMXSchema when multiple SDMX namespaces
