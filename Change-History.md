@@ -5,4 +5,5 @@
 * [#5](https://github.com/opensdmx/rsdmx/issues/5) Make SDMXType aligned with SDMX format types 
 * [#4](https://github.com/opensdmx/rsdmx/issues/4) Fix VERSION.SDMXSchema when multiple SDMX namespaces
 * [#3](https://github.com/opensdmx/rsdmx/issues/3) Improve performance of as.data.frame method for SDMX datasets
+* [#2](https://github.com/opensdmx/rsdmx/issues/2) Model/Parse the SDMX-ML HeaderType with a S4 class
 * [#1](https://github.com/opensdmx/rsdmx/issues/1) Request for examples with OECD data
