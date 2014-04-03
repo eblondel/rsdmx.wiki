@@ -1,4 +1,8 @@
-### [rsdmx 0.1] (https://github.com/opensdmx/rsdmx/issues?milestone=1&state=closed) - ONGOING
+### [rsdmx 0.2] (https://github.com/opensdmx/rsdmx/issues?milestone=1&state=closed) - ONGOING
+
+_No activity yet_
+
+### [rsdmx 0.1] (https://github.com/opensdmx/rsdmx/issues?milestone=1&state=closed)
 
 * [#7] (https://github.com/opensdmx/rsdmx/issues/7) Set-up a R Unit testing approach
 * [#6](https://github.com/opensdmx/rsdmx/issues/6) SDMXDataSet as.data.frame function does not work with data having no NS prefix
