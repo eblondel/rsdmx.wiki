@@ -1,6 +1,6 @@
 Welcome to the rsdmx wiki!
 
-RSDMX is a package to parse/read SDMX data in R. The package is for now at its earlier stages and the aim is to make it evolving in the future. It will provide classes and methods to read SDMX data in R common objects such as.data.frame.
+RSDMX is a package to parse/read SDMX data in R. The package is for now at its earlier stages and the aim is to make it evolving in the future. It will provide classes and methods to read SDMX data in R base objects such as.data.frame.
 
 ### User guide
 #### How to install RSDMX in R
@@ -62,3 +62,11 @@ test_that("Test2",{
 ### Build tests
 * After any modification of the source code (bug fix, enhancement, added feature), a package build should be tested using the command ```R CMD check rsdmx``` (requires installation of an R instance and RTools). Such program will run a set of check operations required for a proper package build, including the unit tests.
 * It is also recommended to test the package installation in two ways (1) using the command ```R CMD INSTALL rsdmx```, and (2) using ```install_github``` function from ```devtools``` package. Since this requires to have yet pushed commits, this can be done on a clone of the master repository. This second build test is required to ensure users will be able to successfully install the package from Github.
+
+### Credits
+
+Did you use ``rsdmx`` in your work?
+
+We would be very grateful if you can add a citation in your published work. By citing ``rsdmx``, beyond acknowledging the work, you contribute to make it more visible and guarantee its growing and sustainability. For this, you can get the preferred citation running the R command ``citation("rsdmx")``
+
+Don't forget to [star](https://github.com/opensdmx/rsdmx/star) the project!
