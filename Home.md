@@ -60,8 +60,14 @@ test_that("Test2",{
 ```
 
 ### Build tests
-* After any modification of the source code (bug fix, enhancement, added feature), a package build should be tested using the command ```R CMD check rsdmx``` (requires installation of an R instance and RTools). Such program will run a set of check operations required for a proper package build, including the unit tests.
-* It is also recommended to test the package installation in two ways (1) using the command ```R CMD INSTALL rsdmx```, and (2) using ```install_github``` function from ```devtools``` package. Since this requires to have yet pushed commits, this can be done on a clone of the master repository. This second build test is required to ensure users will be able to successfully install the package from Github.
+* After any modification of the source code (bug fix, enhancement, added feature), a package build should be tested by the developer using the command ```R CMD check rsdmx``` (requires installation of an R instance and RTools). Such program will run a set of check operations required for a proper package build, including the unit tests.
+* In order to guarantee a proper R package build, the R CMD check will be performed automatically after each commit, through Travis Continuous Integration (see [https://travis-ci.org/opensdmx/rsdmx](https://travis-ci.org/opensdmx/rsdmx)). This second build test is required to ensure users will be able to successfully install the package from Github.
+
+The build status is reported here below:
+
+branch | build status
+-------|-------------
+master | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=master)](https://travis-ci.org/opensdmx/rsdmx.svg?branch=master)
 
 ### Credits
 
