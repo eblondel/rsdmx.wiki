@@ -1,13 +1,13 @@
 ### [rsdmx 0.2] (https://github.com/opensdmx/rsdmx/issues?milestone=1&state=closed) - ONGOING
 
-_No activity yet_
+* [#8] (https://github.com/opensdmx/rsdmx/issues/8) Make available R documentation
 
 ### [rsdmx 0.1] (https://github.com/opensdmx/rsdmx/issues?milestone=1&state=closed)
 
-* [#7] (https://github.com/opensdmx/rsdmx/issues/7) Set-up a R Unit testing approach
-* [#6](https://github.com/opensdmx/rsdmx/issues/6) SDMXDataSet as.data.frame function does not work with data having no NS prefix
-* [#5](https://github.com/opensdmx/rsdmx/issues/5) Make SDMXType aligned with SDMX format types 
-* [#4](https://github.com/opensdmx/rsdmx/issues/4) Fix VERSION.SDMXSchema when multiple SDMX namespaces
-* [#3](https://github.com/opensdmx/rsdmx/issues/3) Improve performance of as.data.frame method for SDMX datasets
+* [#7] (https://github.com/opensdmx/rsdmx/issues/7) Set-up a R Unit testing approach with ``testthat``
+* [#6](https://github.com/opensdmx/rsdmx/issues/6) ``SDMXDataSet`` ``as.data.frame`` function does not work with data having no NS prefix
+* [#5](https://github.com/opensdmx/rsdmx/issues/5) Make ``SDMXType`` aligned with SDMX format types 
+* [#4](https://github.com/opensdmx/rsdmx/issues/4) Fix ``VERSION.SDMXSchema`` when multiple SDMX namespaces
+* [#3](https://github.com/opensdmx/rsdmx/issues/3) Improve performance of ``as.data.frame`` method for SDMX datasets
 * [#2](https://github.com/opensdmx/rsdmx/issues/2) Model/Parse the SDMX-ML HeaderType with a S4 class
 * [#1](https://github.com/opensdmx/rsdmx/issues/1) Request for examples with OECD data
