@@ -1,5 +1,7 @@
 ### [rsdmx 0.2] (https://github.com/opensdmx/rsdmx/issues?milestone=1&state=closed) - ONGOING
 
+* [#12] (https://github.com/opensdmx/rsdmx/issues/12) Fix ``version.SDMXSchema`` parser function
+* [#11] (https://github.com/opensdmx/rsdmx/issues/11) Fix ``type.SDMXType`` parser function
 * [#8] (https://github.com/opensdmx/rsdmx/issues/8) Make available R documentation
 
 ### [rsdmx 0.1] (https://github.com/opensdmx/rsdmx/issues?milestone=1&state=closed)
