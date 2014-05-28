@@ -1,5 +1,6 @@
 ### [rsdmx 0.2] (https://github.com/opensdmx/rsdmx/issues?milestone=1&state=closed) - ONGOING
 
+* [#13] (https://github.com/opensdmx/rsdmx/issues/13) Support series without observations (absence data)
 * [#12] (https://github.com/opensdmx/rsdmx/issues/12) Fix ``version.SDMXSchema`` parser function
 * [#11] (https://github.com/opensdmx/rsdmx/issues/11) Fix ``type.SDMXType`` parser function
 * [#10] (https://github.com/opensdmx/rsdmx/issues/10) Implement SDMX ``ComplexData`` parser
