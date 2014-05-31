@@ -1,4 +1,8 @@
-### [rsdmx 0.2] (https://github.com/opensdmx/rsdmx/issues?milestone=1&state=closed) - ONGOING
+### [rsdmx 0.3] (https://github.com/opensdmx/rsdmx/issues?milestone=3&state=closed) - ONGOING
+
+_No activity yet_
+
+### [rsdmx 0.2] (https://github.com/opensdmx/rsdmx/issues?milestone=2&state=closed)
 
 * [#13] (https://github.com/opensdmx/rsdmx/issues/13) Support series without observations (absence data)
 * [#12] (https://github.com/opensdmx/rsdmx/issues/12) Fix ``version.SDMXSchema`` parser function
