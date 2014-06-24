@@ -1,8 +1,24 @@
 Welcome to the rsdmx wiki!
 
-RSDMX is a package to parse/read SDMX data in R. The package is for now at its earlier stages and the aim is to make it evolving in the future. It will provide classes and methods to read SDMX data in R base objects such as.data.frame.
+[rsdmx](https://github.com/opensdmx/rsdmx) is a package to read SDMX-ML data in R. The package is for now at its earlier stages and the aim is to make it evolving in the future. It will provide classes and methods to read SDMX data in R base objects such as.data.frame.
 
+**Table of contents**
+
+[**1. User guide**](#user_guide)<br/>
+[1.1 Install rsdmx](#install_guide)<br/>
+[1.2 Read SDMX-ML datasets](#read_datasets)<br/>
+[1.3 R documentation](#R_doc)<br/>
+[**2. Package developments**](#package_developments)<br/>
+[2.1 Development status](#package_status)<br/>
+[2.2 Issue reporting](#package_issues)<br/>
+[2.3 Unit tests](#package_unit_tests)<br/>
+[2.4 Build tests](#package_build_tests)<br/>
+[**3. Credits**](#package_credits)<br/>
+
+<a name="user_guide"/>
 ### User guide
+
+<a name="install_rsdmx"/>
 #### How to install RSDMX in R
 
 The package installation requires at least R 2.15 and installing the devtools package
@@ -15,6 +31,7 @@ require("devtools")
 install_github("rsdmx", "opensdmx")
 ```
 
+<a name="read_datasets"/>
 #### Read SDMX datasets
 
 * Example 1: Read data from [FAO data portal](http://data.fao.org/sdmx/index.html) (OpenSDMX)
@@ -30,16 +47,24 @@ sdmx <- readSDMX(dataURL)
 stats <- as.data.frame(sdmx)
 head(stats)
 ```
+<a name="R_doc"/>
+#### R package documentation
 
-### Developer guide
+The package embedds R documentation accessible from the R console (e.g. doing ``?readSDMX``), or as PDF documentation available, once installed, in the package directory.
 
+<a name="package_developments"/>
+### Package development & status
+
+<a name="package_status"/>
 #### Development status
 Check the [Change History] (https://github.com/opensdmx/rsdmx/wiki/Change-History) which provides a list of fixes and improvements by milestone
 
+<a name="package_issues"/>
 #### Issue reporting
 Issues can be reported at https://github.com/opensdmx/rsdmx/issues
 
-### Unit tests
+<a name="package_unit_tests"/>
+#### Unit tests
 * Each new feature should be accompanied with unit tests, by using the ```testthat``` R package.
 * For each R-script file named ```script.R```, a correspond test file should be created in ```inst/tests``` directory, using the writing convention ```test_<script>.R```
 * The ```test_<script>.R``` should have the following structure:
@@ -58,8 +83,8 @@ test_that("Test2",{
    ...
 })
 ```
-
-### Build tests
+<a name="package_build_tests"/>
+#### Build tests
 * After any modification of the source code (bug fix, enhancement, added feature), a package build should be tested by the developer using the command ```R CMD check rsdmx``` (requires installation of an R instance and RTools). Such program will run a set of check operations required for a proper package build, including the unit tests.
 * In order to guarantee a proper R package build, the R CMD check will be performed automatically after each commit, through Travis Continuous Integration (see [https://travis-ci.org/opensdmx/rsdmx](https://travis-ci.org/opensdmx/rsdmx)). This second build test is required to ensure users will be able to successfully install the package from Github.
 
@@ -71,10 +96,12 @@ master | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=master
 0.2 | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.2)](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.2)
 0.1 | -
 
-### Credits
+<a name="package_credits"/>
+#### Credits
 
 Did you use ``rsdmx`` in your work?
 
 We would be very grateful if you can add a citation in your published work. By citing ``rsdmx``, beyond acknowledging the work, you contribute to make it more visible and guarantee its growing and sustainability. For this, you can get the preferred citation running the R command ``citation("rsdmx")``
 
 Don't forget to [star](https://github.com/opensdmx/rsdmx/star) the project!
+
