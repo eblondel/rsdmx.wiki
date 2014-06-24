@@ -16,10 +16,11 @@ Welcome to the rsdmx wiki!
 [**3. Credits**](#package_credits)<br/>
 
 <a name="user_guide"/>
-### User guide
+### 1. User guide
+***
 
 <a name="install_rsdmx"/>
-#### How to install RSDMX in R
+#### 1.1 How to install RSDMX in R
 
 The package installation requires at least R 2.15 and installing the devtools package
 ```
@@ -32,7 +33,7 @@ install_github("rsdmx", "opensdmx")
 ```
 
 <a name="read_datasets"/>
-#### Read SDMX datasets
+#### 1.2 Read SDMX datasets
 
 * Example 1: Read data from [FAO data portal](http://data.fao.org/sdmx/index.html) (OpenSDMX)
 ```
@@ -48,23 +49,24 @@ stats <- as.data.frame(sdmx)
 head(stats)
 ```
 <a name="R_doc"/>
-#### R package documentation
+#### 1.3 R package documentation
 
 The package embedds R documentation accessible from the R console (e.g. doing ``?readSDMX``), or as PDF documentation available, once installed, in the package directory.
 
 <a name="package_developments"/>
-### Package development & status
+### 2. Package development & status
+***
 
 <a name="package_status"/>
-#### Development status
+#### 2.1 Development status
 Check the [Change History] (https://github.com/opensdmx/rsdmx/wiki/Change-History) which provides a list of fixes and improvements by milestone
 
 <a name="package_issues"/>
-#### Issue reporting
+#### 2.2 Issue reporting
 Issues can be reported at https://github.com/opensdmx/rsdmx/issues
 
 <a name="package_unit_tests"/>
-#### Unit tests
+#### 2.3 Unit tests
 * Each new feature should be accompanied with unit tests, by using the ```testthat``` R package.
 * For each R-script file named ```script.R```, a correspond test file should be created in ```inst/tests``` directory, using the writing convention ```test_<script>.R```
 * The ```test_<script>.R``` should have the following structure:
@@ -84,7 +86,7 @@ test_that("Test2",{
 })
 ```
 <a name="package_build_tests"/>
-#### Build tests
+#### 2.4 Build tests
 * After any modification of the source code (bug fix, enhancement, added feature), a package build should be tested by the developer using the command ```R CMD check rsdmx``` (requires installation of an R instance and RTools). Such program will run a set of check operations required for a proper package build, including the unit tests.
 * In order to guarantee a proper R package build, the R CMD check will be performed automatically after each commit, through Travis Continuous Integration (see [https://travis-ci.org/opensdmx/rsdmx](https://travis-ci.org/opensdmx/rsdmx)). This second build test is required to ensure users will be able to successfully install the package from Github.
 
@@ -97,7 +99,7 @@ master | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=master
 0.1 | -
 
 <a name="package_credits"/>
-#### Credits
+#### 3. Credits
 
 Did you use ``rsdmx`` in your work?
 
