@@ -100,6 +100,7 @@ master | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=master
 
 <a name="package_credits"/>
 #### 3. Credits
+***
 
 Did you use ``rsdmx`` in your work?
 
