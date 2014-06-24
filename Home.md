@@ -53,6 +53,8 @@ head(stats)
 
 The package embedds R documentation accessible from the R console (e.g. doing ``?readSDMX``), or as PDF documentation available, once installed, in the package directory.
 
+The R documentation can also accessed online [here](http://www.rdocumentation.org/packages/rsdmx/) (thanks to [rdocumentation.org](http://www.rdocumentation.org))
+
 <a name="package_developments"/>
 ### 2. Package development & status
 ***
