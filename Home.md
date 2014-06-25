@@ -14,6 +14,7 @@ Welcome to the rsdmx wiki!
 [2.3 Unit tests](#package_unit_tests)<br/>
 [2.4 Build tests](#package_build_tests)<br/>
 [**3. Credits**](#package_credits)<br/>
+[**3. Fundings**](#package_development_funding)<br/>
 
 <a name="user_guide"/>
 ### 1. User guide
@@ -109,4 +110,13 @@ Did you use ``rsdmx`` in your work?
 We would be very grateful if you can add a citation in your published work. By citing ``rsdmx``, beyond acknowledging the work, you contribute to make it more visible and guarantee its growing and sustainability. For this, you can get the preferred citation running the R command ``citation("rsdmx")``
 
 Don't forget to [star](https://github.com/opensdmx/rsdmx/star) the project!
+
+<a name="package_development_funding"/>
+#### 4. Fundings
+
+The [rsdmx](https://github.com/opensdmx/rsdmx) is borned from a volunteer development initiative to facilitate accessing and analyzing SDMX-ML data in R. At this stage, the project offers some functionalities to reach this objective.
+
+Currently, the project is seeking for funding opportunities in order to make the package growing with **new functionalities**, **improvements**, guarantee a **quality maintenance** of the R package and users support, hence ensuring the sustainability of the [rsdmx](https://github.com/opensdmx/rsdmx) project.
+
+
 
