@@ -113,6 +113,7 @@ Don't forget to [star](https://github.com/opensdmx/rsdmx/star) the project!
 
 <a name="package_development_funding"/>
 #### 4. Fundings
+***
 
 The [rsdmx](https://github.com/opensdmx/rsdmx) is borned from a volunteer development initiative to facilitate accessing and analyzing SDMX-ML data in R. At this stage, the project offers some functionalities to reach this objective.
 
