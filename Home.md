@@ -107,7 +107,7 @@ master | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=master
 
 Did you use ``rsdmx`` in your work?
 
-We would be very grateful if you can add a citation in your published work. By citing ``rsdmx``, beyond acknowledging the work, you contribute to make it more visible and guarantee its growing and sustainability. For this, you can get the preferred citation running the R command ``citation("rsdmx")``
+We would be very grateful if you can add a citation in your published work. By citing ``rsdmx``, beyond acknowledging the work, you contribute to make it more visible and guarantee its growing and sustainability. For this, please use the DOI [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.10935.png)](http://dx.doi.org/10.5281/zenodo.10935)
 
 Don't forget to [star](https://github.com/opensdmx/rsdmx/star) the project!
 
