@@ -70,8 +70,8 @@ Check the [Change History] (https://github.com/opensdmx/rsdmx/wiki/Change-Histor
 
 Here some guidelines how to contribute to the package:
 * the first step is to create an issue, and describe the bug/enhancement/new feature, in order to discuss/exchange around the new requirement (let's use the issues as the place for exchanging, like a mailing list)
-* create a branch on your fork with reference to the issue. A branch for an improvement can be named like that: <branch>-<issueNb>-<shortdescription> e.g. ``master-18-readsdmx-httpheader``
-* commit/push to your branch after having a successfull ``R CMD check``, and reference each commit in this way: <branch> #<issuenb> <message> e.g. ``master #issuenb my commit``. By adding the issue number, it will be added to the github issue previously created. Indicating the branch is very useful, especially when we want to handle a fix in a previous version.
+* create a branch on your fork with reference to the issue. A branch for an improvement can be named like that: ``branch-issueNb-shortdescription`` e.g. ``master-18-readsdmx-httpheader``
+* commit/push to your branch after having a successfull ``R CMD check``, and reference each commit in this way: ``branch #issuenb message`` e.g. ``master #issuenb my commit``. By adding the issue number, it will be added to the github issue previously created. Indicating the branch is very useful, especially when we want to handle a fix in a previous version.
 * once you commited all the work, with a successfull package building made with ``R CMD check``, you can do a pull request
 
 <a name="package_issues"/>
