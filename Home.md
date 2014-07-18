@@ -10,7 +10,7 @@ Welcome to the rsdmx wiki!
 [1.3 R documentation](#R_doc)<br/>
 [**2. Package developments**](#package_developments)<br/>
 [2.1 Development status](#package_status)<br/>
-[2.2 How to contribute(#package_contributions)<br/>
+[2.2 How to contribute](#package_contributions)<br/>
 [2.3 Issue reporting](#package_issues)<br/>
 [2.4 Unit tests](#package_unit_tests)<br/>
 [2.5 Build tests](#package_build_tests)<br/>
