@@ -1,6 +1,6 @@
 ### [rsdmx 0.3] (https://github.com/opensdmx/rsdmx/issues?milestone=3&state=closed) - ONGOING
 
-* [#18] (https://github.com/opensdmx/rsdmx/issues/18) Add package CURL user-agent (required to communicate with some SDMX web-services like Eurostat)
+* [#18] (https://github.com/opensdmx/rsdmx/issues/18) Add package CURL user-agent for SDMX web-service communication
 * [#14] (https://github.com/opensdmx/rsdmx/pull/14) Add tests for Eurostat data
 
 ### [rsdmx 0.2] (https://github.com/opensdmx/rsdmx/issues?milestone=2&state=closed)
