@@ -50,6 +50,13 @@ sdmx <- readSDMX(dataURL)
 stats <- as.data.frame(sdmx)
 head(stats)
 ```
+* Example 3: Read data from [EUROSTAT portal](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1)
+```
+dataURL <- "http://ec.europa.eu/eurostat/SDMX/diss-web/rest/data/cdh_e_fos/..PC.FOS1.BE/?startperiod=2005&endPeriod=2011 "
+sdmx <- readSDMX(dataURL)
+stats <- as.data.frame(sdmx)
+head(stats)
+```
 <a name="R_doc"/>
 #### 1.3 R package documentation
 
