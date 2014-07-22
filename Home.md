@@ -10,10 +10,12 @@ Welcome to the rsdmx wiki!
 [3.1 Install rsdmx](#install_guide)<br/>
 [3.2 Read SDMX-ML datasets](#read_datasets)<br/>
 [3.3 R documentation](#R_doc)<br/>
+[3.4 User mailing list](#mailinglist_user)<br/>
 [**4. Developer guide**](#developer_guide)<br/>
 [4.1 How to contribute](#package_contributions)<br/>
 [4.2 Unit tests](#package_unit_tests)<br/>
 [4.3 Build tests](#package_build_tests)<br/>
+[4.4 Developers mailing list](#mailinglist_dev)<br/>
 [**5. Issue reporting**](#package_issues)<br/>
 [**6. Credits**](#package_credits)<br/>
 [**7. Fundings**](#package_development_funding)<br/>
@@ -83,6 +85,15 @@ The package embedds R documentation accessible from the R console (e.g. doing ``
 
 The R documentation can also accessed online [here](http://www.rdocumentation.org/packages/rsdmx/) (thanks to [rdocumentation.org](http://www.rdocumentation.org))
 
+<a name="mailinglist_user"/>
+#### 3.4 User mailing list]
+
+A google group / mailing list is available for users here: [https://groups.google.com/forum/#!forum/rsdmx](https://groups.google.com/forum/#!forum/rsdmx)
+
+You can subscribe directly in the google group, or by email: [rsdmx+subscribe@googlegroups.com](rsdmx+subscribe@googlegroups.com)
+To send a post, use: [rsdmx@googlegroups.com](rsdmx@googlegroups.com)
+To unsubscribe, send an email to: [rsdmx+unsubscribe@googlegroups.com](rsdmx+unsubscribe@googlegroups.com)
+
 <a name="developer_guide"/>
 ### 4. Developer guide
 ***
@@ -128,6 +139,16 @@ branch | build status
 master | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=master)](https://travis-ci.org/opensdmx/rsdmx.svg?branch=master)
 0.2 | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.2)](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.2)
 0.1 | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.1)](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.1)
+
+<a name="mailinglist_dev"/>
+#### 4.4 Developers mailing list]
+
+A google group / mailing list is available for discussing developments here: [https://groups.google.com/forum/#!forum/rsdmx-dev](https://groups.google.com/forum/#!forum/rsdmx)
+
+You can subscribe directly in the google group, or by email: [rsdmx-dev+subscribe@googlegroups.com](rsdmx-dev+subscribe@googlegroups.com)
+To send a post, use: [rsdmx-dev@googlegroups.com](rsdmx-dev@googlegroups.com)
+To unsubscribe, send an email to: [rsdmx-dev+unsubscribe@googlegroups.com](rsdmx-dev+unsubscribe@googlegroups.com)
+
 
 <a name="package_issues"/>
 ### 5. Issue reporting
