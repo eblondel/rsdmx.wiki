@@ -4,7 +4,7 @@ Welcome to the rsdmx wiki!
 
 **Table of contents**
 
-[**1. Overview & Vision**](#package_overview")<br/>
+[**1. Overview & Vision**](#package_overview)<br/>
 [**2. Package status**](#package_status)<br/>
 [**3. User guide**](#user_guide)<br/>
 [3.1 Install rsdmx](#install_guide)<br/>
