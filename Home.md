@@ -31,11 +31,13 @@ However, reading SDMX-ML is one thing, but discovering and accessing SDMX data f
 <a name="package_status"/>
 ### 2. Development status
 ***
-The package until now gave a focus on SDMX ``datasets``, but intends to be extended to other SDMX objects like ``codelists`` and ``data structures``. It has been successfully tested on both SDMX 2.0 (generic and compact data) and 2.1 (generic data).
+The package until now gave a focus on SDMX ``data``, but intends to be extended to other SDMX objects like ``codelists`` and ``data structures``. It has been successfully tested on both SDMX 2.0 (``GenericData`` and ``CompactData`` types) and 2.1 (``GenericData``).
 
-Tests were performed essentially using data from FAO, OECD and EUROSTAT.
+A first support for ``MessageGroup`` type was enabled in order to read data from [OECD](http://stats.oecd.org).
 
-Check the [Change History] (https://github.com/opensdmx/rsdmx/wiki/Change-History) which provides a list of fixes and improvements by milestone
+Tests were performed essentially using data from [FAO](http://data.fao.org/sdmx/index.html), [OECD](http://stats.oecd.org) and [EUROSTAT](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1).
+
+Check the [Change History] (https://github.com/opensdmx/rsdmx/wiki/Change-History) which provides a list of fixes and improvements by milestone.
 
 
 <a name="user_guide"/>
@@ -56,9 +58,9 @@ install_github("rsdmx", "opensdmx")
 ```
 
 <a name="read_datasets"/>
-#### 3.2 Read SDMX datasets
+#### 3.2 Read SDMX data
 
-* Example 1: Read data from [FAO data portal](http://data.fao.org/sdmx/index.html) (OpenSDMX)
+* Example 1: Read data from [FAO data portal](http://data.fao.org/sdmx/index.html)
 ```
 myUrl <- "http://data.fao.org/sdmx/repository/data/CROP_PRODUCTION/.156.5312../FAO?startPeriod=2008&endPeriod=2008"
 dataset <- readSDMX(myUrl)
@@ -102,9 +104,10 @@ To unsubscribe, send an email to: [rsdmx+unsubscribe@googlegroups.com](rsdmx+uns
 #### 4.1 How to contribute
 
 Here some guidelines how to contribute to the package:
-* the first step is to create an issue, and describe the bug/enhancement/new feature, in order to discuss/exchange around the new requirement. Let's use the issues as the place for exchanging. (A mailing list can be created later for this)
-* create a branch on your fork with reference to the issue. A branch for an improvement can be named like that: ``branch-issueNb-shortdescription`` e.g. ``master-18-readsdmx-httpheader``
-* commit/push to your branch after having a successfull ``R CMD check``, and reference each commit in this way: ``branch #issuenb message`` e.g. ``master #issuenb my commit``. By adding the issue number, it will be added to the github issue previously created. Indicating the branch is very useful, especially when we want to handle a fix in a previous version.
+* the first step is to write a post on the dev mailing list to discuss the enhancement and the how-to
+* create an issue, and describe the bug/enhancement/new feature, in order to discuss/exchange around the new requirement
+* create a branch on your fork with reference to the issue. A branch for an improvement can be named like that: ``branch-issueNb-shortdescription`` e.g. ``master-18-readsdmx-httpheader`.
+* commit/push to your branch after having a successfull ``R CMD check``, and reference each commit in this way: ``branch #issuenb message`` e.g. ``master #issuenb my commit``. By adding the issue number, it will be added to the github issue previously created. Indicating the branch is very useful, especially when we want to handle a fix in a previous version (backport)
 * once you commited all the work, with a successfull package building made with ``R CMD check``, you can do a pull request
 
 <a name="package_unit_tests"/>
@@ -173,6 +176,4 @@ Don't forget to [star](https://github.com/opensdmx/rsdmx/star) the project!
 The [rsdmx](https://github.com/opensdmx/rsdmx) package is borned from a volunteer development initiative to facilitate accessing and analyzing SDMX-ML data in R. At this stage, the project offers some functionalities to reach this objective.
 
 Currently, the project is seeking for funding opportunities in order to make the package growing with **new functionalities**, **improvements**, guarantee a **quality maintenance** of the R package and users support, hence ensuring the sustainability of the [rsdmx](https://github.com/opensdmx/rsdmx) project.
-
-
 
