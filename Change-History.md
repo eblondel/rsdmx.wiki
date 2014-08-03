@@ -1,5 +1,6 @@
 ### [rsdmx 0.3] (https://github.com/opensdmx/rsdmx/issues?milestone=3&state=closed) - ONGOING
 
+* [#24] (https://github.com/opensdmx/rsdmx/issues/24) Make reusable code to get namespaces
 * [#18] (https://github.com/opensdmx/rsdmx/issues/18) Add package CURL user-agent for SDMX web-service communication
 * [#17] (https://github.com/opensdmx/rsdmx/issues/17) Add support for dataset observation attributes
 * [#15] (https://github.com/opensdmx/rsdmx/issues/15) Add 1st support for SDMX 2.1 schema (with tests based Eurostat)
