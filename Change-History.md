@@ -4,6 +4,7 @@
 * [#25] (https://github.com/opensdmx/rsdmx/issues/25) Distinguish classes for generic vs. compact data
 * [#24] (https://github.com/opensdmx/rsdmx/issues/24) Make reusable code to get namespaces
 * [#23] (https://github.com/opensdmx/rsdmx/issues/23) Add S4 class for structure types & methods
+* [#20] (https://github.com/opensdmx/rsdmx/issues/20) Add support for serie attributes
 * [#18] (https://github.com/opensdmx/rsdmx/issues/18) Add package CURL user-agent for SDMX web-service communication
 * [#17] (https://github.com/opensdmx/rsdmx/issues/17) Add support for dataset observation attributes
 * [#15] (https://github.com/opensdmx/rsdmx/issues/15) Add 1st support for SDMX 2.1 schema (with tests based Eurostat)
