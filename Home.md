@@ -116,7 +116,7 @@ Here some guidelines how to contribute to the package:
 * For each R-script file named ```script.R```, a correspond test file should be created in ```inst/tests``` directory, using the writing convention ```test_<script>.R```
 * The ```test_<script>.R``` should have the following structure:
 ```{r, echo = FALSE, message = FALSE}
-require(rsdmx, quietly = TRUE) #load the RFigisGeo package
+require(rsdmx, quietly = TRUE) #load the rsdmx package
 require(testthat) # load the testthat package
 context("script") # create a unit test context for the given script file
 
