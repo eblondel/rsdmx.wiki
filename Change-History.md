@@ -1,5 +1,6 @@
 ### [rsdmx 0.3] (https://github.com/opensdmx/rsdmx/issues?milestone=3&state=closed) - ONGOING
 
+* [#28] (https://github.com/opensdmx/rsdmx/issues/28) Support for codelists
 * [#27] (https://github.com/opensdmx/rsdmx/issues/27) Support for concepts / concept schemes
 * [#26] (https://github.com/opensdmx/rsdmx/issues/26) Create specific S4 class for MessageGroup type
 * [#25] (https://github.com/opensdmx/rsdmx/issues/25) Distinguish classes for generic vs. compact data
