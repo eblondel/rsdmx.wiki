@@ -1,5 +1,6 @@
 ### [rsdmx 0.3] (https://github.com/opensdmx/rsdmx/issues?milestone=3&state=closed) - ONGOING
 
+* [#29] (https://github.com/opensdmx/rsdmx/issues/29) Support for key families / data structures
 * [#28] (https://github.com/opensdmx/rsdmx/issues/28) Support for codelists
 * [#27] (https://github.com/opensdmx/rsdmx/issues/27) Support for concepts / concept schemes
 * [#26] (https://github.com/opensdmx/rsdmx/issues/26) Create specific S4 class for MessageGroup type
