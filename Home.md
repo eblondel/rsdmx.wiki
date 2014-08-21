@@ -8,7 +8,7 @@ Welcome to the rsdmx wiki!
 [**2. Package status**](#package_status)<br/>
 [**3. User guide**](#user_guide)<br/>
 [3.1 Install rsdmx](#install_guide)<br/>
-[3.2 Read SDMX-ML datasets](#read_datasets)<br/>
+[3.2 Examples](#examples)<br/>
 [3.3 R documentation](#R_doc)<br/>
 [3.4 User mailing list](#mailinglist_user)<br/>
 [**4. Developer guide**](#developer_guide)<br/>
@@ -57,9 +57,10 @@ require("devtools")
 install_github("rsdmx", "opensdmx")
 ```
 
-<a name="read_datasets"/>
-#### 3.2 Read SDMX data
+<a name="examples"/>
+#### 3.2 Examples
 
+**SDMX DataSets**
 * Example 1: Read data from [FAO data portal](http://data.fao.org/sdmx/index.html)
 ```
 myUrl <- "http://data.fao.org/sdmx/repository/data/CROP_PRODUCTION/.156.5312../FAO?startPeriod=2008&endPeriod=2008"
@@ -79,6 +80,39 @@ dataURL <- "http://ec.europa.eu/eurostat/SDMX/diss-web/rest/data/cdh_e_fos/..PC.
 sdmx <- readSDMX(dataURL)
 stats <- as.data.frame(sdmx)
 head(stats)
+```
+
+**SDMX Concepts**
+* Read concept schemes from [FAO data portal](http://data.fao.org/sdmx/index.html)
+```
+csUrl <- "http://data.fao.org/sdmx/registry/conceptscheme/FAO/ALL/LATEST/?detail=full&references=none&version=2.1"
+csobj <- readSDMX(csUrl)
+csdf <- as.data.frame(csobj)
+head(csdf)
+```
+
+**SDMX CodeList**
+* Read codelists from [FAO data portal](http://data.fao.org/sdmx/index.html)
+```
+clUrl <- "http://data.fao.org/sdmx/registry/codelist/FAO/CL_FAO_MAJOR_AREA/0.1"
+clobj <- readSDMX(clUrl)
+cldf <- as.data.frame(clobj)
+head(cldf)
+```
+
+**SDMX DataStructureDefinition (DSD)**
+* Read a complete DSD from [OECD StatExtracts portal](http://stats.oecd.org)
+```
+dsdUrl <- "http://stats.oecd.org/restsdmx/sdmx.ashx/GetDataStructure/TABLE1"
+dsd <- readSDMX(dsdUrl)
+
+#get codelists from DSD
+cls <- dsd@codelists
+codelists <- sapply(cls@codelists, function(x) x@id) #get list of codelists
+codelist <- as.data.frame(dsd@codelists, codelistId = "CL_TABLE1_FLOWS") #get a codelist
+
+#get concepts from DSD
+concepts <- as.data.frame(dsd@concepts)
 ```
 <a name="R_doc"/>
 #### 3.3 R package documentation
