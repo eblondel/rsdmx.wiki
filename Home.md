@@ -147,7 +147,7 @@ Here some guidelines how to contribute to the package:
 <a name="package_unit_tests"/>
 #### 4.2 Unit tests
 * Each new feature should be accompanied with unit tests, by using the ```testthat``` R package.
-* For each R-script file named ```script.R```, a correspond test file should be created in ```inst/tests``` directory, using the writing convention ```test_<script>.R```
+* For each R-script file named ```script.R```, a correspond test file should be created in ```tests/testthat``` directory, using the writing convention ```test_<script>.R```
 * The ```test_<script>.R``` should have the following structure:
 ```{r, echo = FALSE, message = FALSE}
 require(rsdmx, quietly = TRUE) #load the rsdmx package
@@ -166,7 +166,7 @@ test_that("Test2",{
 ```
 <a name="package_build_tests"/>
 #### 4.3 Build tests
-* After any modification of the source code (bug fix, enhancement, added feature), a package build should be tested by the developer using the command ```R CMD check rsdmx``` (requires installation of an R instance and RTools). Such program will run a set of check operations required for a proper package build, including the unit tests.
+* After any modification of the source code (bug fix, enhancement, added feature), a package build should be tested by the developer using the command ```R CMD check``` (requires installation of an R instance and RTools). The option ``--as-cran`` should be enabled to ensure the updated package will be later accepted by [CRAN](http://cran.r-project.org/). Such program will run a set of check operations required for a proper package build, including the unit tests.
 * In order to guarantee a proper R package build, the R CMD check will be performed automatically after each commit, through Travis Continuous Integration (see [https://travis-ci.org/opensdmx/rsdmx](https://travis-ci.org/opensdmx/rsdmx)). This second build test is required to ensure users will be able to successfully install the package from Github.
 
 The build status is reported here below:
