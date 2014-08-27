@@ -1,5 +1,6 @@
-### [rsdmx 0.3] (https://github.com/opensdmx/rsdmx/issues?milestone=3&state=closed) - ONGOING
+### [rsdmx 0.3] (https://github.com/opensdmx/rsdmx/issues?milestone=3&state=closed)
 
+* [#30] (https://github.com/opensdmx/rsdmx/issues/30) Submit package to CRAN
 * [#22] (https://github.com/opensdmx/rsdmx/issues/22) Support for DataStructureDefinition (DSD)
 * [#29] (https://github.com/opensdmx/rsdmx/issues/29) Support for key families / data structures
 * [#28] (https://github.com/opensdmx/rsdmx/issues/28) Support for codelists
