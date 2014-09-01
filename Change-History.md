@@ -1,6 +1,9 @@
 ### [rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4) - ONGOING
 
-_No activity yet_
+**_0.4-1_**
+* [#33] (https://github.com/opensdmx/rsdmx/issues/33) enable SDMX 1.0 version & minor tests
+* [#32] (https://github.com/opensdmx/rsdmx/issues/32) improve ``CompactData`` as.data.frame method
+* [#31] (https://github.com/opensdmx/rsdmx/issues/31) improve XML namespaces resolving
 
 ### [rsdmx 0.3] (https://github.com/opensdmx/rsdmx/issues?milestone=3&state=closed)
 
