@@ -1,6 +1,6 @@
 Welcome to the rsdmx wiki!
 
-[rsdmx](https://github.com/opensdmx/rsdmx) is a package to read SDMX data and metadata in R. The package is available for download in the [CRAN repository](http://cran.r-project.org/web/packages/rsdmx/index.html). For citation, please use [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.11465.png)](http://dx.doi.org/10.5281/zenodo.11465)
+[rsdmx](https://github.com/opensdmx/rsdmx) is a package to read SDMX data and metadata in R. The package is available for download in the [CRAN repository](http://cran.r-project.org/web/packages/rsdmx/index.html). For citation, please use [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.11551.png)](http://dx.doi.org/10.5281/zenodo.11551)
 
 **Table of contents**
 
@@ -199,7 +199,7 @@ Issues can be reported at https://github.com/opensdmx/rsdmx/issues
 
 Did you use ``rsdmx`` in your work?
 
-We would be very grateful if you can add a citation in your published work. By citing ``rsdmx``, beyond acknowledging the work, you contribute to make it more visible and guarantee its growing and sustainability. For this, please use the DOI [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.11465.png)](http://dx.doi.org/10.5281/zenodo.11465)
+We would be very grateful if you can add a citation in your published work. By citing ``rsdmx``, beyond acknowledging the work, you contribute to make it more visible and guarantee its growing and sustainability. For this, please use the DOI [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.11551.png)](http://dx.doi.org/10.5281/zenodo.11551)
 
 Don't forget to [star](https://github.com/opensdmx/rsdmx/star) the project!
 
