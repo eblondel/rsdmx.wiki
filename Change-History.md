@@ -1,6 +1,7 @@
 ### [rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4) - ONGOING
 
 **_0.4-1_**
+* [#34] (https://github.com/opensdmx/rsdmx/issues/34) Control xml validity of getURL result
 * [#33] (https://github.com/opensdmx/rsdmx/issues/33) enable SDMX 1.0 version & minor tests
 * [#32] (https://github.com/opensdmx/rsdmx/issues/32) improve ``CompactData`` as.data.frame method
 * [#31] (https://github.com/opensdmx/rsdmx/issues/31) improve XML namespaces resolving
