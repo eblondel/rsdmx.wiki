@@ -24,9 +24,11 @@ Welcome to the rsdmx wiki!
 ### 1. Overview and vision
 ***
 
-In a first phase, [rsdmx](https://github.com/opensdmx/rsdmx) intends to provide high-level functionalities to read/parse SDMX datasets, hence, its primary objective is to be a **SDMX-ML format abstraction library**.
+In a first phase, [rsdmx](https://github.com/opensdmx/rsdmx) intends to provide high-level functionalities to read/parse SDMX datasets, hence, its primary objective is to be a **SDMX-ML format abstraction library**. Other formats, like SDMX-EDI or SDMX-JSON could be considered at later stage.
 
-However, reading SDMX-ML is one thing, but discovering and accessing SDMX data from web-services is another. Not all people know how to use SDMX web-services and related web protocols, and it is not necessarily straighforward for a user to prepare a SDMX query to get the appropriate data. A future vision of the package is to extend this role of format abstraction library to a SDMX web-service R interface, to facilitate the data discovery and data access for the R end user.
+However, reading SDMX-ML is one thing, but discovering and accessing SDMX data from web-services is another. Not all people know how to use SDMX web-services and related web protocols, and it is not necessarily straighforward for a user to prepare a SDMX query to get the appropriate data. A future vision of the package is to extend this role of _SDMX format abstraction library_ to a _SDMX web-service R interface_, to facilitate the data discovery and data access for the R end user.
+
+``rsdmx`` currently follows an approach based on S4 classes and methods. Hence, each main SDMX R object instantiated according to the SDMX-ML document contains a slot that contains the XML R object. In case of very large datasets, this could lead to memory issues. In the future, we would like to investigate how ``rsdmx`` could use the XML event-driven ``xmlEventParse`` function not to load the complete XML tree in R.
 
 <a name="package_status"/>
 ### 2. Development status
