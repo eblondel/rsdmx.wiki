@@ -121,8 +121,6 @@ concepts <- as.data.frame(dsd@concepts)
 
 The package embedds R documentation accessible from the R console (e.g. doing ``?readSDMX``), or as PDF documentation available, once installed, in the package directory.
 
-The R documentation can also accessed online [here](http://www.rdocumentation.org/packages/rsdmx/) (thanks to [rdocumentation.org](http://www.rdocumentation.org))
-
 <a name="mailinglist_user"/>
 #### 3.4 User mailing list]
 
