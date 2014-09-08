@@ -33,7 +33,7 @@ However, reading SDMX-ML is one thing, but discovering and accessing SDMX data f
 <a name="package_status"/>
 ### 2. Development status
 ***
-The package until now gave a focus on SDMX ``data``, but intends to be extended to other SDMX objects like ``codelists`` and ``data structures``. It has been successfully tested on both SDMX 2.0 (``GenericData`` and ``CompactData`` types) and 2.1 (``GenericData``).
+The package currently allows to read SDMX ``datasets``, and ``data structure definitions (DSD)`` (including ``concepts``, ``codelists`` and ``data structures``. For datasets, t has been successfully tested on both SDMX 1.0 (``CompactData``), 2.0 (``GenericData`` and ``CompactData`` types) and 2.1 (``GenericData``).
 
 A first support for ``MessageGroup`` type was enabled in order to read data from [OECD](http://stats.oecd.org).
 
@@ -41,6 +41,7 @@ Tests were performed essentially using data from [FAO](http://data.fao.org/sdmx/
 
 Check the [Change History] (https://github.com/opensdmx/rsdmx/wiki/Change-History) which provides a list of fixes and improvements by milestone.
 
+Check also the success stories to see how and where **rsdmx** is used!
 
 <a name="user_guide"/>
 ### 3. User guide
