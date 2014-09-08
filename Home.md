@@ -51,7 +51,7 @@ While the **rsdmx** is still at its early stage, it is worth mentioning that its
 
 As success stories, the **rsdmx** package was used as SDMX data abstraction library:
 * in the [_iMarine data e-infrastructure_](http://www.i-marine.eu/Pages/Home.aspx) within R statistical analysis processings made available through a Web Processing Service (WPS).
-* in the [_Live Labour Force_ project](http://hackerspace.govhack.org/content/live-labour-force), to allow reading SDMX datasets from the Australian Bureau of Statistics (ABS) Statistics portal. The project won the first prize in the category \textit{Best Statistical Storytelling with ABS.Stat (API)} at the [Australian GovHack 2014 edition](http://www.govhack.org/2014-winners).
+* in the [_Live Labour Force_](http://hackerspace.govhack.org/content/live-labour-force) project, to allow reading SDMX datasets from the Australian Bureau of Statistics (ABS) portal (ABS.Stat). The project won the first prize in the category \textit{Best Statistical Storytelling with ABS.Stat (API)} at the [Australian GovHack 2014 edition](http://www.govhack.org/2014-winners).
 
 <a name="user_guide"/>
 ### 4. User guide
