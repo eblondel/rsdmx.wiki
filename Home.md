@@ -46,6 +46,7 @@ Check also the success stories to see how and where **rsdmx** is used!
 
 <a name="success_stories"/>
 ### 3. Success stories
+***
 
 While the **rsdmx** is still at its early stage, it is worth mentioning that its user community is growing, and positive feedback and acknowledgments were provided about its use. Support was provided to users either by supplying examples and help or even by improving the package (enhancements, bug fixing).
 
