@@ -6,19 +6,20 @@ Welcome to the rsdmx wiki!
 
 [**1. Overview & Vision**](#package_overview)<br/>
 [**2. Package status**](#package_status)<br/>
-[**3. User guide**](#user_guide)<br/>
-[3.1 Install rsdmx](#install_guide)<br/>
-[3.2 Examples](#examples)<br/>
-[3.3 R documentation](#R_doc)<br/>
-[3.4 User mailing list](#mailinglist_user)<br/>
-[**4. Developer guide**](#developer_guide)<br/>
-[4.1 How to contribute](#package_contributions)<br/>
-[4.2 Unit tests](#package_unit_tests)<br/>
-[4.3 Build tests](#package_build_tests)<br/>
-[4.4 Developers mailing list](#mailinglist_dev)<br/>
-[**5. Issue reporting**](#package_issues)<br/>
-[**6. Credits**](#package_credits)<br/>
-[**7. Fundings**](#package_development_funding)<br/>
+[**3. Success stories**](#success_stories)<br/>
+[**4. User guide**](#user_guide)<br/>
+[4.1 Install rsdmx](#install_guide)<br/>
+[4.2 Examples](#examples)<br/>
+[4.3 R documentation](#R_doc)<br/>
+[4.4 User mailing list](#mailinglist_user)<br/>
+[**5. Developer guide**](#developer_guide)<br/>
+[5.1 How to contribute](#package_contributions)<br/>
+[5.2 Unit tests](#package_unit_tests)<br/>
+[5.3 Build tests](#package_build_tests)<br/>
+[5.4 Developers mailing list](#mailinglist_dev)<br/>
+[**6. Issue reporting**](#package_issues)<br/>
+[**7. Credits**](#package_credits)<br/>
+[**8. Fundings**](#package_development_funding)<br/>
 
 <a name="package_overview"/>
 ### 1. Overview and vision
@@ -43,12 +44,21 @@ Check the [Change History] (https://github.com/opensdmx/rsdmx/wiki/Change-Histor
 
 Check also the success stories to see how and where **rsdmx** is used!
 
+<a name="success_stories"/>
+### 3. Success stories
+
+While the **rsdmx** is still at its early stage, it is worth mentioning that its user community is growing, and positive feedback and acknowledgments were provided about its use. Support was provided to users either by supplying examples and help or even by improving the package (enhancements, bug fixing).
+
+As success stories, the **rsdmx** package was used as SDMX data abstraction library:
+* in the [_iMarine data e-infrastructure_](http://www.i-marine.eu/Pages/Home.aspx) within R statistical analysis processings made available through a Web Processing Service (WPS).
+* in the [_Live Labour Force_ project](http://hackerspace.govhack.org/content/live-labour-force), to allow reading SDMX datasets from the Australian Bureau of Statistics (ABS) Statistics portal. The project won the first prize in the category \textit{Best Statistical Storytelling with ABS.Stat (API)} at the [Australian GovHack 2014 edition](http://www.govhack.org/2014-winners).
+
 <a name="user_guide"/>
-### 3. User guide
+### 4. User guide
 ***
 
 <a name="install_rsdmx"/>
-#### 3.1 How to install RSDMX in R
+#### 4.1 How to install RSDMX in R
 
 The package installation requires at least R 2.15 and installing the devtools package
 ```
@@ -61,7 +71,7 @@ install_github("rsdmx", "opensdmx")
 ```
 
 <a name="examples"/>
-#### 3.2 Examples
+#### 4.2 Examples
 
 **SDMX DataSets**
 * Example 1: Read data from [FAO data portal](http://data.fao.org/sdmx/index.html)
@@ -118,12 +128,12 @@ codelist <- as.data.frame(dsd@codelists, codelistId = "CL_TABLE1_FLOWS") #get a 
 concepts <- as.data.frame(dsd@concepts)
 ```
 <a name="R_doc"/>
-#### 3.3 R package documentation
+#### 4.3 R package documentation
 
 The package embedds R documentation accessible from the R console (e.g. doing ``?readSDMX``), or as PDF documentation available, once installed, in the package directory.
 
 <a name="mailinglist_user"/>
-#### 3.4 User mailing list]
+#### 4.4 User mailing list]
 
 A google group / mailing list is available for users here: [https://groups.google.com/forum/#!forum/rsdmx](https://groups.google.com/forum/#!forum/rsdmx)
 
@@ -132,11 +142,11 @@ To send a post, use: [rsdmx@googlegroups.com](rsdmx@googlegroups.com)
 To unsubscribe, send an email to: [rsdmx+unsubscribe@googlegroups.com](rsdmx+unsubscribe@googlegroups.com)
 
 <a name="developer_guide"/>
-### 4. Developer guide
+### 5. Developer guide
 ***
 
 <a name="package_contributions"/>
-#### 4.1 How to contribute
+#### 5.1 How to contribute
 
 Here some guidelines how to contribute to the package:
 * the first step is to write a post on the dev mailing list to discuss the enhancement and the how-to
@@ -146,7 +156,7 @@ Here some guidelines how to contribute to the package:
 * once you commited all the work, with a successfull package building made with ``R CMD check``, you can do a pull request
 
 <a name="package_unit_tests"/>
-#### 4.2 Unit tests
+#### 5.2 Unit tests
 * Each new feature should be accompanied with unit tests, by using the ```testthat``` R package.
 * For each R-script file named ```script.R```, a correspond test file should be created in ```tests/testthat``` directory, using the writing convention ```test_<script>.R```
 * The ```test_<script>.R``` should have the following structure:
@@ -166,7 +176,7 @@ test_that("Test2",{
 })
 ```
 <a name="package_build_tests"/>
-#### 4.3 Build tests
+#### 5.3 Build tests
 * After any modification of the source code (bug fix, enhancement, added feature), a package build should be tested by the developer using the command ```R CMD check``` (requires installation of an R instance and RTools). The option ``--as-cran`` should be enabled to ensure the updated package will be later accepted by [CRAN](http://cran.r-project.org/). Such program will run a set of check operations required for a proper package build, including the unit tests.
 * In order to guarantee a proper R package build, the R CMD check will be performed automatically after each commit, through Travis Continuous Integration (see [https://travis-ci.org/opensdmx/rsdmx](https://travis-ci.org/opensdmx/rsdmx)). This second build test is required to ensure users will be able to successfully install the package from Github.
 
@@ -179,7 +189,7 @@ master | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=master
 0.1 | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.1)](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.1)
 
 <a name="mailinglist_dev"/>
-#### 4.4 Developers mailing list]
+#### 5.4 Developers mailing list]
 
 A google group / mailing list is available for discussing developments here: [https://groups.google.com/forum/#!forum/rsdmx-dev](https://groups.google.com/forum/#!forum/rsdmx)
 
@@ -189,13 +199,13 @@ To unsubscribe, send an email to: [rsdmx-dev+unsubscribe@googlegroups.com](rsdmx
 
 
 <a name="package_issues"/>
-### 5. Issue reporting
+### 6. Issue reporting
 ***
 
 Issues can be reported at https://github.com/opensdmx/rsdmx/issues
 
 <a name="package_credits"/>
-### 6. Credits
+### 7. Credits
 ***
 
 Did you use ``rsdmx`` in your work?
@@ -205,10 +215,10 @@ We would be very grateful if you can add a citation in your published work. By c
 Don't forget to [star](https://github.com/opensdmx/rsdmx/star) the project!
 
 <a name="package_development_funding"/>
-### 7. Fundings
+### 8. Fundings
 ***
 
 The [rsdmx](https://github.com/opensdmx/rsdmx) package is borned from a volunteer development initiative to facilitate accessing and analyzing SDMX-ML data in R. At this stage, the project offers some functionalities to reach this objective.
 
-Currently, the project is seeking for funding opportunities in order to make the package growing with **new functionalities**, **improvements**, guarantee a **quality maintenance** of the R package and users support, hence ensuring the sustainability of the [rsdmx](https://github.com/opensdmx/rsdmx) project.
+Currently, the project is seeking for funding opportunities in order to make the package growing with **new functionalities**, **improvements**, guarantee a **quality maintenance** of the R package and users support, hence ensuring the sustainability of the [rsdmx](https://github.com/opensdmx/rsdmx) project. If you wish to contribute as donation to acknowledge for the work accomplished, please contact us.
 
