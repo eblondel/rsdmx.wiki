@@ -192,7 +192,7 @@ master | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=master
 0.1 | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.1)](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.1)
 
 <a name="mailinglist_dev"/>
-#### 5.4 Developers mailing list]
+#### 5.4 Developers mailing list
 
 A google group / mailing list is available for discussing developments here: [https://groups.google.com/forum/#!forum/rsdmx-dev](https://groups.google.com/forum/#!forum/rsdmx)
 
