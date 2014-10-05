@@ -2,7 +2,7 @@ Welcome to the rsdmx wiki!
 
 [rsdmx](https://github.com/opensdmx/rsdmx) is a package to read SDMX data and metadata in R. The package is available for download in the [CRAN repository](http://cran.r-project.org/web/packages/rsdmx/index.html). For citation, please use [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.11551.png)](http://dx.doi.org/10.5281/zenodo.11551)
 
-Do you use ``rsdmx``? your feedback on it is welcome! You can report a [bug](#package_issues) or send suggestions either by email or on the [dev mailing-list](#mailinglist_dev).
+Do you use ``rsdmx``? your feedback on it is welcome! You can report a [bug](#package_issues) or send suggestions either by [email](mailto:emmanuel.blondel1@gmail.com?subject=rsdmx) or on the [dev mailing-list](#mailinglist_dev).
 
 **Table of contents**
 
@@ -68,7 +68,7 @@ The package installation requires at least R 2.15 and installing the devtools pa
 install.packages("devtools")
 ```
 Once the devtools package loaded, you can use the install_github as follows:
-```
+```R
 require("devtools")
 install_github("rsdmx", "opensdmx")
 ```
@@ -78,21 +78,29 @@ install_github("rsdmx", "opensdmx")
 
 **SDMX DataSets**
 * Example 1: Read data from [FAO data portal](http://data.fao.org/sdmx/index.html)
-```
+```R
 myUrl <- "http://data.fao.org/sdmx/repository/data/CROP_PRODUCTION/.156.5312../FAO?startPeriod=2008&endPeriod=2008"
 dataset <- readSDMX(myUrl)
 stats <- as.data.frame(dataset) 
 ```
 * Example 2: Read data from [OECD StatExtracts portal](http://stats.oecd.org)
-```
+```R
 dataURL <- "http://stats.oecd.org/restsdmx/sdmx.ashx/GetData/MIG/TOT../OECD?startTime=2000&endTime=2011"
 sdmx <- readSDMX(dataURL)
 stats <- as.data.frame(sdmx)
 head(stats)
 ```
 * Example 3: Read data from [EUROSTAT portal](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1)
-```
+```R
 dataURL <- "http://ec.europa.eu/eurostat/SDMX/diss-web/rest/data/cdh_e_fos/..PC.FOS1.BE/?startperiod=2005&endPeriod=2011 "
+sdmx <- readSDMX(dataURL)
+stats <- as.data.frame(sdmx)
+head(stats)
+```
+
+* Example 4: Read data from the [European Central Bank (ECB)](http://sdw.ecb.europa.eu/)
+```R
+dataURL <- "http://sdw.ecb.europa.eu/quickviewexport.do?SERIES_KEY=118.DD.M.SE.BSI_STF.RO.4F_N&type=sdmx"
 sdmx <- readSDMX(dataURL)
 stats <- as.data.frame(sdmx)
 head(stats)
@@ -100,7 +108,7 @@ head(stats)
 
 **SDMX Concepts**
 * Read concept schemes from [FAO data portal](http://data.fao.org/sdmx/index.html)
-```
+```R
 csUrl <- "http://data.fao.org/sdmx/registry/conceptscheme/FAO/ALL/LATEST/?detail=full&references=none&version=2.1"
 csobj <- readSDMX(csUrl)
 csdf <- as.data.frame(csobj)
@@ -109,7 +117,7 @@ head(csdf)
 
 **SDMX CodeList**
 * Read codelists from [FAO data portal](http://data.fao.org/sdmx/index.html)
-```
+```R
 clUrl <- "http://data.fao.org/sdmx/registry/codelist/FAO/CL_FAO_MAJOR_AREA/0.1"
 clobj <- readSDMX(clUrl)
 cldf <- as.data.frame(clobj)
@@ -118,7 +126,7 @@ head(cldf)
 
 **SDMX DataStructureDefinition (DSD)**
 * Read a complete DSD from [OECD StatExtracts portal](http://stats.oecd.org)
-```
+```R
 dsdUrl <- "http://stats.oecd.org/restsdmx/sdmx.ashx/GetDataStructure/TABLE1"
 dsd <- readSDMX(dsdUrl)
 
@@ -163,7 +171,7 @@ Here some guidelines how to contribute to the package:
 * Each new feature should be accompanied with unit tests, by using the ```testthat``` R package.
 * For each R-script file named ```script.R```, a correspond test file should be created in ```tests/testthat``` directory, using the writing convention ```test_<script>.R```
 * The ```test_<script>.R``` should have the following structure:
-```{r, echo = FALSE, message = FALSE}
+```R
 require(rsdmx, quietly = TRUE) #load the rsdmx package
 require(testthat) # load the testthat package
 context("script") # create a unit test context for the given script file
