@@ -1,5 +1,8 @@
 ### [rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4) - ONGOING
 
+**_0.4-2_**
+* [#35] (https://github.com/opensdmx/rsdmx/issues/35) Enable reading ECB data (support of SDMXMessageGroup dataset class wrapper to apply correct ``as.data.frame`` method)
+
 **_0.4-1_**
 * [#34] (https://github.com/opensdmx/rsdmx/issues/34) Control xml validity of getURL result
 * [#33] (https://github.com/opensdmx/rsdmx/issues/33) enable SDMX 1.0 version & minor tests
