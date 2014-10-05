@@ -40,7 +40,7 @@ The package currently allows to read SDMX ``datasets``, and ``data structure def
 
 A first support for ``MessageGroup`` type was enabled in order to read data from [OECD](http://stats.oecd.org).
 
-Tests were performed essentially using data from [FAO](http://data.fao.org/sdmx/index.html), [OECD](http://stats.oecd.org) and [EUROSTAT](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1).
+Tests were performed essentially using data from [FAO](http://data.fao.org/sdmx/index.html), [OECD](http://stats.oecd.org),[EUROSTAT](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1), and the [European Central Bank (ECB)](http://sdw.ecb.europa.eu/).
 
 Check the [Change History] (https://github.com/opensdmx/rsdmx/wiki/Change-History) which provides a list of fixes and improvements by milestone.
 
