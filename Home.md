@@ -5,7 +5,7 @@ Welcome to the rsdmx wiki!
 Do you use ``rsdmx``? your feedback on it is welcome! You may consider to:
 * report a [bug](#package_issues)
 * send suggestions either by [email](mailto:emmanuel.blondel1@gmail.com?subject=rsdmx) or on the [dev mailing-list](#mailinglist_dev).
-* support ``rsdmx`` by funding the project!``rsdmx`` is currently seeking for [fundings](#package_development_funding) for making it growing and maintain the package to guarantee its sustainability.
+* support ``rsdmx`` by funding the project!``rsdmx`` is currently seeking for [**fundings**](#package_development_funding) for making it growing and maintain the package to guarantee its sustainability.
 
 **Table of contents**
 
