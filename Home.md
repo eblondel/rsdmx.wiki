@@ -31,17 +31,21 @@ Do you use ``rsdmx``? your feedback on it is welcome! You may consider to:
 ***
 
 **Object-oriented approach**
+
 ``rsdmx`` currently follows an approach based on ``S4`` classes and methods. Its means that the SDMX-ML object model is fully mapped to R. Beyond reading the SDMX content as ``data.frame``, ``rsdmx`` then allows to inherit all the associated information / metadata that is exhanged in SDMX-ML documents.
 
 **Ease of use**
+
 The main end-user functionality of ``rsdmx`` is a unique function, named ``readSDMX``, which takes care of reading the SDMX-ML document, and returns the appropriate R SDMX object, from which the user can run common R functionalities such as ``as.data.frame``.
 
 **Levels of functionalities**
+
 ``rsdmx`` developments follow an iterative approach. _In a first phase_, [rsdmx](https://github.com/opensdmx/rsdmx) intends to provide a high-level ``readSDMX`` functionality to read/parse SDMX data and metadata, hence, its primary objective is to be a **SDMX-ML format abstraction library**. Other formats, like SDMX-EDI or SDMX-JSON could be considered at later stage.
 
 However, reading SDMX-ML is one thing, but discovering and accessing SDMX data from web-services is another. Not all people know how to use SDMX web-services and related web protocols, and it is not necessarily straighforward for a user to prepare a SDMX query to get only the data he wants. _A future vision_ of the package is to extend the role of _SDMX format abstraction library_ to a _SDMX web-service R interface_, to facilitate the data discovery and data access for the R end-user.
 
-**SDMX-ML parsing
+**SDMX-ML parsing**
+
 Currently, each main SDMX R object instantiated according to the SDMX-ML document contains a ``slot`` (property) that contains the XML R object. In case of very large datasets, this could lead to memory issues. In the near future, we would like to investigate how ``rsdmx`` could enhance its engine to use the XML event-driven ``xmlEventParse`` function not to load the complete XML tree in R, while maintaining the object-oriented approach.
 
 <a name="package_status"/>
