@@ -75,7 +75,7 @@ As success stories, the **rsdmx** package was used as SDMX data abstraction libr
 ### 4. User guide
 ***
 
-<a name="install_rsdmx"/>
+<a name="install_guide"/>
 #### 4.1 How to install RSDMX in R
 
 The package installation requires at least R 2.15 and installing the devtools package
