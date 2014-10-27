@@ -146,12 +146,12 @@ dsdUrl <- "http://stats.oecd.org/restsdmx/sdmx.ashx/GetDataStructure/TABLE1"
 dsd <- readSDMX(dsdUrl)
 
 #get codelists from DSD
-cls <- dsd@codelists
-codelists <- sapply(cls@codelists, function(x) x@id) #get list of codelists
-codelist <- as.data.frame(dsd@codelists, codelistId = "CL_TABLE1_FLOWS") #get a codelist
+cls <- slot(dsd, "codelists")
+codelists <- sapply(slot(cls, "codelists"), function(x) slot(x, "id")) #get list of codelists
+codelist <- as.data.frame(slot(dsd, "codelists"), codelistId = "CL_TABLE1_FLOWS") #get a codelist
 
 #get concepts from DSD
-concepts <- as.data.frame(dsd@concepts)
+concepts <- as.data.frame(slot(dsd, "concepts"))
 ```
 <a name="R_doc"/>
 #### 4.3 R package documentation
@@ -211,6 +211,7 @@ The build status is reported here below:
 branch | build status
 -------|-------------
 master | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=master)](https://travis-ci.org/opensdmx/rsdmx.svg?branch=master)
+0.3 | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.3)](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.3)
 0.2 | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.2)](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.2)
 0.1 | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.1)](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.1)
 
