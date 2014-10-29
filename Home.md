@@ -247,5 +247,8 @@ Don't forget to [star](https://github.com/opensdmx/rsdmx/star) the project!
 
 The [rsdmx](https://github.com/opensdmx/rsdmx) package is borned from a volunteer development initiative to facilitate accessing and analyzing SDMX-ML data in R. At this stage, the project offers some functionalities to reach this objective.
 
-Currently, the project is seeking for funding opportunities in order to make the package growing with **new functionalities**, **improvements**, guarantee a **quality maintenance** of the R package and users support, hence ensuring the sustainability of the [rsdmx](https://github.com/opensdmx/rsdmx) project. If you wish to donate to acknowledge for the work accomplished, please contact us.
+Currently, the project is seeking for **funding opportunities** in order to make the package growing with **new functionalities**, **improvements**, guarantee a **quality maintenance** of the R package and users support, hence ensuring the sustainability of the [rsdmx](https://github.com/opensdmx/rsdmx) project. If you wish to **donate** to acknowledge for the work accomplished, please contact us.
+
+Here below a list of enhancements for which we seek funds:
+- as major enhancement, we wish to add the capacity of ``rsdmx`` to rely on the Simple API for XML (SAX) event-driven XML styler, as option to parse the SDMX-ML. Currently the approach relies on XPath and requires to load the complete SDMX-ML document tree in R. The SAX approach intends to provide ``rsdmx`` with the capacity to read huge datasets without leading to R memory leak issues.
 
