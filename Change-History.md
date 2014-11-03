@@ -1,6 +1,6 @@
 ### [rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4) - ONGOING
 
-**_0.4-2_**
+**_0.4-2 (on CRAN)_**
 * [#35] (https://github.com/opensdmx/rsdmx/issues/35) Enable reading ECB data (support of SDMXMessageGroup dataset class wrapper to apply correct ``as.data.frame`` method)
 
 **_0.4-1 (on CRAN)_**
