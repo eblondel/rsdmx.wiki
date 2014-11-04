@@ -251,8 +251,8 @@ Currently, the project is seeking for **funding opportunities** in order to make
 
 Here below a list of enhancements for which we seek funds:
 
-Enhancement | Description
-------------|-------------
-**SDMX-ML SAX parser** | capacity of ``rsdmx`` to rely on the Simple API for XML (SAX) event-driven XML styler, as option to parse the SDMX-ML. Currently the approach relies on XPath and requires to load the complete SDMX-ML document tree in R. The SAX approach intends to provide ``rsdmx`` with the capacity to read huge datasets without leading to R memory leak issues
-**SDMX-ML ObsTime Date format** | In datasets, there is a need to coerce observation Time into appropriate date format. Such coercing requires a generic functionality that takes into consideration time granularity specific to datasets, using time format information inherited from the datasource or through time pattern identification
+Enhancement | Description | Ticket
+------------|-------------| ------
+**SDMX-ML SAX parser** | capacity of ``rsdmx`` to rely on the Simple API for XML (SAX) event-driven XML styler, as option to parse the SDMX-ML. Currently the approach relies on XPath and requires to load the complete SDMX-ML document tree in R. The SAX approach intends to provide ``rsdmx`` with the capacity to read huge datasets without leading to R memory leak issues. | [#36](https://github.com/opensdmx/rsdmx/issues/36)
+**SDMX-ML ObsTime Date format** | In datasets, there is a need to coerce observation Time into appropriate date format. Such coercing requires a generic functionality that takes into consideration time granularity specific to datasets, using time format information inherited from the datasource or through time pattern identification|[#37](https://github.com/opensdmx/rsdmx/issues/37)
 
