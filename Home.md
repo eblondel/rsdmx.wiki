@@ -159,7 +159,7 @@ concepts <- as.data.frame(slot(dsd, "concepts"))
 The package embedds R documentation accessible from the R console (e.g. doing ``?readSDMX``), or as PDF documentation available, once installed, in the package directory.
 
 <a name="mailinglist_user"/>
-#### 4.4 User mailing list]
+#### 4.4 User mailing list
 
 A google group / mailing list is available for users here: [https://groups.google.com/forum/#!forum/rsdmx](https://groups.google.com/forum/#!forum/rsdmx)
 
