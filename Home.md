@@ -53,23 +53,25 @@ Currently, each main SDMX R object instantiated according to the SDMX-ML documen
 ***
 The package currently allows to read SDMX ``datasets``, and ``data structure definitions (DSD)`` (including ``concepts``, ``codelists`` and ``data structures``. For datasets, t has been successfully tested on both SDMX 1.0 (``CompactData``), 2.0 (``GenericData`` and ``CompactData`` types) and 2.1 (``GenericData``).
 
-A first support for ``MessageGroup`` type was enabled in order to read data from [OECD](http://stats.oecd.org).
+A first support for ``MessageGroup`` type was enabled in order to read embedded generic or compact data.
 
 Tests were performed essentially using data from [FAO](http://data.fao.org/sdmx/index.html), [OECD](http://stats.oecd.org),[EUROSTAT](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1), and the [European Central Bank (ECB)](http://sdw.ecb.europa.eu/).
 
 Check the [Change History] (https://github.com/opensdmx/rsdmx/wiki/Change-History) which provides a list of fixes and improvements by milestone.
 
-Check also the success stories to see how and where **rsdmx** is used!
+Check also the [**success stories**](#success_stories) to see how and where **rsdmx** is used!
 
 <a name="success_stories"/>
 ### 3. Success stories
 ***
 
-While the **rsdmx** is still at its early stage, it is worth mentioning that its user community is growing, and positive feedback and acknowledgments were provided about its use. Support was provided to users either by supplying examples and help or even by improving the package (enhancements, bug fixing).
+While the **rsdmx** is still growing, it is worth mentioning that its user community is growing, and positive feedback and acknowledgments were provided about its use. Support was provided to users either by supplying examples and help or even by improving the package (enhancements, bug fixing).
 
 As success stories, the **rsdmx** package was used as SDMX data abstraction library:
-* in the [_iMarine data e-infrastructure_](http://www.i-marine.eu/Pages/Home.aspx) within R statistical analysis processings made available through a Web Processing Service (WPS).
-* in the [_Live Labour Force_](http://hackerspace.govhack.org/content/live-labour-force) project, to allow reading SDMX datasets from the Australian Bureau of Statistics (ABS) portal (ABS.Stat). The project won the first prize in the category _Best Statistical Storytelling with ABS.Stat (API)_ at the [Australian GovHack 2014 edition](http://www.govhack.org/2014-winners).
+* with **international & regional data sources**: [FAO](http://data.fao.org/sdmx/index.html), [OECD](http://stats.oecd.org), [EUROSTAT](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1), and the [European Central Bank (ECB)](http://sdw.ecb.europa.eu/)
+* on **national data sources**: [Australian Bureau of Statistics (ABS)](http://stat.abs.gov.au/), [UK's Office of National Statistics (ONS)](https://www.ons.gov.uk/ons/apiservice/web/apiservice/home)
+* in the [**iMarine data e-infrastructure**](http://www.i-marine.eu/Pages/Home.aspx) within R statistical analysis processings made available through Web Processing Services (WPS).
+* in the [**Live Labour Force**](http://hackerspace.govhack.org/content/live-labour-force) project, to allow reading SDMX datasets from the Australian Bureau of Statistics (ABS) portal (ABS.Stat). The project won the first prize in the category _Best Statistical Storytelling with ABS.Stat (API)_ at the [Australian GovHack 2014 edition](http://www.govhack.org/2014-winners).
 
 <a name="user_guide"/>
 ### 4. User guide
