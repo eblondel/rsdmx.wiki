@@ -123,7 +123,7 @@ sdmx <- readSDMX(dataURL)
 stats <- as.data.frame(sdmx)
 head(stats)
 ```
-**Note**: In this example, the resource is get through the ``https`` protocol, and requires rsdmx 0.4-3 (last fix) to make it working. This change is currently not available in the CRAN rsdmx distribution. To use ``https`` web-resources, please temporarily install ``rsdmx`` from Github (see [how to install from Github?](#install_guide))
+**Note**: In this last example, the resource is get through the ``https`` protocol, and requires rsdmx 0.4-3 (last fix) to make it working. This change is currently not available in the CRAN rsdmx distribution. To use ``https`` web-resources, please temporarily install ``rsdmx`` from Github (see [how to install from Github](#install_guide))
 
 **SDMX Concepts**
 * Read concept schemes from [FAO data portal](http://data.fao.org/sdmx/index.html)
