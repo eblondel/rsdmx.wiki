@@ -55,7 +55,7 @@ The package currently allows to read SDMX ``datasets``, and ``data structure def
 
 A first support for ``MessageGroup`` type was enabled in order to read embedded generic or compact data.
 
-Tests were performed essentially using data from [FAO](http://data.fao.org/sdmx/index.html), [OECD](http://stats.oecd.org),[EUROSTAT](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1), and the [European Central Bank (ECB)](http://sdw-wsrest.ecb.europa.eu).
+Tests were performed essentially using data from [FAO](http://data.fao.org/sdmx/index.html), [OECD](http://stats.oecd.org),[EUROSTAT](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1), and the [European Central Bank (ECB)](https://sdw-wsrest.ecb.europa.eu).
 
 Check the [Change History] (https://github.com/opensdmx/rsdmx/wiki/Change-History) which provides a list of fixes and improvements by milestone.
 
@@ -69,7 +69,7 @@ While the **rsdmx** is still growing, it is worth mentioning that its user commu
 
 As success stories, the **rsdmx** package was used as SDMX data abstraction library:
 * with **international & regional data sources**:
-[UN Food & Agriculture Organization (FAO)](http://data.fao.org/sdmx/index.html), [Organisation for Economic Co-operation and Development (OECD)](http://stats.oecd.org), [EUROSTAT](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1), [European Central Bank (ECB)](http://sdw-wsrest.ecb.europa.eu), [International Monetary Fund (IMF)](http://sdmxws.imf.org/Gateway2/), [World Bank](http://databank.worldbank.org/data/home.aspx)
+[UN Food & Agriculture Organization (FAO)](http://data.fao.org/sdmx/index.html), [Organisation for Economic Co-operation and Development (OECD)](http://stats.oecd.org), [EUROSTAT](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1), [European Central Bank (ECB)](https://sdw-wsrest.ecb.europa.eu), [International Monetary Fund (IMF)](http://sdmxws.imf.org/Gateway2/), [World Bank](http://databank.worldbank.org/data/home.aspx)
 * with **national data sources**: [Australian Bureau of Statistics (ABS)](http://stat.abs.gov.au/), [UK's Office of National Statistics (ONS)](https://www.ons.gov.uk/ons/apiservice/web/apiservice/home), [Deutsche Bundesbank](http://www.bundesbank.de/)
 * in the [**iMarine data e-infrastructure**](http://www.i-marine.eu/Pages/Home.aspx) within R statistical analysis processings made available through Web Processing Services (WPS).
 * in the [**Live Labour Force**](http://hackerspace.govhack.org/content/live-labour-force) project, to allow reading SDMX datasets from the Australian Bureau of Statistics (ABS) portal (ABS.Stat). The project won the first prize in the category _Best Statistical Storytelling with ABS.Stat (API)_ at the [Australian GovHack 2014 edition](http://www.govhack.org/2014-winners).
@@ -116,13 +116,14 @@ stats <- as.data.frame(sdmx)
 head(stats)
 ```
 
-* Example 4: Read data from the [European Central Bank (ECB)](http://sdw-wsrest.ecb.europa.eu)
+* Example 4: Read data from the [European Central Bank (ECB)](https://sdw-wsrest.ecb.europa.eu)
 ```R
-dataURL <- "http://sdw-wsrest.ecb.europa.eu/service/data/DD/M.SE.BSI_STF.RO.4F_N"
+dataURL <- "https://sdw-wsrest.ecb.europa.eu/service/data/DD/M.SE.BSI_STF.RO.4F_N"
 sdmx <- readSDMX(dataURL)
 stats <- as.data.frame(sdmx)
 head(stats)
 ```
+**Note**: In this example, the resource is get through the ``https`` protocol, and requires rsdmx 0.4-3 (last fix) to make it working. This change is currently not available in the CRAN rsdmx distribution. To use ``https`` web-resources, please temporarily install ``rsdmx`` from Github (see [how to install from Github?](#install_guide))
 
 **SDMX Concepts**
 * Read concept schemes from [FAO data portal](http://data.fao.org/sdmx/index.html)
