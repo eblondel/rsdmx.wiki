@@ -1,6 +1,7 @@
 ### [rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4) - ONGOING
 
 **_0.4-3_**
+* [#39] (https://github.com/opensdmx/rsdmx/issues/39) Error in ``as.data.frame`` method for series with a single attribute
 * [#38] (https://github.com/opensdmx/rsdmx/issues/38) Enable ``readSDMX`` to work on ``https`` web-resources
 
 **_0.4-2 (on CRAN)_**
