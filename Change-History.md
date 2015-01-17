@@ -1,6 +1,6 @@
 ### [rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4) - ONGOING
 
-**_0.4-4_**
+**_0.4-4 (on CRAN)_**
 * [#41] (https://github.com/opensdmx/rsdmx/issues/41) Support for SDMX ``UtilityData`` - enabling data from the [Federal Reserve Bank of New York](http://newyorkfed.org)
 * [#40] (https://github.com/opensdmx/rsdmx/issues/40) Improve SDMX version 1.0 support - enabling data from the [Federal Reserve](http://www.federalreserve.gov)
 
