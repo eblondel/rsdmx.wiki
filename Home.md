@@ -67,12 +67,33 @@ Check also the [**success stories**](#success_stories) to see how and where **rs
 
 While the **rsdmx** is still growing, it is worth mentioning that its user community is growing, and positive feedback and acknowledgments were provided about its use. Support was provided to users either by supplying examples and help or even by improving the package (enhancements, bug fixing).
 
-As success stories, the **rsdmx** package was used as SDMX data abstraction library:
-* with **international & regional data sources**:
-[UN Food & Agriculture Organization (FAO)](http://data.fao.org/sdmx/index.html), [Organisation for Economic Co-operation and Development (OECD)](http://stats.oecd.org), [EUROSTAT](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1), [European Central Bank (ECB)](https://sdw-wsrest.ecb.europa.eu), [International Monetary Fund (IMF)](http://sdmxws.imf.org/Gateway2/), [World Bank](http://databank.worldbank.org/data/home.aspx)
-* with **national data sources**: [Australian Bureau of Statistics (ABS)](http://stat.abs.gov.au/), [UK's Office of National Statistics (ONS)](https://www.ons.gov.uk/ons/apiservice/web/apiservice/home), [Deutsche Bundesbank](http://www.bundesbank.de/),[US Federal Reserve](http://www.federalreserve.gov/), [Federal Reserval Bank of New York](http://newyorkfed.org/), [National Bank of Belgium](http://stat.nbb.be/)
-* in the [**iMarine data e-infrastructure**](http://www.i-marine.eu/Pages/Home.aspx) within R statistical analysis processings made available through Web Processing Services (WPS).
-* in the [**Live Labour Force**](http://hackerspace.govhack.org/content/live-labour-force) project, to allow reading SDMX datasets from the Australian Bureau of Statistics (ABS) portal (ABS.Stat). The project won the first prize in the category _Best Statistical Storytelling with ABS.Stat (API)_ at the [Australian GovHack 2014 edition](http://www.govhack.org/2014-winners).
+As success stories, the **rsdmx** package was used as SDMX data abstraction library in multiple both **international** and **regional** data sources, listed here below:
+
+* **international** data sources:
+
+Name | SDMX Web resource
+-----|------------------
+UN Food & Agriculture Organization (FAO)|[Link](http://data.fao.org/sdmx/index.html)
+Organisation for Economic Co-operation and Development (OECD)| [Link](http://stats.oecd.org)
+EUROSTAT|[Link](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1)
+European Central Bank (ECB)|[Link](https://sdw-wsrest.ecb.europa.eu)
+International Monetary Fund (IMF)|[Link](http://sdmxws.imf.org/Gateway2/)
+World Bank|[Link](http://databank.worldbank.org/data/home.aspx)
+
+* **national** data sources:
+
+Name | SDMX Web resource
+-----|------------------
+Australian Bureau of Statistics (ABS)|[Link](http://stat.abs.gov.au/)
+UK's Office of National Statistics (ONS)|[Link](https://www.ons.gov.uk/ons/apiservice/web/apiservice/home)
+Deutsche Bundesbank|[Link](http://www.bundesbank.de/)
+US Federal Reserve|[Link](http://www.federalreserve.gov/)
+Federal Reserval Bank of New York|[Link](http://newyorkfed.org/)
+National Bank of Belgium|[Link](http://stat.nbb.be/)
+
+The ``rsdmx`` package has also been used in the following projects:
+* [**iMarine data e-infrastructure**](http://www.i-marine.eu/Pages/Home.aspx) within R statistical analysis processings made available through Web Processing Services (WPS).
+* [**Live Labour Force**](http://hackerspace.govhack.org/content/live-labour-force) project, to allow reading SDMX datasets from the Australian Bureau of Statistics (ABS) portal (ABS.Stat). The project won the first prize in the category _Best Statistical Storytelling with ABS.Stat (API)_ at the [Australian GovHack 2014 edition](http://www.govhack.org/2014-winners).
 
 <a name="user_guide"/>
 ### 4. User guide
