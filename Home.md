@@ -95,12 +95,37 @@ The ``rsdmx`` package has also been used in the following projects:
 * [**iMarine data e-infrastructure**](http://www.i-marine.eu/Pages/Home.aspx) within R statistical analysis processings made available through Web Processing Services (WPS).
 * [**Live Labour Force**](http://hackerspace.govhack.org/content/live-labour-force) project, to allow reading SDMX datasets from the Australian Bureau of Statistics (ABS) portal (ABS.Stat). The project won the first prize in the category _Best Statistical Storytelling with ABS.Stat (API)_ at the [Australian GovHack 2014 edition](http://www.govhack.org/2014-winners).
 
+<a name="package_credits"/>
+### 4. Credits
+***
+
+Did you use ``rsdmx`` in your work?
+
+We would be very grateful if you can add a citation in your published work. By citing ``rsdmx``, beyond acknowledging the work, you contribute to make it more visible and guarantee its growing and sustainability. For this, please use the DOI [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.11551.png)](http://dx.doi.org/10.5281/zenodo.11551)
+
+Don't forget to [star](https://github.com/opensdmx/rsdmx/star) the project!
+
+<a name="package_development_funding"/>
+### 5. Project Fundings
+***
+
+The [rsdmx](https://github.com/opensdmx/rsdmx) package is borned from a volunteer development initiative to facilitate accessing and analyzing SDMX-ML data in R. At this stage, the project offers some functionalities to reach this objective.
+
+Currently, the project is seeking for **funding opportunities** in order to make the package growing with **new functionalities**, **improvements**, guarantee a **quality maintenance** of the R package and users support, hence ensuring the sustainability of the [rsdmx](https://github.com/opensdmx/rsdmx) project. If you wish to **donate** to acknowledge for the work accomplished, please contact us.
+
+Here below a list of enhancements for which we seek funds:
+
+Enhancement | Description | Ticket
+------------|-------------| ------
+**SDMX-ML SAX parser** | capacity of ``rsdmx`` to rely on the Simple API for XML (SAX) event-driven XML styler, as additional SDMX-ML parsing functionality. Currently the approach relies on ``XPath`` and requires to load the complete SDMX-ML document tree in R. The ``SAX`` approach intends to provide ``rsdmx`` with the capacity to read huge datasets without leading to R memory leak issues. Such enhancement would provide an added value, especially where ``xml`` data becomes really huge, and where ``rsdmx`` intends to be used in the context of web-services. This enhancement will make ``rsdmx`` very flexible in the way it can read the ``SDMX`` data from the web | [#36](https://github.com/opensdmx/rsdmx/issues/36)
+**SDMX-ML ObsTime Date format** | In datasets, there is a need to coerce observation Time into appropriate date format. Such coercing requires a generic functionality that takes into consideration time granularity specific to datasets, using time format information inherited from the datasource or through time pattern identification|[#37](https://github.com/opensdmx/rsdmx/issues/37)
+
 <a name="user_guide"/>
-### 4. User guide
+### 6. User guide
 ***
 
 <a name="install_guide"/>
-#### 4.1 How to install RSDMX in R
+#### 6.1 How to install RSDMX in R
 
 The package installation requires at least R 2.15 and installing the devtools package
 ```
@@ -113,7 +138,7 @@ install_github("rsdmx", "opensdmx")
 ```
 
 <a name="examples"/>
-#### 4.2 Examples
+#### 6.2 Examples
 
 **SDMX DataSets**
 * Example 1: Read data from [FAO data portal](http://data.fao.org/sdmx/index.html)
@@ -179,12 +204,12 @@ codelist <- as.data.frame(slot(dsd, "codelists"), codelistId = "CL_TABLE1_FLOWS"
 concepts <- as.data.frame(slot(dsd, "concepts"))
 ```
 <a name="R_doc"/>
-#### 4.3 R package documentation
+#### 6.3 R package documentation
 
 The package embedds R documentation accessible from the R console (e.g. doing ``?readSDMX``), or as PDF documentation available, once installed, in the package directory.
 
 <a name="mailinglist_user"/>
-#### 4.4 User mailing list
+#### 6.4 User mailing list
 
 A google group / mailing list is available for users here: [https://groups.google.com/forum/#!forum/rsdmx](https://groups.google.com/forum/#!forum/rsdmx)
 
@@ -193,11 +218,11 @@ To send a post, use: [rsdmx@googlegroups.com](rsdmx@googlegroups.com)
 To unsubscribe, send an email to: [rsdmx+unsubscribe@googlegroups.com](rsdmx+unsubscribe@googlegroups.com)
 
 <a name="developer_guide"/>
-### 5. Developer guide
+### 7. Developer guide
 ***
 
 <a name="package_contributions"/>
-#### 5.1 How to contribute
+#### 7.1 How to contribute
 
 Here some guidelines how to contribute to the package:
 * the first step is to write a post on the dev mailing list to discuss the enhancement and the how-to
@@ -207,7 +232,7 @@ Here some guidelines how to contribute to the package:
 * once you commited all the work, with a successfull package building made with ``R CMD check``, you can do a pull request
 
 <a name="package_unit_tests"/>
-#### 5.2 Unit tests
+#### 7.2 Unit tests
 * Each new feature should be accompanied with unit tests, by using the ```testthat``` R package.
 * For each R-script file named ```script.R```, a correspond test file should be created in ```tests/testthat``` directory, using the writing convention ```test_<script>.R```
 * The ```test_<script>.R``` should have the following structure:
@@ -227,7 +252,7 @@ test_that("Test2",{
 })
 ```
 <a name="package_build_tests"/>
-#### 5.3 Build tests
+#### 7.3 Build tests
 * After any modification of the source code (bug fix, enhancement, added feature), a package build should be tested by the developer using the command ```R CMD check``` (requires installation of an R instance and RTools). The option ``--as-cran`` should be enabled to ensure the updated package will be later accepted by [CRAN](http://cran.r-project.org/). Such program will run a set of check operations required for a proper package build, including the unit tests.
 * In order to guarantee a proper R package build, the R CMD check will be performed automatically after each commit, through Travis Continuous Integration (see [https://travis-ci.org/opensdmx/rsdmx](https://travis-ci.org/opensdmx/rsdmx)). This second build test is required to ensure users will be able to successfully install the package from Github.
 
@@ -241,7 +266,7 @@ master | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=master
 0.1 | [![Build Status](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.1)](https://travis-ci.org/opensdmx/rsdmx.svg?branch=0.1)
 
 <a name="mailinglist_dev"/>
-#### 5.4 Developers mailing list
+#### 7.4 Developers mailing list
 
 A google group / mailing list is available for discussing developments here: [https://groups.google.com/forum/#!forum/rsdmx-dev](https://groups.google.com/forum/#!forum/rsdmx)
 
@@ -251,33 +276,8 @@ To unsubscribe, send an email to: [rsdmx-dev+unsubscribe@googlegroups.com](rsdmx
 
 
 <a name="package_issues"/>
-### 6. Issue reporting
+### 8. Issue reporting
 ***
 
 Issues can be reported at https://github.com/opensdmx/rsdmx/issues
-
-<a name="package_credits"/>
-### 7. Credits
-***
-
-Did you use ``rsdmx`` in your work?
-
-We would be very grateful if you can add a citation in your published work. By citing ``rsdmx``, beyond acknowledging the work, you contribute to make it more visible and guarantee its growing and sustainability. For this, please use the DOI [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.11551.png)](http://dx.doi.org/10.5281/zenodo.11551)
-
-Don't forget to [star](https://github.com/opensdmx/rsdmx/star) the project!
-
-<a name="package_development_funding"/>
-### 8. Fundings
-***
-
-The [rsdmx](https://github.com/opensdmx/rsdmx) package is borned from a volunteer development initiative to facilitate accessing and analyzing SDMX-ML data in R. At this stage, the project offers some functionalities to reach this objective.
-
-Currently, the project is seeking for **funding opportunities** in order to make the package growing with **new functionalities**, **improvements**, guarantee a **quality maintenance** of the R package and users support, hence ensuring the sustainability of the [rsdmx](https://github.com/opensdmx/rsdmx) project. If you wish to **donate** to acknowledge for the work accomplished, please contact us.
-
-Here below a list of enhancements for which we seek funds:
-
-Enhancement | Description | Ticket
-------------|-------------| ------
-**SDMX-ML SAX parser** | capacity of ``rsdmx`` to rely on the Simple API for XML (SAX) event-driven XML styler, as additional SDMX-ML parsing functionality. Currently the approach relies on ``XPath`` and requires to load the complete SDMX-ML document tree in R. The ``SAX`` approach intends to provide ``rsdmx`` with the capacity to read huge datasets without leading to R memory leak issues. Such enhancement would provide an added value, especially where ``xml`` data becomes really huge, and where ``rsdmx`` intends to be used in the context of web-services. | [#36](https://github.com/opensdmx/rsdmx/issues/36)
-**SDMX-ML ObsTime Date format** | In datasets, there is a need to coerce observation Time into appropriate date format. Such coercing requires a generic functionality that takes into consideration time granularity specific to datasets, using time format information inherited from the datasource or through time pattern identification|[#37](https://github.com/opensdmx/rsdmx/issues/37)
 
