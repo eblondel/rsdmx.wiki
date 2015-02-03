@@ -12,19 +12,19 @@ Do you use ``rsdmx``? your feedback on it is welcome! You may consider to:
 [**1. Overview & Vision**](#package_overview)<br/>
 [**2. Package status**](#package_status)<br/>
 [**3. Success stories**](#success_stories)<br/>
-[**4. User guide**](#user_guide)<br/>
-[4.1 Install rsdmx](#install_guide)<br/>
-[4.2 Examples](#examples)<br/>
-[4.3 R documentation](#R_doc)<br/>
-[4.4 User mailing list](#mailinglist_user)<br/>
-[**5. Developer guide**](#developer_guide)<br/>
-[5.1 How to contribute](#package_contributions)<br/>
-[5.2 Unit tests](#package_unit_tests)<br/>
-[5.3 Build tests](#package_build_tests)<br/>
-[5.4 Developers mailing list](#mailinglist_dev)<br/>
-[**6. Issue reporting**](#package_issues)<br/>
-[**7. Credits**](#package_credits)<br/>
-[**8. Fundings**](#package_development_funding)<br/>
+[**4. Credits**](#package_credits)<br/>
+[**5. Fundings**](#package_development_funding)<br/>
+[**6. User guide**](#user_guide)<br/>
+[6.1 Install rsdmx](#install_guide)<br/>
+[6.2 Examples](#examples)<br/>
+[6.3 R documentation](#R_doc)<br/>
+[6.4 User mailing list](#mailinglist_user)<br/>
+[**7. Developer guide**](#developer_guide)<br/>
+[7.1 How to contribute](#package_contributions)<br/>
+[7.2 Unit tests](#package_unit_tests)<br/>
+[7.3 Build tests](#package_build_tests)<br/>
+[7.4 Developers mailing list](#mailinglist_dev)<br/>
+[**8. Issue reporting**](#package_issues)<br/>
 
 <a name="package_overview"/>
 ### 1. Overview and vision
