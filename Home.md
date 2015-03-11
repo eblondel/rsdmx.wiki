@@ -50,7 +50,7 @@ Reading SDMX-ML documents is very useful when you need to extract and analyze da
 
 **SDMX-ML Format, and more ?**
 
-``rsdmx`` developments follow an iterative approach. _In a first phase_, [rsdmx](https://github.com/opensdmx/rsdmx) intends to provide a high-level ``readSDMX`` functionality to read/parse SDMX data and metadata, hence, its primary objective is to be a **SDMX-ML format abstraction library**. Other formats, like SDMX-EDI or SDMX-JSON could be considered at later stage.
+``rsdmx`` developments follow an iterative approach. _In a first phase_, [rsdmx](https://github.com/opensdmx/rsdmx) intends to provide a low-level ``readSDMX`` functionality to read/parse SDMX data and metadata, hence, its primary objective is to be a **SDMX-ML format abstraction library**. Other formats, like SDMX-EDI or SDMX-JSON could be considered at later stage.
 
 <a name="package_status"/>
 ### 2. Development status
