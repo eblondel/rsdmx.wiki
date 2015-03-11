@@ -46,9 +46,9 @@ Moreover, reading SDMX-ML is one thing, but discovering and accessing SDMX data 
 
 **Towards a SDMX-ML document writer ?**
 
-Reading SDMX-ML documents is very useful when you need to extract and analyze data from scattered sources. What about writing? Indeed, SDMX-ML remains an **exchange format**, having the capacity to write R objects (such as ``data.frame``) would be a step forward in statistical data exchange. One objective of ``rsdmx`` is to provide a SDMX-ML ``writer`` to let R users export. In same way a user could read data with ``readSDMX``, he could write some data analysis output with ``writeSDMX``?
+Reading SDMX-ML documents is very useful when you need to extract and analyze data from scattered sources. What about writing? Indeed, SDMX-ML remains an **exchange format**, having the capacity to write R objects (such as ``data.frame``) would be a step forward in statistical data exchange. One objective of ``rsdmx`` is to provide a SDMX-ML ``writer`` to let R users export. In same way a user could read data with ``readSDMX``, he could write some data analysis output with ``writeSDMX``!
 
-** SDMX-ML Format, and more ?**
+**SDMX-ML Format, and more ?**
 
 ``rsdmx`` developments follow an iterative approach. _In a first phase_, [rsdmx](https://github.com/opensdmx/rsdmx) intends to provide a high-level ``readSDMX`` functionality to read/parse SDMX data and metadata, hence, its primary objective is to be a **SDMX-ML format abstraction library**. Other formats, like SDMX-EDI or SDMX-JSON could be considered at later stage.
 
