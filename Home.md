@@ -123,6 +123,7 @@ Enhancement | Description | Ticket
 ------------|-------------| ------
 **SDMX-ML SAX parser** | capacity of ``rsdmx`` to rely on the Simple API for XML (SAX) event-driven XML styler, as additional SDMX-ML parsing functionality. Currently the approach relies on ``XPath`` and requires to load the complete SDMX-ML document tree in R. The ``SAX`` approach intends to provide ``rsdmx`` with the capacity to read huge datasets without leading to R memory leak issues. Such enhancement would provide an added value, especially where ``xml`` data becomes really huge, and where ``rsdmx`` intends to be used in the context of web-services. This enhancement will make ``rsdmx`` very flexible in the way it can read the ``SDMX`` data from the web | [#36](https://github.com/opensdmx/rsdmx/issues/36)
 **SDMX-ML ObsTime Date format** | In datasets, there is a need to coerce observation Time into appropriate date format. Such coercing requires a generic functionality that takes into consideration time granularity specific to datasets, using time format information inherited from the datasource or through time pattern identification|[#37](https://github.com/opensdmx/rsdmx/issues/37)
+**SDMX-ML ``writeSDMX`` support** | Supporting a SDMX-ML document writer in R, to faciliate SDMX data exchange for R users.
 
 <a name="user_guide"/>
 ### 6. User guide
