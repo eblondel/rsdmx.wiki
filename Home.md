@@ -94,6 +94,7 @@ Deutsche Bundesbank|[Link](http://www.bundesbank.de/)
 US Federal Reserve|[Link](http://www.federalreserve.gov/)
 Federal Reserval Bank of New York|[Link](http://newyorkfed.org/)
 National Bank of Belgium|[Link](http://stat.nbb.be/)
+Sistema Nacional de Información Estadística y Geográfica de México (SNIEG)|[Link](http://www.snieg.mx/opendata/)
 
 The ``rsdmx`` package has also been used in the following projects:
 * [**iMarine data e-infrastructure**](http://www.i-marine.eu/Pages/Home.aspx) within R statistical analysis processings made available through Web Processing Services (WPS).
