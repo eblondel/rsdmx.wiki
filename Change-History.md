@@ -1,5 +1,9 @@
 ### [rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4) - ONGOING
 
+**_0.4-6_**
+
+> _Ongoing_
+
 **_0.4-5 (on CRAN)_**
 * [#43] (https://github.com/opensdmx/rsdmx/issues/43) Fix the ``GenericData`` parser
 
