@@ -30,6 +30,25 @@ Do you use ``rsdmx``? your feedback on it is welcome! You may consider to:
 ### 1. Overview and vision
 ***
 
+``rsdmx`` intends to develop an **iterative approach** in order to read SDMX data & medata documents. The [schema](#package_strategy) below illustrates the **current scope** of ``rsdmx`` and its **vision** to facilitate the use of SDMX data & metadata in R:
+
+<a name="package_strategy"/>
+<p align="center">
+  <img alt="rsdmx" src="https://raw.githubusercontent.com/opensdmx/rsdmx/master/doc/rsdmx.png"/>
+</p>
+
+**Low-level SDMX format abstraction library**
+* _Today_: Its **primary role** and current emphasis is to provide a **low-level SDMX format abstraction library**, supporting SDMX ``1.0``, ``2.0`` and ``2.1`` format standards. Such low-level offers a flexibility required to read SDMX data whatever their location (``web`` or ``local`` resources), and the way they are provided (through ``web-services``, or not), hence to guarantee that most of the SDMX datasources could be read in R
+* _SDMX-ML Format, and more ?_ Currently ``rsdmx`` focus on the SDMX-ML (_i.e._ SDMX - XML) format. Other formats, like SDMX-EDI or SDMX-JSON could considered at later stage.
+* _What abour writing SDMX documents ?_ Reading SDMX-ML documents is very useful when you need to extract and analyze data from scattered sources. What about writing? Indeed, SDMX-ML remains an **exchange format**, having the capacity to write R objects (such as ``data.frame``) would be a step forward in statistical data exchange. One possible future objective of ``rsdmx`` is to provide a SDMX-ML ``writer`` to let R users export their data to SDMX format. In same way a user could read data with ``readSDMX``, he could write some data analysis output with ``writeSDMX``!
+
+**SDMX Web-services interfaces**
+* Currently, ``rsdmx`` does not provide an interface to web-services that implement SDMX web-service standards. The main reason, is that many SDMX datasources are not provided through SDMX web-services: SDMX documents are published in an _adhoc_ manner (single SDMX datasets, zipped files); Some web-services also redirect to zipped SDMX files when the amount of data becomes huge; other documents are exchanged between people, etc... In order to guarantee that all SDMX datasources could be read in R, whatever they are ``local``, ``remote``, published with ``SDMX web-services``, or not, ``rsdmx`` started with a _flexible_, _generic_ low-level approach.
+* Building SDMX web-services interfaces with ``rsdmx`` is however considered in the package vision, as it would facilitate the interaction with SDMX-web-services and the data extraction, for those data sources that offer these web-services.
+
+**SDMX Graphic User Interfaces**
+* The logic path in the ``rsdmx`` vision is to make this SDMX data extraction and reading in R more ``user-friendly``. This is also considered under the scope of the package. Experiments using R ``shiny`` have been performed in this sense.
+
 **Object-oriented approach**
 
 ``rsdmx`` currently follows an approach based on ``S4`` classes and methods. Its means that the SDMX-ML object model is fully mapped to R. Beyond reading the SDMX content as ``data.frame``, ``rsdmx`` then allows to inherit all the associated information / metadata that is exhanged in SDMX-ML documents.
@@ -43,14 +62,6 @@ The main end-user functionality of ``rsdmx`` is a unique function, named ``readS
 Currently, each main SDMX R object instantiated according to the SDMX-ML document contains a ``slot`` (property) that contains the XML R object. In case of very large datasets, this could lead to memory issues. We are investigating how ``rsdmx`` could enhance its engine to use the XML event-driven ``xmlEventParse`` function not to load the complete XML tree in R, while maintaining the object-oriented approach.
 
 Moreover, reading SDMX-ML is one thing, but discovering and accessing SDMX data from web-services is another. Not all people know how to use SDMX web-services and related web protocols, and it is not necessarily straighforward for a user to prepare a SDMX query to get only the data he wants. _A future vision_ of the package is to extend the role of _SDMX format abstraction library_ to a _SDMX web-service R interface_, to facilitate the data discovery and data access for the R end-user.
-
-**Towards a SDMX-ML document writer ?**
-
-Reading SDMX-ML documents is very useful when you need to extract and analyze data from scattered sources. What about writing? Indeed, SDMX-ML remains an **exchange format**, having the capacity to write R objects (such as ``data.frame``) would be a step forward in statistical data exchange. One objective of ``rsdmx`` is to provide a SDMX-ML ``writer`` to let R users export. In same way a user could read data with ``readSDMX``, he could write some data analysis output with ``writeSDMX``!
-
-**SDMX-ML Format, and more ?**
-
-``rsdmx`` developments follow an iterative approach. _In a first phase_, [rsdmx](https://github.com/opensdmx/rsdmx) intends to provide a low-level ``readSDMX`` functionality to read/parse SDMX data and metadata, hence, its primary objective is to be a **SDMX-ML format abstraction library**. Other formats, like SDMX-EDI or SDMX-JSON could be considered at later stage.
 
 <a name="package_status"/>
 ### 2. Development status
