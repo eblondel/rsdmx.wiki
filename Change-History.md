@@ -1,6 +1,7 @@
 ### [rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4) - ONGOING
 
 **_0.4-6_**
+* [#51] (https://github.com/opensdmx/rsdmx/issues/50) Add ``SDMXDataStructureDefinition`` support in ``SDMX`` ``2.1`` standard format
 * [#50] (https://github.com/opensdmx/rsdmx/issues/50) Add ``SDMXFooter`` ``SDMXFooterMessage`` support
 * [#47] (https://github.com/opensdmx/rsdmx/issues/47) Minor fixs in ``SDMXGenericData`` and ``SDMXCode`` parsers - enabling data from the [Statistics Canada](http://www.statcan.gc.ca/)
 
