@@ -1,6 +1,6 @@
 ### [rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4) - ONGOING
 
-**_0.4-6 (pending CRAN submission)_**
+**_0.4-6 (on CRAN)_**
 * [#52] (https://github.com/opensdmx/rsdmx/issues/52) Issue with ``nchar`` - Errors with new R-devel
 * [#51] (https://github.com/opensdmx/rsdmx/issues/50) Add ``SDMXDataStructureDefinition`` support in ``SDMX`` ``2.1`` standard format
 * [#50] (https://github.com/opensdmx/rsdmx/issues/50) Add ``SDMXFooter`` ``SDMXFooterMessage`` support
