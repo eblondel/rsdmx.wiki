@@ -226,10 +226,10 @@ concepts <- as.data.frame(slot(dsd, "concepts"))
 <a name="usecases"/>
 #### 6.3 Community use cases
 
-Link | Description
+Description | Link
 -----|------------
-[http://rbagd.eu/2015-03-28/downloading-data-with-sdmx-protocol-from-r.html](http://rbagd.eu/2015-03-28/downloading-data-with-sdmx-protocol-from-r.html)|A good introduction to the SDMX standard and the use of [rsdmx](https://github.com/opensdmx/rsdmx) to facilitate SDMX data extraction in R.
-[https://github.com/rbagd/eu-unemployment](https://github.com/rbagd/eu-unemployment)|A nice example on how to extract multiple SDMX unemployment timeseries, merge them and display statistics in graphs & maps
+A good introduction to the SDMX standard and the use of [rsdmx](https://github.com/opensdmx/rsdmx) to facilitate SDMX data extraction in R. | [Link](http://rbagd.eu/2015-03-28/downloading-data-with-sdmx-protocol-from-r.html)
+A nice example on how to use [rsdmx](https://github.com/opensdmx/rsdmx) to extract multiple SDMX unemployment timeseries, merge them and then display statistics in graphs & maps | [Link](https://github.com/rbagd/eu-unemployment)
 
 <a name="R_doc"/>
 #### 6.4 R package documentation
