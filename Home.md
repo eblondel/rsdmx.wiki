@@ -17,8 +17,9 @@ Do you use ``rsdmx``? your feedback on it is welcome! You may consider to:
 [**6. User guide**](#user_guide)<br/>
 [6.1 Install rsdmx](#install_guide)<br/>
 [6.2 Examples](#examples)<br/>
-[6.3 R documentation](#R_doc)<br/>
-[6.4 User mailing list](#mailinglist_user)<br/>
+[6.3 Community use cases](#usecases)<br/>
+[6.4 R documentation](#R_doc)<br/>
+[6.5 User mailing list](#mailinglist_user)<br/>
 [**7. Developer guide**](#developer_guide)<br/>
 [7.1 How to contribute](#package_contributions)<br/>
 [7.2 Unit tests](#package_unit_tests)<br/>
@@ -221,13 +222,22 @@ codelist <- as.data.frame(slot(dsd, "codelists"), codelistId = "CL_TABLE1_FLOWS"
 #get concepts from DSD
 concepts <- as.data.frame(slot(dsd, "concepts"))
 ```
+
+<a name="usecases"/>
+#### 6.3 Community use cases
+
+Link | Description
+-----|------------
+[http://rbagd.eu/2015-03-28/downloading-data-with-sdmx-protocol-from-r.html](http://rbagd.eu/2015-03-28/downloading-data-with-sdmx-protocol-from-r.html)|A good introduction to the SDMX standard and the use of [rsdmx](https://github.com/opensdmx/rsdmx) to facilitate SDMX data extraction in R.
+[https://github.com/rbagd/eu-unemployment](https://github.com/rbagd/eu-unemployment)|A nice example on how to extract multiple SDMX unemployment timeseries, merge them and display statistics in graphs & maps
+
 <a name="R_doc"/>
-#### 6.3 R package documentation
+#### 6.4 R package documentation
 
 The package embedds R documentation accessible from the R console (e.g. doing ``?readSDMX``), or as PDF documentation available, once installed, in the package directory.
 
 <a name="mailinglist_user"/>
-#### 6.4 User mailing list
+#### 6.5 User mailing list
 
 A google group / mailing list is available for users here: [https://groups.google.com/forum/#!forum/rsdmx](https://groups.google.com/forum/#!forum/rsdmx)
 
