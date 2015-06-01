@@ -159,30 +159,24 @@ install_github("rsdmx", "opensdmx")
 <a name="examples"/>
 #### 6.2 Examples
 
-**SDMX DataSets**
-* Read _remote_ data from [FAO data portal](http://data.fao.org/sdmx/index.html)
+##### Read _remote_ datasets
+
+The following code shows you how to read a dataset from the [FAO data portal](http://data.fao.org/sdmx/index.html): [http://data.fao.org/sdmx/repository/data/CROP_PRODUCTION/.156.5312../FAO?startPeriod=2008&endPeriod=2008](http://data.fao.org/sdmx/repository/data/CROP_PRODUCTION/.156.5312../FAO?startPeriod=2008&endPeriod=2008)
 ```R
 myUrl <- "http://data.fao.org/sdmx/repository/data/CROP_PRODUCTION/.156.5312../FAO?startPeriod=2008&endPeriod=2008"
 dataset <- readSDMX(myUrl)
 stats <- as.data.frame(dataset) 
 ```
-* Read _remote_ data from [OECD StatExtracts portal](http://stats.oecd.org)
-```R
-dataURL <- "http://stats.oecd.org/restsdmx/sdmx.ashx/GetData/MIG/TOT../OECD?startTime=2000&endTime=2011"
-sdmx <- readSDMX(dataURL)
-stats <- as.data.frame(sdmx)
-head(stats)
-```
-* Read _remote_ data from [EUROSTAT portal](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1)
-```R
-dataURL <- "http://ec.europa.eu/eurostat/SDMX/diss-web/rest/data/cdh_e_fos/..PC.FOS1.BE/?startperiod=2005&endPeriod=2011 "
-sdmx <- readSDMX(dataURL)
-stats <- as.data.frame(sdmx)
-head(stats)
-```
 
-* Read _local_ data (bulk download from [EUROSTAT portal](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1))
+Try it out with other datasources!
+* [**OECD StatExtracts portal**](http://stats.oecd.org): [http://stats.oecd.org/restsdmx/sdmx.ashx/GetData/MIG/TOT../OECD?startTime=2000&endTime=2011](http://stats.oecd.org/restsdmx/sdmx.ashx/GetData/MIG/TOT../OECD?startTime=2000&endTime=2011)
+* [**EUROSTAT portal**](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1): [http://ec.europa.eu/eurostat/SDMX/diss-web/rest/data/cdh_e_fos/..PC.FOS1.BE/?startperiod=2005&endPeriod=2011](http://ec.europa.eu/eurostat/SDMX/diss-web/rest/data/cdh_e_fos/..PC.FOS1.BE/?startperiod=2005&endPeriod=2011)
+* [**European Central Bank (ECB)**](https://sdw-wsrest.ecb.europa.eu): [https://sdw-wsrest.ecb.europa.eu/service/data/DD/M.SE.BSI_STF.RO.4F_N](https://sdw-wsrest.ecb.europa.eu/service/data/DD/M.SE.BSI_STF.RO.4F_N)
 
+
+##### Read _local_ datasets
+
+This example shows you how to use ``rsdmx`` with _local_ SDMX files, previously downloaded from [EUROSTAT](http://ec.europa.eu/eurostat)
 ```R
 #bulk download from Eurostat
 tf <- tempfile(tmpdir = tdir <- tempdir()) #temp file and folder
@@ -195,15 +189,6 @@ head(stats)
 
 ```
 
-* Read _remote_ data from the [European Central Bank (ECB)](https://sdw-wsrest.ecb.europa.eu)
-```R
-dataURL <- "https://sdw-wsrest.ecb.europa.eu/service/data/DD/M.SE.BSI_STF.RO.4F_N"
-sdmx <- readSDMX(dataURL)
-stats <- as.data.frame(sdmx)
-head(stats)
-```
-**Note**: In this last example, the resource is get through the ``https`` protocol, and requires rsdmx 0.4-3 (last fix) to make it working. This change is currently not available in the CRAN rsdmx distribution. To use ``https`` web-resources, please temporarily install ``rsdmx`` from Github (see [how to install from Github](#install_guide))
-
 **SDMX Concepts**
 * Read concept schemes from [FAO data portal](http://data.fao.org/sdmx/index.html)
 ```R
@@ -213,7 +198,7 @@ csdf <- as.data.frame(csobj)
 head(csdf)
 ```
 
-**SDMX CodeList**
+**SDMX Codelists**
 * Read codelists from [FAO data portal](http://data.fao.org/sdmx/index.html)
 ```R
 clUrl <- "http://data.fao.org/sdmx/registry/codelist/FAO/CL_FAO_MAJOR_AREA/0.1"
@@ -241,7 +226,7 @@ concepts <- as.data.frame(slot(dsd, "concepts"))
 #### 6.3 Community use cases
 
 Description | Link
------|------------
+------------|------
 A good introduction to the SDMX standard and the use of [rsdmx](https://github.com/opensdmx/rsdmx) to facilitate SDMX data extraction in R. | [Link](http://rbagd.eu/2015-03-28/downloading-data-with-sdmx-protocol-from-r.html)
 A nice example on how to use [rsdmx](https://github.com/opensdmx/rsdmx) to extract multiple SDMX unemployment timeseries, merge them and then display statistics in graphs & maps | [Link](https://github.com/rbagd/eu-unemployment)
 
