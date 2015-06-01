@@ -160,20 +160,20 @@ install_github("rsdmx", "opensdmx")
 #### 6.2 Examples
 
 **SDMX DataSets**
-* Example 1: Read data from [FAO data portal](http://data.fao.org/sdmx/index.html)
+* Read _remote_ data from [FAO data portal](http://data.fao.org/sdmx/index.html)
 ```R
 myUrl <- "http://data.fao.org/sdmx/repository/data/CROP_PRODUCTION/.156.5312../FAO?startPeriod=2008&endPeriod=2008"
 dataset <- readSDMX(myUrl)
 stats <- as.data.frame(dataset) 
 ```
-* Example 2: Read data from [OECD StatExtracts portal](http://stats.oecd.org)
+* Read _remote_ data from [OECD StatExtracts portal](http://stats.oecd.org)
 ```R
 dataURL <- "http://stats.oecd.org/restsdmx/sdmx.ashx/GetData/MIG/TOT../OECD?startTime=2000&endTime=2011"
 sdmx <- readSDMX(dataURL)
 stats <- as.data.frame(sdmx)
 head(stats)
 ```
-* Example 3: Read data from [EUROSTAT portal](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1)
+* Read _remote_ data from [EUROSTAT portal](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1)
 ```R
 dataURL <- "http://ec.europa.eu/eurostat/SDMX/diss-web/rest/data/cdh_e_fos/..PC.FOS1.BE/?startperiod=2005&endPeriod=2011 "
 sdmx <- readSDMX(dataURL)
@@ -181,7 +181,21 @@ stats <- as.data.frame(sdmx)
 head(stats)
 ```
 
-* Example 4: Read data from the [European Central Bank (ECB)](https://sdw-wsrest.ecb.europa.eu)
+* Read _local_ data (bulk download from [EUROSTAT portal](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1))
+
+```R
+#bulk download from Eurostat
+tf <- tempfile(tmpdir = tdir <- tempdir()) #temp file and folder
+download.file("http://ec.europa.eu/eurostat/estat-navtree-portlet-prod/BulkDownloadListing?sort=1&file=data%2Frd_e_gerdsc.sdmx.zip", tf)
+sdmx_files <- unzip(tf, exdir = tdir)
+
+sdmx <- readSDMX(sdmx_files[2], isURL = FALSE)
+stats <- as.data.frame(sdmx)
+head(stats)
+
+```
+
+* Read _remote_ data from the [European Central Bank (ECB)](https://sdw-wsrest.ecb.europa.eu)
 ```R
 dataURL <- "https://sdw-wsrest.ecb.europa.eu/service/data/DD/M.SE.BSI_STF.RO.4F_N"
 sdmx <- readSDMX(dataURL)
