@@ -181,7 +181,7 @@ Try it out with other datasources!
 
 ##### Read _local_ datasets
 
-This example shows you how to use ``rsdmx`` with _local_ SDMX files, previously downloaded from [EUROSTAT](http://ec.europa.eu/eurostat)
+This example shows you how to use ``rsdmx`` with _local_ SDMX files, previously downloaded from [EUROSTAT](http://ec.europa.eu/eurostat).
 ```R
 #bulk download from Eurostat
 tf <- tempfile(tmpdir = tdir <- tempdir()) #temp file and folder
@@ -193,6 +193,8 @@ stats <- as.data.frame(sdmx)
 head(stats)
 
 ```
+
+A similar use case is the download of ``SDMX`` data and metadata from the [UN data portal](http://data.un.org/Host.aspx?Content=API). For information, in such case, the ``XML`` files are wrapped in a ``SOAP`` request response, however ``rsdmx`` provides a convenience mechanism to detect and read the embedded ``SDMX-ML`` message.
 
 **SDMX Concepts**
 * Read concept schemes from [FAO data portal](http://data.fao.org/sdmx/index.html)
