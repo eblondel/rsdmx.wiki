@@ -1,7 +1,7 @@
 ### [rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4) - ONGOING
 
 **_0.4-7 (pending revision)_**
-* [#56] (https://github.com/opensdmx/rsdmx/issues/56) Add SOAP response handler in readSDMX - enabling data from the [UN data portal](http://data.un.org/Host.aspx?Content=API)
+* [#56] (https://github.com/opensdmx/rsdmx/issues/56) Add SOAP response convenience handler in readSDMX - enabling data from the [UN data portal](http://data.un.org/Host.aspx?Content=API)
 * [#55] (https://github.com/opensdmx/rsdmx/issues/55) Remove internal functions from ``NAMESPACE``
 * [#54] (https://github.com/opensdmx/rsdmx/issues/54) Add quickstart vignette
 
