@@ -1,6 +1,7 @@
 ### [rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4) - ONGOING
 
 **_0.4-7 (pending revision)_**
+* [#58] (https://github.com/opensdmx/rsdmx/issues/58) Add control to skip utf8 BOM
 * [#57] (https://github.com/opensdmx/rsdmx/issues/57) Support for ``StructureSpecificData`` message type - enabling data from [Spanish National Statistics Institute](http://www.ine.es/fmi/nsdp.htm)
 * [#56] (https://github.com/opensdmx/rsdmx/issues/56) Add SOAP response convenience handler in readSDMX - enabling data from the [UN data portal](http://data.un.org/Host.aspx?Content=API)
 * [#55] (https://github.com/opensdmx/rsdmx/issues/55) Remove internal functions from ``NAMESPACE``
