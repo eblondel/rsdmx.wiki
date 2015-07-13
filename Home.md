@@ -116,6 +116,7 @@ US Federal Reserve|[Link](http://www.federalreserve.gov/)
 Federal Reserval Bank of New York|[Link](http://newyorkfed.org/)
 
 The ``rsdmx`` package has also been used in the following projects:
+* [**SYRTO**](http://syrtoproject.eu/) project: Systemic Risk Tomography Signals, Measurements, Transmission Channels and Policy Interventions. The EC funded project uses rsdmx as part of its [data quality framework](http://syrtoproject.eu/wp-content/uploads/2015/04/dataquality.pdf)
 * [**iMarine data e-infrastructure**](http://www.i-marine.eu/Pages/Home.aspx) within R statistical analysis processings made available through Web Processing Services (WPS).
 * [**Live Labour Force**](http://hackerspace.govhack.org/content/live-labour-force) project, to allow reading SDMX datasets from the Australian Bureau of Statistics (ABS) portal (ABS.Stat). The project won the first prize in the category _Best Statistical Storytelling with ABS.Stat (API)_ at the [Australian GovHack 2014 edition](http://www.govhack.org/2014-winners).
 
