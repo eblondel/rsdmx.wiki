@@ -1,6 +1,8 @@
-### [rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4) - ONGOING
+### [rsdmx 0.5] (https://github.com/opensdmx/rsdmx/issues?milestone=5) - NEXT
 
-**_0.4-7 (pending revision)_**
+### [rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4)
+
+**_0.4-7 (on CRAN)_**
 * [#61] (https://github.com/opensdmx/rsdmx/issues/61) Update imports for CRAN submission
 * [#60] (https://github.com/opensdmx/rsdmx/issues/60) Make DataStructure/KeyFamilies SDMXTimeDimension as optional
 * [#58] (https://github.com/opensdmx/rsdmx/issues/58) Add control to skip utf8 BOM
