@@ -95,6 +95,7 @@ Name | SDMX Web resource
 -----|------------------
 UN data portal|[Link](http://data.un.org/Host.aspx?Content=API)
 UN Food & Agriculture Organization (FAO)|[Link](http://data.fao.org/sdmx/index.html)
+UN International Labour Organization (ILO) |[Link](http://www.ilo.org/ilostat/faces/home/statisticaldata/technical_page?_adf.ctrl-state=25zdozvi8_9&_afrLoop=1131342564621899)
 Organisation for Economic Co-operation and Development (OECD)| [Link](http://stats.oecd.org)
 EUROSTAT|[Link](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1)
 European Central Bank (ECB)|[Link](https://sdw-wsrest.ecb.europa.eu)
