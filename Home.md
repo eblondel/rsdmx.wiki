@@ -104,17 +104,18 @@ World Bank|[Link](http://databank.worldbank.org/data/home.aspx)
 
 * **national** data sources:
 
-Name | SDMX Web resource
------|------------------
-Australian Bureau of Statistics (ABS)|[Link](http://stat.abs.gov.au/)
-National Bank of Belgium|[Link](http://stat.nbb.be/)
-Statistics Canada|[Link](http://www.statcan.gc.ca/)
-Deutsche Bundesbank|[Link](http://www.bundesbank.de/)
-Instituto Nacional de Estadística (España)|[Link](http://www.ine.es/fmi/nsdp.htm)
-Sistema Nacional de Información Estadística y Geográfica de México (SNIEG)|[Link](http://www.snieg.mx/opendata/)
-UK's Office of National Statistics (ONS)|[Link](https://www.ons.gov.uk/ons/apiservice/web/apiservice/home)
-US Federal Reserve|[Link](http://www.federalreserve.gov/)
-Federal Reserval Bank of New York|[Link](http://newyorkfed.org/)
+Country | Name | SDMX Web resource
+--------|------|------------------
+Australia|Australian Bureau of Statistics (ABS)|[Link](http://stat.abs.gov.au/)
+Belgium|National Bank of Belgium|[Link](http://stat.nbb.be/)
+Canada|Statistics Canada|[Link](http://www.statcan.gc.ca/)
+Deutshland|Deutsche Bundesbank|[Link](http://www.bundesbank.de/)
+France|Institut National de la Statistique et des Etudes Economiques (INSEE)|[Link](http://www.bdm.insee.fr/bdm2/statique?page=sdmx)
+Mexico|Sistema Nacional de Información Estadística y Geográfica de México (SNIEG)|[Link](http://www.snieg.mx/opendata/)
+Spain|Instituto Nacional de Estadística (España)|[Link](http://www.ine.es/fmi/nsdp.htm)
+UK|UK's Office of National Statistics (ONS)|[Link](https://www.ons.gov.uk/ons/apiservice/web/apiservice/home)
+USA|US Federal Reserve|[Link](http://www.federalreserve.gov/)
+USA|Federal Reserval Bank of New York|[Link](http://newyorkfed.org/)
 
 The ``rsdmx`` package has also been used in the following projects:
 * [**SYRTO**](http://syrtoproject.eu/) project: Systemic Risk Tomography Signals, Measurements, Transmission Channels and Policy Interventions. The EC funded project uses rsdmx as part of its [data quality framework](http://syrtoproject.eu/wp-content/uploads/2015/04/dataquality.pdf)
