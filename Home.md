@@ -1,7 +1,7 @@
 Welcome to the rsdmx wiki!
 
 [rsdmx](https://github.com/opensdmx/rsdmx) is a package to read SDMX data and metadata in R. The package is available for download in the [CRAN repository](http://cran.r-project.org/web/packages/rsdmx/index.html). For citation, please use [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.11551.png)](http://dx.doi.org/10.5281/zenodo.11551)
-
+DS
 Do you need support to use ``rsdmx``? You may consider to:
 * ask on [http://stackoverflow.com](http://stackoverflow.com/search?tab=newest&q=rsdmx) or using the rsdmx [mailing list](#mailinglist_user)
 * create a ticket in Github
@@ -215,6 +215,16 @@ clUrl <- "http://data.fao.org/sdmx/registry/codelist/FAO/CL_FAO_MAJOR_AREA/0.1"
 clobj <- readSDMX(clUrl)
 cldf <- as.data.frame(clobj)
 head(cldf)
+```
+
+**Data Structures (Key Families)**
+*Read the complete list of data structures (or key families) from the [OECD StatExtracts portal](http://stats.oecd.org)
+
+```R
+dsUrl <- "http://stats.oecd.org/restsdmx/sdmx.ashx/GetDataStructure/ALL"
+ds <- readSDMX(dsUrl)
+dsdf <- as.data.frame(ds)
+head(dsdf)
 ```
 
 **SDMX DataStructureDefinition (DSD)**
