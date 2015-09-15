@@ -1,6 +1,6 @@
 ### [rsdmx 0.5] (https://github.com/opensdmx/rsdmx/issues?milestone=5) - ONGOING
 
-**_0.5-0**
+**_0.5-0_ (on Github)**
 * [#65] (https://github.com/opensdmx/rsdmx/issues/65) Add as.data.frame method for DataStructures
 * [#64] (https://github.com/opensdmx/rsdmx/issues/64) SDMXComponents should be optional in DataStructures
 * [#63] (https://github.com/opensdmx/rsdmx/issues/63) Enable DataStructuresType as valid SDMXStructureType
