@@ -203,9 +203,9 @@ sapply(providers, function(x) slot(x, "agencyId"))
 
 It also also possible to create and add a new SDMX service providers in this list (so ``readSDMX`` can be aware of it). A provider can be created with the ``SDMXServiceProvider``, and is made of three parameters: an ``agencyId``, its ``name``, and a request ``builder``.
 
-The request builder can be created with ``SDMXRequestBuilder`` which takes 3 arguments: the ``baseUrl`` of the service endpoint, a ``suffix`` (either the ``agencyId`` has to be used as suffix in the web-request), and a ``handler`` function which will allow to build the web request.
+The request builder can be created with ``SDMXRequestBuilder`` which takes 3 arguments: the ``baseUrl`` of the service endpoint, a ``suffix`` logical parameter (either the ``agencyId`` has to be used as suffix in the web-request), and a ``handler`` function which will allow to build the web request.
 
-``rsdmx`` intends to provider specific request builder that embedds yet an handler function (not need to implement it), and is now attempting to provide a ``SDMXRESTRequestBuilder`` to build SDMX 2.1 REST web-requests. All this is still under experiments.
+``rsdmx`` intends to provider specific request builder that embedds yet an handler function (not need to implement it), and is now attempting to provide a ``SDMXRESTRequestBuilder`` to build SDMX REST web-requests. All this is still under experiments.
 
 Let's see it with an example:
 
@@ -253,7 +253,7 @@ oecd <- findSDMXServiceProvider("OECD")
 
 ##### readSDMX as helper function
 
-Now you know how to add a SDMX provider, you can consider using ``readSDMX`` without having to specifying a entire URL, but just by specifying the ``id`` of the provider, and the different query parameters to reach your SDMX document:
+Now you know how to add a SDMX provider, you can consider using ``readSDMX`` without having to specifying a entire URL, but just by specifying the ``agencyId`` of the provider, and the different query parameters to reach your SDMX document:
 
 ```{r, echo = FALSE}
 sdmx <- readSDMX(agencyId = "MYORG", operation = "data", key="MYSERIE",
