@@ -40,7 +40,7 @@ Do you use ``rsdmx``? your feedback is welcome! You may consider to:
 
 <a name="package_strategy"/>
 <p align="center">
-  <img alt="rsdmx" src="https://raw.githubusercontent.com/opensdmx/rsdmx/master/doc/rsdmx.png"/>
+  <img alt="rsdmx" src="https://raw.githubusercontent.com/opensdmx/rsdmx/master/doc/img/rsdmx.png"/>
 </p>
 
 **Low-level SDMX format abstraction library**
