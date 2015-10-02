@@ -1,7 +1,8 @@
 ### [rsdmx 0.5] (https://github.com/opensdmx/rsdmx/issues?milestone=5) - ONGOING
 
 **_0.5-0_ (on Github)**
-* [#45] (https://github/com/opensdmx/rsdmx/issues/45) Enable default data providers and ``readSDMX`` helper method
+* [#66] (https://github.com/opensdmx/rsdmx/issues/66) Make the vignette part of the package build
+* [#45] (https://github.com/opensdmx/rsdmx/issues/45) Enable default data providers and ``readSDMX`` helper method
 * [#65] (https://github.com/opensdmx/rsdmx/issues/65) Add as.data.frame method for DataStructures
 * [#64] (https://github.com/opensdmx/rsdmx/issues/64) SDMXComponents should be optional in DataStructures
 * [#63] (https://github.com/opensdmx/rsdmx/issues/63) Enable DataStructuresType as valid SDMXStructureType
