@@ -1,7 +1,7 @@
 Welcome to the rsdmx wiki!
 
-[rsdmx](https://github.com/opensdmx/rsdmx) is a package to read SDMX data and metadata in R. The package is available for download in the [CRAN repository](http://cran.r-project.org/web/packages/rsdmx/index.html). For citation, please use [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.11551.png)](http://dx.doi.org/10.5281/zenodo.11551)
-DS
+[rsdmx](https://github.com/opensdmx/rsdmx) is a package to read SDMX data and metadata in R. The package is available for download in the [CRAN repository](http://cran.r-project.org/web/packages/rsdmx/index.html). For citation, please use [![DOI](https://zenodo.org/badge/5183/opensdmx/rsdmx.svg)](https://zenodo.org/badge/latestdoi/5183/opensdmx/rsdmx)
+
 Do you need support to use ``rsdmx``? You may consider to:
 * ask on [http://stackoverflow.com](http://stackoverflow.com/search?tab=newest&q=rsdmx) or using the rsdmx [mailing list](#mailinglist_user)
 * create a ticket in Github
