@@ -3,7 +3,7 @@
 **_0.5-1_ (on Github - next to release on CRAN)**
 
 * [#71] (https://github.com/opensdmx/rsdmx/issues/71) ``as.data.frame`` method for available providers
-* [#70] (https://github.com/opensdmx/rsdmx/issues/70) Add ``scale`` and ``country```for a ``SDMXServiceProvider`` configuration
+* [#70] (https://github.com/opensdmx/rsdmx/issues/70) Add ``scale`` and ``country``for a ``SDMXServiceProvider`` configuration
 * [#69] (https://github.com/opensdmx/rsdmx/issues/69) Align parameter namings on SDMX web-service specifications
 * [#68] (https://github.com/opensdmx/rsdmx/issues/68) Standardize SDMX REST request builder (for 'data' resources)
 * [#67] (https://github.com/opensdmx/rsdmx/issues/67) Add web-service connector for UIS (UNESCO)
