@@ -2,6 +2,7 @@
 
 **_0.5-1_ (on Github - next to release on CRAN)**
 
+* [#73] (https://github.com/opensdmx/rsdmx/issues/73) Add NBB (Belgium) service provider
 * [#72] (https://github.com/opensdmx/rsdmx/issues/72) Support for REST web-service ``datastructure`` resource
 * [#71] (https://github.com/opensdmx/rsdmx/issues/71) ``as.data.frame`` method for available providers
 * [#70] (https://github.com/opensdmx/rsdmx/issues/70) Add ``scale`` and ``country``for a ``SDMXServiceProvider`` configuration
