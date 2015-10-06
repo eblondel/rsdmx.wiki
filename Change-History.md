@@ -1,6 +1,9 @@
 ### [rsdmx 0.5] (https://github.com/opensdmx/rsdmx/issues?milestone=5) - ONGOING
 
-**_0.5-0_ (on Github)**
+**_0.5-1_ (on Github - next to release on CRAN)**
+* [#67] (https://github.com/opensdmx/rsdmx/issues/67) Add web-service connector for UIS (UNESCO)
+
+**_0.5-0_ (on CRAN)**
 * [#66] (https://github.com/opensdmx/rsdmx/issues/66) Make the vignette part of the package build
 * [#45] (https://github.com/opensdmx/rsdmx/issues/45) Enable default data providers and ``readSDMX`` helper method
 * [#65] (https://github.com/opensdmx/rsdmx/issues/65) Add as.data.frame method for DataStructures
