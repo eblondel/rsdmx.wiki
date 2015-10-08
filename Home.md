@@ -107,7 +107,7 @@ World Bank|[Link](http://databank.worldbank.org/data/home.aspx)
 
 Country | Name | SDMX Web resource
 --------|------|------------------
-Australia|Australian Bureau of Statistics (ABS)|[Link](http://govhack.abs.gov.au/)
+Australia|Australian Bureau of Statistics (ABS)|[Link](http://stat.abs.gov.au/)
 Belgium|National Bank of Belgium|[Link](http://stat.nbb.be/)
 Canada|Statistics Canada|[Link](http://www.statcan.gc.ca/)
 Deutshland|Deutsche Bundesbank|[Link](http://www.bundesbank.de/)
