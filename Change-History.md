@@ -2,6 +2,7 @@
 
 **_0.5-1_ (on Github - next to release on CRAN)**
 
+* [#76] (https://github.com/opensdmx/rsdmx/issues/76) Support for SDMX REST dataflow resource
 * [#75] (https://github.com/opensdmx/rsdmx/issues/75) Add ABS (Australia) service provider
 * [#74] (https://github.com/opensdmx/rsdmx/issues/74) Add INSEE (France) service provider
 * [#73] (https://github.com/opensdmx/rsdmx/issues/73) Add NBB (Belgium) service provider
