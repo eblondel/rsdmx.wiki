@@ -76,7 +76,7 @@ The package currently allows to read SDMX ``datasets``, and ``data structure def
 
 A first support for ``MessageGroup`` type was enabled in order to read embedded generic or compact data.
 
-Tests were performed essentially using several data sources, such as [FAO](http://data.fao.org/sdmx/index.html), [OECD](http://stats.oecd.org),[EUROSTAT](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1), the [European Central Bank (ECB)](https://sdw-wsrest.ecb.europa.eu), and many others! Check the complete list [**here**](#success_stories)
+Tests were performed essentially using several data sources, such as [FAO](http://data.fao.org/sdmx/index.html), [OECD](http://stats.oecd.org),[EUROSTAT](http://ec.europa.eu/eurostat/web/sdmx-web-services/rest-sdmx-2.1), the [European Central Bank (ECB)](https://sdw-wsrest.ecb.europa.eu), and many others! Check the complete list [**here**](#success_stories)
 
 Check the [Change History] (https://github.com/opensdmx/rsdmx/wiki/Change-History) which provides a list of fixes and improvements by milestone.
 
@@ -98,7 +98,7 @@ UN data portal|[Link](http://data.un.org/Host.aspx?Content=API)
 UN Food & Agriculture Organization (FAO)|[Link](http://data.fao.org/sdmx/index.html)
 UN International Labour Organization (ILO) |[Link](http://www.ilo.org/ilostat/faces/home/statisticaldata/technical_page?_adf.ctrl-state=25zdozvi8_9&_afrLoop=1131342564621899)
 Organisation for Economic Co-operation and Development (OECD)| [Link](http://stats.oecd.org)
-EUROSTAT|[Link](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1)
+EUROSTAT|[Link](http://ec.europa.eu/eurostat/web/sdmx-web-services/rest-sdmx-2.1)
 European Central Bank (ECB)|[Link](https://sdw-wsrest.ecb.europa.eu)
 International Monetary Fund (IMF)|[Link](http://sdmxws.imf.org/Gateway2/)
 World Bank|[Link](http://databank.worldbank.org/data/home.aspx)
@@ -275,7 +275,7 @@ stats <- as.data.frame(dataset)
 
 Try it out with other datasources!
 * [**OECD StatExtracts portal**](http://stats.oecd.org): [http://stats.oecd.org/restsdmx/sdmx.ashx/GetData/MIG/TOT../OECD?startTime=2000&endTime=2011](http://stats.oecd.org/restsdmx/sdmx.ashx/GetData/MIG/TOT../OECD?startTime=2000&endTime=2011)
-* [**EUROSTAT portal**](http://epp.eurostat.ec.europa.eu/portal/page/portal/sdmx_web_services/getting_started/rest_sdmx_2.1): [http://ec.europa.eu/eurostat/SDMX/diss-web/rest/data/cdh_e_fos/..PC.FOS1.BE/?startperiod=2005&endPeriod=2011](http://ec.europa.eu/eurostat/SDMX/diss-web/rest/data/cdh_e_fos/..PC.FOS1.BE/?startperiod=2005&endPeriod=2011)
+* [**EUROSTAT portal**](http://ec.europa.eu/eurostat/web/sdmx-web-services/rest-sdmx-2.1): [http://ec.europa.eu/eurostat/SDMX/diss-web/rest/data/cdh_e_fos/..PC.FOS1.BE/?startperiod=2005&endPeriod=2011](http://ec.europa.eu/eurostat/SDMX/diss-web/rest/data/cdh_e_fos/..PC.FOS1.BE/?startperiod=2005&endPeriod=2011)
 * [**European Central Bank (ECB)**](https://sdw-wsrest.ecb.europa.eu): [https://sdw-wsrest.ecb.europa.eu/service/data/DD/M.SE.BSI_STF.RO.4F_N](https://sdw-wsrest.ecb.europa.eu/service/data/DD/M.SE.BSI_STF.RO.4F_N)
 * [**UN International Labour Organization (ILO)**](http://www.ilo.org/ilostat/faces/home/statisticaldata/technical_page?_adf.ctrl-state=25zdozvi8_9&_afrLoop=1131342564621899): [http://www.ilo.org/ilostat/sdmx/ws/rest/data/ILO,DF_CPI_FRA_CPI_TCPI_COI_RT/ALL?startPeriod=2000-01-01&endPeriod=2014-12-31](http://www.ilo.org/ilostat/sdmx/ws/rest/data/ILO,DF_CPI_FRA_CPI_TCPI_COI_RT/ALL?startPeriod=2000-01-01&endPeriod=2014-12-31)
 
