@@ -2,6 +2,7 @@
 
 **_0.5-1_ (on Github - next to release on CRAN)**
 
+* [#81] (https://github.com/opensdmx/rsdmx/issues/81) Support for ``CrossSectionalData`` message type 
 * [#80] (https://github.com/opensdmx/rsdmx/issues/80) Minor bug with multiple namespaces found
 * [#9] (https://github.com/opensdmx/rsdmx/issues/9) Oxygenize R documentation
 * [#76] (https://github.com/opensdmx/rsdmx/issues/76) Support for SDMX REST ``dataflow`` resource
