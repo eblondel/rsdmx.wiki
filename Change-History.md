@@ -1,6 +1,6 @@
 ### [rsdmx 0.5] (https://github.com/opensdmx/rsdmx/issues?milestone=5) - ONGOING
 
-**_0.5-1 (on CRAN)_**
+#### **_0.5-1 (on CRAN)_**
 
 * [#81] (https://github.com/opensdmx/rsdmx/issues/81) Support for ``CrossSectionalData`` message type 
 * [#80] (https://github.com/opensdmx/rsdmx/issues/80) Minor bug with multiple namespaces found
@@ -16,7 +16,7 @@
 * [#68] (https://github.com/opensdmx/rsdmx/issues/68) Standardize SDMX REST request builder (for 'data' resources)
 * [#67] (https://github.com/opensdmx/rsdmx/issues/67) Add web-service connector for UIS (UNESCO)
 
-**_0.5-0_ (on CRAN)**
+#### **_0.5-0 (on CRAN)_**
 * [#66] (https://github.com/opensdmx/rsdmx/issues/66) Make the vignette part of the package build
 * [#45] (https://github.com/opensdmx/rsdmx/issues/45) Enable default data providers and ``readSDMX`` helper method
 * [#65] (https://github.com/opensdmx/rsdmx/issues/65) Add as.data.frame method for DataStructures
@@ -25,7 +25,7 @@
 
 ### [rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4)
 
-**_0.4-7 (on CRAN)_**
+#### **_0.4-7 (on CRAN)_**
 * [#61] (https://github.com/opensdmx/rsdmx/issues/61) Update imports for CRAN submission
 * [#60] (https://github.com/opensdmx/rsdmx/issues/60) Make DataStructure/KeyFamilies SDMXTimeDimension as optional
 * [#58] (https://github.com/opensdmx/rsdmx/issues/58) Add control to skip utf8 BOM
@@ -34,27 +34,27 @@
 * [#55] (https://github.com/opensdmx/rsdmx/issues/55) Remove internal functions from ``NAMESPACE``
 * [#54] (https://github.com/opensdmx/rsdmx/issues/54) Add quickstart vignette
 
-**_0.4-6 (on CRAN)_**
+#### **_0.4-6 (on CRAN)_**
 * [#52] (https://github.com/opensdmx/rsdmx/issues/52) Issue with ``nchar`` - Errors with new R-devel
 * [#51] (https://github.com/opensdmx/rsdmx/issues/50) Add ``SDMXDataStructureDefinition`` support in ``SDMX`` ``2.1`` standard format
 * [#50] (https://github.com/opensdmx/rsdmx/issues/50) Add ``SDMXFooter`` ``SDMXFooterMessage`` support
 * [#47] (https://github.com/opensdmx/rsdmx/issues/47) Minor fixs in ``SDMXGenericData`` and ``SDMXCode`` parsers - enabling data from the [Statistics Canada](http://www.statcan.gc.ca/)
 
-**_0.4-5 (on CRAN)_**
+#### **_0.4-5 (on CRAN)_**
 * [#43] (https://github.com/opensdmx/rsdmx/issues/43) Fix the ``GenericData`` parser
 
-**_0.4-4 (on CRAN)_**
+#### **_0.4-4 (on CRAN)_**
 * [#41] (https://github.com/opensdmx/rsdmx/issues/41) Support for SDMX ``UtilityData`` - enabling data from the [Federal Reserve Bank of New York](http://newyorkfed.org)
 * [#40] (https://github.com/opensdmx/rsdmx/issues/40) Improve SDMX version 1.0 support - enabling data from the [Federal Reserve](http://www.federalreserve.gov)
 
-**_0.4-3 (on CRAN)_**
+#### **_0.4-3 (on CRAN)_**
 * [#39] (https://github.com/opensdmx/rsdmx/issues/39) Error in ``as.data.frame`` method for series with a single attribute
 * [#38] (https://github.com/opensdmx/rsdmx/issues/38) Enable ``readSDMX`` to work on ``https`` web-resources
 
-**_0.4-2 (on CRAN)_**
+#### **_0.4-2 (on CRAN)_**
 * [#35] (https://github.com/opensdmx/rsdmx/issues/35) Enable reading ECB data (support of SDMXMessageGroup dataset class wrapper to apply correct ``as.data.frame`` method)
 
-**_0.4-1 (on CRAN)_**
+#### **_0.4-1 (on CRAN)_**
 * [#34] (https://github.com/opensdmx/rsdmx/issues/34) Control xml validity of getURL result
 * [#33] (https://github.com/opensdmx/rsdmx/issues/33) enable SDMX 1.0 version & minor tests
 * [#32] (https://github.com/opensdmx/rsdmx/issues/32) improve ``CompactData`` as.data.frame method
