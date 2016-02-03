@@ -1,6 +1,6 @@
 ### [rsdmx 0.5] (https://github.com/opensdmx/rsdmx/issues?milestone=5) - ONGOING
 
-**_0.5-1_ (on Github - submitted for release on CRAN)**
+**_0.5-1 (on CRAN)_**
 
 * [#81] (https://github.com/opensdmx/rsdmx/issues/81) Support for ``CrossSectionalData`` message type 
 * [#80] (https://github.com/opensdmx/rsdmx/issues/80) Minor bug with multiple namespaces found
