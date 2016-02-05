@@ -102,6 +102,7 @@ EUROSTAT|[Link](http://ec.europa.eu/eurostat/web/sdmx-web-services/rest-sdmx-2.1
 European Central Bank (ECB)|[Link](https://sdw-wsrest.ecb.europa.eu)
 International Monetary Fund (IMF)|[Link](http://sdmxws.imf.org/Gateway2/)
 World Bank|[Link](http://databank.worldbank.org/data/home.aspx)
+Bank for International Settlements|[Link](http://stats.bis.org/bis-stats-tool/org.bis.stats.ui.StatsApplication/StatsApplication.html)
 
 * **national** data sources:
 
