@@ -117,7 +117,7 @@ Mexico|Sistema Nacional de Información Estadística y Geográfica de México (S
 Spain|Instituto Nacional de Estadística (España)|[Link](http://www.ine.es/fmi/nsdp.htm)
 UK|UK's Office of National Statistics (ONS)|[Link](https://www.ons.gov.uk/ons/apiservice/web/apiservice/home)
 USA|US Federal Reserve|[Link](http://www.federalreserve.gov/)
-USA|Federal Reserval Bank of New York|[Link](http://newyorkfed.org/)
+USA|Federal Reserval Bank of New York|[Link](https://www.newyorkfed.org/xml/index.html)
 
 The ``rsdmx`` package has also been used in the following projects:
 * [**SYRTO**](http://syrtoproject.eu/) project: Systemic Risk Tomography Signals, Measurements, Transmission Channels and Policy Interventions. The EC funded project uses rsdmx as part of its [data quality framework](http://syrtoproject.eu/wp-content/uploads/2015/04/dataquality.pdf)
