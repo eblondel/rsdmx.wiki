@@ -120,6 +120,12 @@ UK|UK's Office of National Statistics (ONS)|[Link](https://www.ons.gov.uk/ons/ap
 USA|US Federal Reserve|[Link](http://www.federalreserve.gov/)
 USA|Federal Reserval Bank of New York|[Link](https://www.newyorkfed.org/xml/index.html)
 
+* other data sources:
+
+Name | SDMX Web resource
+-----|------------------
+KNOEMA Knowledge Plateform|[Link](http://knoema.fr/api/1.0/sdmx)
+
 The ``rsdmx`` package has also been used in the following projects:
 * [**SYRTO**](http://syrtoproject.eu/) project: Systemic Risk Tomography Signals, Measurements, Transmission Channels and Policy Interventions. The EC funded project uses rsdmx as part of its [data quality framework](http://syrtoproject.eu/wp-content/uploads/2015/04/dataquality.pdf)
 * [**iMarine data e-infrastructure**](http://www.i-marine.eu/Pages/Home.aspx) within R statistical analysis processings made available through Web Processing Services (WPS).
