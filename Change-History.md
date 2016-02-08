@@ -1,5 +1,9 @@
 ### [rsdmx 0.5] (https://github.com/opensdmx/rsdmx/issues?milestone=5) - ONGOING
 
+#### **_0.5-2 (ongoing revision - on GitHub only)_**
+
+* [#82] (https://github.com/opensdmx/rsdmx/issues/82) Add [KNOEMA](http://knoema.fr/api/1.0/sdmx) service provider
+
 #### **_0.5-1 (on CRAN)_**
 
 * [#81] (https://github.com/opensdmx/rsdmx/issues/81) Support for ``CrossSectionalData`` message type 
