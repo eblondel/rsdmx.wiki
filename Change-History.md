@@ -10,6 +10,9 @@
 **New data providers**
 * [#82] (https://github.com/opensdmx/rsdmx/issues/82) Add [KNOEMA](http://knoema.fr/api/1.0/sdmx) service provider
 
+**Bugs fixing**
+* [#86] (https://github.com/opensdmx/rsdmx/issues/86) Wrong column names in Generic Data parser output
+
 #### **_0.5-1 (on CRAN)_**
 
 * [#81] (https://github.com/opensdmx/rsdmx/issues/81) Support for ``CrossSectionalData`` message type 
