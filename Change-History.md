@@ -2,6 +2,12 @@
 
 #### **_0.5-2 (ongoing revision - on GitHub only)_**
 
+**Core improvements**
+* [#82] (https://github.com/opensdmx/rsdmx/issues/82) Add ``as.data.frame`` method for ``SDMXComponents``
+* [#84] (https://github.com/opensdmx/rsdmx/issues/842) Capacity to enrich SDMX data ``data.frame`` with labels (from DSD)
+* [#83] (https://github.com/opensdmx/rsdmx/issues/83) Capacity to associate a DSD to an SDMX dataset
+
+**New data providers**
 * [#82] (https://github.com/opensdmx/rsdmx/issues/82) Add [KNOEMA](http://knoema.fr/api/1.0/sdmx) service provider
 
 #### **_0.5-1 (on CRAN)_**
