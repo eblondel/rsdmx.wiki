@@ -8,6 +8,7 @@
 * [#83] (https://github.com/opensdmx/rsdmx/issues/83) Capacity to associate a DSD to an SDMX dataset
 
 **New data providers**
+* [#87] (https://github.com/opensdmx/rsdmx/issues/87) Add [INEGI](http://www.snieg.mx/opendata/NSIRestService) (Mexico) service provider
 * [#82] (https://github.com/opensdmx/rsdmx/issues/82) Add [KNOEMA](http://knoema.fr/api/1.0/sdmx) service provider
 
 **Bugs fixing**
@@ -15,26 +16,37 @@
 
 #### **_0.5-1 (on CRAN)_**
 
-* [#81] (https://github.com/opensdmx/rsdmx/issues/81) Support for ``CrossSectionalData`` message type 
-* [#80] (https://github.com/opensdmx/rsdmx/issues/80) Minor bug with multiple namespaces found
-* [#9] (https://github.com/opensdmx/rsdmx/issues/9) Oxygenize R documentation
+**Core improvements**
+* [#81] (https://github.com/opensdmx/rsdmx/issues/81) Support for ``CrossSectionalData`` message type
 * [#76] (https://github.com/opensdmx/rsdmx/issues/76) Support for SDMX REST ``dataflow`` resource
-* [#75] (https://github.com/opensdmx/rsdmx/issues/75) Add ABS (Australia) service provider
-* [#74] (https://github.com/opensdmx/rsdmx/issues/74) Add INSEE (France) service provider
-* [#73] (https://github.com/opensdmx/rsdmx/issues/73) Add NBB (Belgium) service provider
 * [#72] (https://github.com/opensdmx/rsdmx/issues/72) Support for REST web-service ``datastructure`` resource
 * [#71] (https://github.com/opensdmx/rsdmx/issues/71) ``as.data.frame`` method for available providers
 * [#70] (https://github.com/opensdmx/rsdmx/issues/70) Add ``scale`` and ``country``for a ``SDMXServiceProvider`` configuration
 * [#69] (https://github.com/opensdmx/rsdmx/issues/69) Align parameter namings on SDMX web-service specifications
 * [#68] (https://github.com/opensdmx/rsdmx/issues/68) Standardize SDMX REST request builder (for 'data' resources)
-* [#67] (https://github.com/opensdmx/rsdmx/issues/67) Add web-service connector for UIS (UNESCO)
+
+**New data providers**
+* [#75] (https://github.com/opensdmx/rsdmx/issues/75) Add ABS (Australia) service provider
+* [#74] (https://github.com/opensdmx/rsdmx/issues/74) Add INSEE (France) service provider
+* [#73] (https://github.com/opensdmx/rsdmx/issues/73) Add NBB (Belgium) service provider
+* [#67] (https://github.com/opensdmx/rsdmx/issues/67) Add UIS (UNESCO) service provider
+
+**Bugs fixing**
+* [#80] (https://github.com/opensdmx/rsdmx/issues/80) Minor bug with multiple namespaces found
+
+**Others**
+* [#9] (https://github.com/opensdmx/rsdmx/issues/9) Oxygenize R documentation
 
 #### **_0.5-0 (on CRAN)_**
-* [#66] (https://github.com/opensdmx/rsdmx/issues/66) Make the vignette part of the package build
+
+**Core improvements**
 * [#45] (https://github.com/opensdmx/rsdmx/issues/45) Enable default data providers and ``readSDMX`` helper method
 * [#65] (https://github.com/opensdmx/rsdmx/issues/65) Add as.data.frame method for DataStructures
 * [#64] (https://github.com/opensdmx/rsdmx/issues/64) SDMXComponents should be optional in DataStructures
 * [#63] (https://github.com/opensdmx/rsdmx/issues/63) Enable DataStructuresType as valid SDMXStructureType
+
+**Others**
+* [#66] (https://github.com/opensdmx/rsdmx/issues/66) Make the vignette part of the package build
 
 ### [rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4)
 
