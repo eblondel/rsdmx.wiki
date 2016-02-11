@@ -3,10 +3,13 @@
 #### **_0.5-2 (ongoing revision - on GitHub only)_**
 
 **Core improvements**
-* [#82] (https://github.com/opensdmx/rsdmx/issues/82) Add ``as.data.frame`` method for ``SDMXComponents``
-* [#84] (https://github.com/opensdmx/rsdmx/issues/84) Capacity to enrich SDMX data ``data.frame`` with labels (from DSD)
-* [#83] (https://github.com/opensdmx/rsdmx/issues/83) Capacity to associate a DSD to an SDMX dataset; Add ``verbose`` parameter to ``readSDMX``
+
 * [#89] (https://github.com/opensdmx/rsdmx/issues/89) Enrich SDMXServiceProviders ``data.frame`` with builder/compliant properties
+* [#88](https://github.com/opensdmx/rsdmx/issues/89)Improve REST Request builders, providing ``SDMXRequestParams` object, and make customizable a SDMX request builder: additional ``formatter`` (for post-formatting of ``SDMXRequestParams``), ``handler``; Support of 3 core request builders ``SDMXREST20RequestBuilder``, ``SDMXREST21RequestBuilder``, ``SDMXDotStatRequestBuilder``
+* [#84] (https://github.com/opensdmx/rsdmx/issues/84) Capacity to enrich SDMX data ``data.frame`` with labels (from DSD)
+* [#83] (https://github.com/opensdmx/rsdmx/issues/83) Capacity to associate a DSD to an SDMX dataset; Add ``verbose``
+parameter to ``readSDMX``
+* [#82] (https://github.com/opensdmx/rsdmx/issues/82) Add ``as.data.frame`` method for ``SDMXComponents``
 
 **New data providers**
 * [#87] (https://github.com/opensdmx/rsdmx/issues/87) Add [INEGI](http://www.snieg.mx/opendata/NSIRestService) (Mexico) service provider
