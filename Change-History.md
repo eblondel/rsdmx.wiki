@@ -4,8 +4,9 @@
 
 **Core improvements**
 * [#82] (https://github.com/opensdmx/rsdmx/issues/82) Add ``as.data.frame`` method for ``SDMXComponents``
-* [#84] (https://github.com/opensdmx/rsdmx/issues/842) Capacity to enrich SDMX data ``data.frame`` with labels (from DSD)
-* [#83] (https://github.com/opensdmx/rsdmx/issues/83) Capacity to associate a DSD to an SDMX dataset
+* [#84] (https://github.com/opensdmx/rsdmx/issues/84) Capacity to enrich SDMX data ``data.frame`` with labels (from DSD)
+* [#83] (https://github.com/opensdmx/rsdmx/issues/83) Capacity to associate a DSD to an SDMX dataset; Add ``verbose`` parameter to ``readSDMX``
+* [#89] (https://github.com/opensdmx/rsdmx/issues/89) Enrich SDMXServiceProviders ``data.frame`` with builder/compliant properties
 
 **New data providers**
 * [#87] (https://github.com/opensdmx/rsdmx/issues/87) Add [INEGI](http://www.snieg.mx/opendata/NSIRestService) (Mexico) service provider
