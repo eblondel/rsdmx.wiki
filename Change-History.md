@@ -12,6 +12,7 @@ parameter to ``readSDMX``
 * [#82] (https://github.com/opensdmx/rsdmx/issues/82) Add ``as.data.frame`` method for ``SDMXComponents``
 
 **New data providers**
+* [#92] (https://github.com/opensdmx/rsdmx/issues/92) Add [IMF](http://sdmxws.imf.org/Gateway/Help.aspx) data provider
 * [#90] (https://github.com/opensdmx/rsdmx/issues/90) Add [UNDATA](http://data.un.org/WS/rest) data provider (UNSD)
 * [#87] (https://github.com/opensdmx/rsdmx/issues/87) Add [INEGI](http://www.snieg.mx/opendata/NSIRestService) (Mexico) service provider
 * [#82] (https://github.com/opensdmx/rsdmx/issues/82) Add [KNOEMA](http://knoema.fr/api/1.0/sdmx) service provider
