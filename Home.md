@@ -217,20 +217,45 @@ The request builder can be created with ``SDMXRequestBuilder`` which takes 3 arg
 
 Let's see it with an example:
 
-First create a request builder for our provider:
+First create a request builder for our provider: An ``SDMXRequestBuilder`` is built by specifying the following parameters:
+* ``regUrl`` and ``repoUrl`` respectively the URLs of the SDMX registry/repository. Although rsdmx offers the possibility to distinguish the different URLs (some data providers require it), both URLs will be generally the same.
+* ``formatter``: The formatter is a list of functions (one function per type of resource to be handled), and allows to pre-format the values of the SDMX request parameters (handled through a single ``SDMXRequestParams`` object). This is particularly useful for customization.
+* ``handler``: The handler is a list of functions (one function per type of resource to be handled), and allows to construct the SDMX resource request URL that will be invoked by rsdmx.
+* ``compliant``: a boolean property to indicate if the SDMX provider is compliant with SDMX web-service specifications
 
 ```{r, echo = FALSE}
 
 myBuilder <- SDMXRequestBuilder(
-  baseUrl = "http://www.myorg.org/sdmx",
-  suffix = TRUE,
-  handler = function(baseUrl, agencyId, suffix, operation, key, filter, suffix, start, end){
-    paste(baseUrl, operation, key, filter, paste0(agencyId, "?startPeriod=", start, "&endPeriod=", end), sep="/")
-  }
+  regUrl = "http://www.myorg.org/sdmx/registry",
+  repoUrl = "http://www.myorg.org/sdmx/repository",
+  formatter = list(
+    dataflow = function(obj){
+         obj@resourceId <- paste0("DF_",obj@resourceId)
+         return(obj)
+    },
+    datastructure = function(obj){
+         obj@resourceId <- paste0("DSD_",obj@resourceId)
+         return(obj)
+    },
+    data = function(obj){return(obj)}
+  ),
+  handler = list(
+    dataflow = function(obj){
+         req = sprintf("%s/%s/%s",obj@regUrl,obj@resource,obj@resourceId)
+         return(req)
+    },
+    datastructure = function(obj){
+         req = sprintf("%s/%s/%s",obj@regUrl,obj@resource,obj@resourceId)
+         return(req)
+    },
+    data = function(obj){
+         req = sprintf("%s/%s/%s",obj@regUrl,obj@resource,obj@flowRef)
+         return(req)
+    }
+  ),
+  compliant = FALSE
 )
 ```
-
-As you can see, we built a handler that will be in charge of creating a web-request such as [http://www.myorg.org/sdmx/operation/key/filter/suffix?startPeriod=start&endPeriod=end](http://www.myorg.org/sdmx/operation/key/filter/suffix?startPeriod=start&endPeriod=end)
 
 We can create a provider with the above request builder, and add it to the list of known SDMX service providers:
 
@@ -261,11 +286,11 @@ oecd <- findSDMXServiceProvider("OECD")
 
 ##### readSDMX as helper function
 
-Now you know how to add a SDMX provider, you can consider using ``readSDMX`` without having to specifying a entire URL, but just by specifying the ``agencyId`` of the provider, and the different query parameters to reach your SDMX document:
+Now you know how to add a SDMX provider, you can consider using ``readSDMX`` without having to specifying a entire URL, but just by specifying the ``providerId`` (agency Id of the provider), and the different query parameters to reach your SDMX document:
 
 ```{r, echo = FALSE}
 sdmx <- readSDMX(agencyId = "MYORG", operation = "data", key="MYSERIE",
-                 filter="ALL", filter.native = FALSE, start = 2000, end = 2015)
+                 key="ALL", key.mode="SDMX", start = 2000, end = 2015)
 ```
 
 The following sections will show you how to query SDMX documents, by using ``readSDMX`` in different ways: either for _local_ or _remote_ files, using ``readSDMX`` as low-level or with the helpers.
@@ -289,11 +314,44 @@ Try it out with other datasources!
 
 Now, the service providers above mentioned are known by ``rsdmx`` which let users using ``readSDMX`` with the helper parameters. Let's see how it would look like for querying an OECD datasource:
 
-```{r, echo = FALSE}
-sdmx <- readSDMX(agencyId = "OECD", operation = "GetData", key = "MIG",
-                 filter = list("TOT", NULL, NULL), start = 2011, end = 2011)
+```{r, message = FALSE}
+sdmx <- readSDMX(providerId = "OECD", resource = "data", flowRef = "MIG",
+                key = list("TOT", NULL, NULL), start = 2010, end = 2011)
 df <- as.data.frame(sdmx)
 head(df)
+```
+
+It is also possible to query a dataset together with its "definition", handled
+in a separate SDMX-ML document named ``DataStructureDefinition`` (DSD). It is 
+particularly useful when you want to enrich your dataset with all labels. For this, 
+you need the DSD which contains all reference data.
+
+To do so, you only need to append ``dsd = TRUE`` (default value is ``FALSE``), 
+to the previous request, and specify ``labels = TRUE`` when calling ``as.data.frame``,
+as follows:
+
+```{r, message = FALSE}
+sdmx <- readSDMX(providerId = "OECD", resource = "data", flowRef = "MIG",
+                key = list("TOT", NULL, NULL), start = 2010, end = 2011,
+                dsd = TRUE)
+df <- as.data.frame(sdmx, labels = TRUE)
+head(df)
+```
+
+Note that in case you are reading SDMX-ML documents with the native approach (with
+URLs), instead of the embedded providers, it is also possible to associate a DSD
+to a dataset by using the function ``setDSD``. Let's try how it works:
+
+```{r, message = FALSE}
+#data without DSD
+sdmx.data <- readSDMX(providerId = "OECD", resource = "data", flowRef = "MIG",
+                key = list("TOT", NULL, NULL), start = 2010, end = 2011)
+
+#DSD
+sdmx.dsd <- readSDMX(providerId = "OECD", resource = "datastructure", resourceId = "MIG")
+
+#associate data and dsd
+sdmx.data <- setDSD(sdmx.data, sdmx.dsd)
 ```
 
 ##### Read _local_ datasets
