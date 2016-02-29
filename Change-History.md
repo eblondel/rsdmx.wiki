@@ -22,8 +22,9 @@ parameter to ``readSDMX``
 * [#86] (https://github.com/opensdmx/rsdmx/issues/86) Wrong column names in Generic Data parser output
 * [#93] (https://github.com/opensdmx/rsdmx/issues/93) Check and remove XML comments
 
-**Data testing ** (in addition to embedded data providers)
+**Data testing** (in addition to embedded data providers)
 * [US Bureau of Labour Statistics](http://download.bls.gov/pub/time.series/sdmx/)
+* [UN World Health Organization (UN-WHO)](http://apps.who.int/gho/indicatorregistry/App_Main/indicator_registry.aspx) SDMX-HD Indicator and Measurement Registry
 
 #### **_0.5-1 (on CRAN)_**
 
