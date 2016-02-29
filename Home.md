@@ -119,6 +119,7 @@ Sweden|Statistics Sweden|[Link](http://www.scb.se/en_/Finding-statistics/Themati
 UK|UK's Office of National Statistics (ONS)|[Link](https://www.ons.gov.uk/ons/apiservice/web/apiservice/home)
 USA|US Federal Reserve|[Link](http://www.federalreserve.gov/)
 USA|Federal Reserval Bank of New York|[Link](https://www.newyorkfed.org/xml/index.html)
+USA|Bureau of Labour Statistics|[Link](http://download.bls.gov/pub/time.series/sdmx/)
 
 * other data sources:
 
