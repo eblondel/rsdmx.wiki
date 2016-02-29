@@ -108,18 +108,19 @@ Bank for International Settlements|[Link](http://stats.bis.org/bis-stats-tool/or
 
 Country | Name | SDMX Web resource
 --------|------|------------------
-Australia|Australian Bureau of Statistics (ABS)|[Link](http://stat.abs.gov.au/)
-Belgium|National Bank of Belgium|[Link](http://stat.nbb.be/)
-Canada|Statistics Canada|[Link](http://www.statcan.gc.ca/)
-Deutshland|Deutsche Bundesbank|[Link](http://www.bundesbank.de/)
-France|Institut National de la Statistique et des Etudes Economiques (INSEE)|[Link](http://www.bdm.insee.fr/bdm2/statique?page=sdmx)
-Mexico|Sistema Nacional de Información Estadística y Geográfica de México (SNIEG)|[Link](http://www.snieg.mx/opendata/)
-Spain|Instituto Nacional de Estadística (España)|[Link](http://www.ine.es/fmi/nsdp.htm)
-Sweden|Statistics Sweden|[Link](http://www.scb.se/en_/Finding-statistics/Thematic-areas/Economic-statistics/SDDS-Plus-Economic-and-financial-data/)
-UK|UK's Office of National Statistics (ONS)|[Link](https://www.ons.gov.uk/ons/apiservice/web/apiservice/home)
-USA|US Federal Reserve|[Link](http://www.federalreserve.gov/)
-USA|Federal Reserval Bank of New York|[Link](https://www.newyorkfed.org/xml/index.html)
-USA|Bureau of Labour Statistics|[Link](http://download.bls.gov/pub/time.series/sdmx/)
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=AUS&datastream=flag&version=1.0"/> Australia|Australian Bureau of Statistics (ABS)|[Link](http://stat.abs.gov.au/)
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=BEL&datastream=flag&version=1.0"/> Belgium|National Bank of Belgium|[Link](http://stat.nbb.be/)
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=CAN&datastream=flag&version=1.0"/> Canada|Statistics Canada|[Link](http://www.statcan.gc.ca/)
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=DEU&datastream=flag&version=1.0"/> Deutshland|Deutsche Bundesbank|[Link](http://www.bundesbank.de/)
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=FRA&datastream=flag&version=1.0"/> France|Institut National de la Statistique et des Etudes Economiques (INSEE)|[Link](http://www.bdm.insee.fr/bdm2/statique?page=sdmx)
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=ITA&datastream=flag&version=1.0"/> Italy|Istituto nazionale di statistica||[Link](http://www.istat.it/)
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=MEX&datastream=flag&version=1.0"/> Mexico|Sistema Nacional de Información Estadística y Geográfica de México (SNIEG)|[Link](http://www.snieg.mx/opendata/)
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=ESP&datastream=flag&version=1.0"/> Spain|Instituto Nacional de Estadística (España)|[Link](http://www.ine.es/fmi/nsdp.htm)
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=SWE&datastream=flag&version=1.0"/> Sweden|Statistics Sweden|[Link](http://www.scb.se/en_/Finding-statistics/Thematic-areas/Economic-statistics/SDDS-Plus-Economic-and-financial-data/)
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=GBR&datastream=flag&version=1.0"/> UK|UK's Office of National Statistics (ONS)|[Link](https://www.ons.gov.uk/ons/apiservice/web/apiservice/home)
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=USA&datastream=flag&version=1.0"/> USA|US Federal Reserve|[Link](http://www.federalreserve.gov/)
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=USA&datastream=flag&version=1.0"/> USA|Federal Reserval Bank of New York|[Link](https://www.newyorkfed.org/xml/index.html)
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=USA&datastream=flag&version=1.0"/> USA|Bureau of Labour Statistics|[Link](http://download.bls.gov/pub/time.series/sdmx/)
 
 * other data sources:
 
