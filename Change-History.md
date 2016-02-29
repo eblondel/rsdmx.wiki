@@ -20,6 +20,10 @@ parameter to ``readSDMX``
 
 **Bugs fixing**
 * [#86] (https://github.com/opensdmx/rsdmx/issues/86) Wrong column names in Generic Data parser output
+* [#93] (https://github.com/opensdmx/rsdmx/issues/93) Check and remove XML comments
+
+**Data testing ** (in addition to embedded data providers)
+* [US Bureau of Labour Statistics](http://download.bls.gov/pub/time.series/sdmx/)
 
 #### **_0.5-1 (on CRAN)_**
 
