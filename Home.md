@@ -16,6 +16,8 @@ Do you use ``rsdmx``? your feedback is welcome! You may consider to:
 [**1. Overview & Vision**](#package_overview)<br/>
 [**2. Package status**](#package_status)<br/>
 [**3. Success stories**](#success_stories)<br/>
+[3.1 Inventory of Data Sources](#success_datasources)<br/>
+[3.2 Projects using rsdmx](#success_projects)<br/>
 [**4. Credits**](#package_credits)<br/>
 [**5. Fundings**](#package_development_funding)<br/>
 [**6. User guide**](#user_guide)<br/>
@@ -90,43 +92,50 @@ While the **rsdmx** is still growing, it is worth mentioning that its user commu
 
 As success stories, the **rsdmx** package was used as SDMX data abstraction library in multiple both **international** and **regional** data sources, listed here below:
 
+<a name="success_datasources"/>
+#### 3.1 Inventory of Data Sources
+
 * **international** data sources:
 
-Name | SDMX Web resource
------|------------------
-UN data portal|[Link](http://data.un.org/Host.aspx?Content=API)
-UN Food & Agriculture Organization (FAO)|[Link](http://data.fao.org/sdmx/index.html)
-UN International Labour Organization (ILO) |[Link](http://www.ilo.org/ilostat/faces/home/statisticaldata/technical_page?_adf.ctrl-state=25zdozvi8_9&_afrLoop=1131342564621899)
-Organisation for Economic Co-operation and Development (OECD)| [Link](http://stats.oecd.org)
-EUROSTAT|[Link](http://ec.europa.eu/eurostat/web/sdmx-web-services/rest-sdmx-2.1)
-European Central Bank (ECB)|[Link](https://sdw-wsrest.ecb.europa.eu)
-International Monetary Fund (IMF)|[Link](http://sdmxws.imf.org/Gateway2/)
-World Bank|[Link](http://databank.worldbank.org/data/home.aspx)
-Bank for International Settlements|[Link](http://stats.bis.org/bis-stats-tool/org.bis.stats.ui.StatsApplication/StatsApplication.html)
+Name | SDMX Web resource | Embedded web-service interface
+-----|-------------------|-------------------------------
+UN data portal|[Link](http://data.un.org/Host.aspx?Content=API)|yes
+UN Food & Agriculture Organization (FAO)|[Link](http://data.fao.org/sdmx/index.html)|yes
+UN International Labour Organization (ILO) |[Link](http://www.ilo.org/ilostat/faces/home/statisticaldata/technical_page?_adf.ctrl-state=25zdozvi8_9&_afrLoop=1131342564621899)|yes
+UN World Health Organization (WHO)|[Link](http://apps.who.int/gho/indicatorregistry/App_Main/browse_indicators.aspx)|no
+Organisation for Economic Co-operation and Development (OECD)| [Link](http://stats.oecd.org)|yes
+EUROSTAT|[Link](http://ec.europa.eu/eurostat/web/sdmx-web-services/rest-sdmx-2.1)|yes
+European Central Bank (ECB)|[Link](https://sdw-wsrest.ecb.europa.eu)|yes
+International Monetary Fund (IMF)|[Link](http://sdmxws.imf.org/Gateway2/)|yes
+World Bank|[Link](http://databank.worldbank.org/data/home.aspx)|no
+Bank for International Settlements|[Link](http://stats.bis.org/bis-stats-tool/org.bis.stats.ui.StatsApplication/StatsApplication.html)|no
 
 * **national** data sources:
 
-Country | Name | SDMX Web resource
---------|------|------------------
-<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=AUS&datastream=flag&version=1.0"/> Australia|Australian Bureau of Statistics (ABS)|[Link](http://stat.abs.gov.au/)
-<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=BEL&datastream=flag&version=1.0"/> Belgium|National Bank of Belgium|[Link](http://stat.nbb.be/)
-<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=CAN&datastream=flag&version=1.0"/> Canada|Statistics Canada|[Link](http://www.statcan.gc.ca/)
-<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=DEU&datastream=flag&version=1.0"/> Deutshland|Deutsche Bundesbank|[Link](http://www.bundesbank.de/)
-<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=FRA&datastream=flag&version=1.0"/> France|Institut National de la Statistique et des Etudes Economiques (INSEE)|[Link](http://www.bdm.insee.fr/bdm2/statique?page=sdmx)
-<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=ITA&datastream=flag&version=1.0"/> Italy|Istituto nazionale di statistica||[Link](http://www.istat.it/)
-<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=MEX&datastream=flag&version=1.0"/> Mexico|Sistema Nacional de Información Estadística y Geográfica de México (SNIEG)|[Link](http://www.snieg.mx/opendata/)
-<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=ESP&datastream=flag&version=1.0"/> Spain|Instituto Nacional de Estadística (España)|[Link](http://www.ine.es/fmi/nsdp.htm)
-<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=SWE&datastream=flag&version=1.0"/> Sweden|Statistics Sweden|[Link](http://www.scb.se/en_/Finding-statistics/Thematic-areas/Economic-statistics/SDDS-Plus-Economic-and-financial-data/)
-<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=GBR&datastream=flag&version=1.0"/> UK|UK's Office of National Statistics (ONS)|[Link](https://www.ons.gov.uk/ons/apiservice/web/apiservice/home)
-<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=USA&datastream=flag&version=1.0"/> USA|US Federal Reserve|[Link](http://www.federalreserve.gov/)
-<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=USA&datastream=flag&version=1.0"/> USA|Federal Reserval Bank of New York|[Link](https://www.newyorkfed.org/xml/index.html)
-<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=USA&datastream=flag&version=1.0"/> USA|Bureau of Labour Statistics|[Link](http://download.bls.gov/pub/time.series/sdmx/)
+Country | Name | SDMX Web resource | Embedded web-service interface
+--------|------|-------------------|-------------------------------
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=AUS&datastream=flag&version=1.0"/> Australia|Australian Bureau of Statistics (ABS)|[Link](http://stat.abs.gov.au/)|yes
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=BEL&datastream=flag&version=1.0"/> Belgium|National Bank of Belgium|[Link](http://stat.nbb.be/)|yes
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=CAN&datastream=flag&version=1.0"/> Canada|Statistics Canada|[Link](http://www.statcan.gc.ca/)|no
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=DEU&datastream=flag&version=1.0"/> Deutshland|Deutsche Bundesbank|[Link](http://www.bundesbank.de/)|no
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=FRA&datastream=flag&version=1.0"/> France|Institut National de la Statistique et des Etudes Economiques (INSEE)|[Link](http://www.bdm.insee.fr/bdm2/statique?page=sdmx)|yes
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=ITA&datastream=flag&version=1.0"/> Italy|Istituto nazionale di statistica||[Link](http://www.istat.it/)|yes
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=MEX&datastream=flag&version=1.0"/> Mexico|Sistema Nacional de Información Estadística y Geográfica de México (SNIEG)|[Link](http://www.snieg.mx/opendata/)|yes
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=ESP&datastream=flag&version=1.0"/> Spain|Instituto Nacional de Estadística (España)|[Link](http://www.ine.es/fmi/nsdp.htm)|no
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=SWE&datastream=flag&version=1.0"/> Sweden|Statistics Sweden|[Link](http://www.scb.se/en_/Finding-statistics/Thematic-areas/Economic-statistics/SDDS-Plus-Economic-and-financial-data/)|no
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=GBR&datastream=flag&version=1.0"/> UK|UK's Office of National Statistics (ONS)|[Link](https://www.ons.gov.uk/ons/apiservice/web/apiservice/home)|no
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=USA&datastream=flag&version=1.0"/> USA|US Federal Reserve|[Link](http://www.federalreserve.gov/)|no
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=USA&datastream=flag&version=1.0"/> USA|Federal Reserval Bank of New York|[Link](https://www.newyorkfed.org/xml/index.html)|no
+<img alt="rsdmx" width=25 src="http://data.fao.org/developers/api/catalog/named-query.xml?authKey=d30aebf0-ab2a-11e1-afa6-0800200c9a66&queryName=find-images-by-country&lang=en&type=flag&iso3=USA&datastream=flag&version=1.0"/> USA|Bureau of Labour Statistics|[Link](http://download.bls.gov/pub/time.series/sdmx/)|no
 
 * other data sources:
 
-Name | SDMX Web resource
------|------------------
-KNOEMA Knowledge Plateform|[Link](http://knoema.fr/dev/opendata/sdmx)
+Name | SDMX Web resource | Embedded web-service interface
+-----|-------------------|-------------------------------
+KNOEMA Knowledge Plateform|[Link](http://knoema.fr/dev/opendata/sdmx)|yes
+
+<a name="success_projects"/>
+#### 3.2 Projects using rsdmx
 
 The ``rsdmx`` package has also been used in the following projects:
 * [**SYRTO**](http://syrtoproject.eu/) project: Systemic Risk Tomography Signals, Measurements, Transmission Channels and Policy Interventions. The EC funded project uses rsdmx as part of its [data quality framework](http://syrtoproject.eu/wp-content/uploads/2015/04/dataquality.pdf)
