@@ -90,10 +90,10 @@ Check also the [**success stories**](#success_stories) to see how and where **rs
 
 While the **rsdmx** is still growing, it is worth mentioning that its user community is growing, and positive feedback and acknowledgments were provided about its use. Support was provided to users either by supplying examples and help or even by improving the package (enhancements, bug fixing).
 
-As success stories, the **rsdmx** package was used as SDMX data abstraction library in multiple both **international** and **regional** data sources, listed here below:
-
 <a name="success_datasources"/>
 #### 3.1 Inventory of Data Sources
+
+As success stories, the **rsdmx** package was used as SDMX data abstraction library in multiple both **international** and **regional** data sources, listed here below:
 
 * **international** data sources:
 
