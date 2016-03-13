@@ -11,6 +11,7 @@
 * [#83] (https://github.com/opensdmx/rsdmx/issues/83) Capacity to associate a DSD to an SDMX dataset; Add ``verbose``
 parameter to ``readSDMX``
 * [#82] (https://github.com/opensdmx/rsdmx/issues/82) Add ``as.data.frame`` method for ``SDMXComponents``
+* [#77] (https://github.com/opensdmx/rsdmx/issues/77) Improve encoding of SDMX data.frame label/description outputs
 
 **New data providers**
 * [#92] (https://github.com/opensdmx/rsdmx/issues/92) Add [IMF](http://sdmxws.imf.org/Gateway/Help.aspx) data provider
