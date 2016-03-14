@@ -4,6 +4,7 @@
 
 **Core improvements**
 
+* [#95] (https://github.com/opensdmx/rsdmx/issues/95) Improve management of SDMX-ML namespaces
 * [#94] (https://github.com/opensdmx/rsdmx/issues/94) Add ``validate`` argument to ``readSDMX`` function, to skip by default SDMX compliance validation
 * [#89] (https://github.com/opensdmx/rsdmx/issues/89) Enrich SDMXServiceProviders ``data.frame`` with builder/compliant properties
 * [#88](https://github.com/opensdmx/rsdmx/issues/89) Improve REST Request builders, providing ``SDMXRequestParams`` object, and make customizable a SDMX request builder: additional ``formatter`` (for post-formatting of ``SDMXRequestParams``), ``handler``; Support of 3 core request builders ``SDMXREST20RequestBuilder``, ``SDMXREST21RequestBuilder``, ``SDMXDotStatRequestBuilder``
