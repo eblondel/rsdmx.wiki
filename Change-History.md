@@ -45,6 +45,7 @@ parameter to ``readSDMX``
 * [#74] (https://github.com/opensdmx/rsdmx/issues/74) Add INSEE (France) service provider
 * [#73] (https://github.com/opensdmx/rsdmx/issues/73) Add NBB (Belgium) service provider
 * [#67] (https://github.com/opensdmx/rsdmx/issues/67) Add UIS (UNESCO) service provider
+* Update IMF web-service connector with new endpoint (http://dataservices.imf.org/REST/SDMX_XML.svc)
 
 **Bugs fixing**
 * [#80] (https://github.com/opensdmx/rsdmx/issues/80) Minor bug with multiple namespaces found
