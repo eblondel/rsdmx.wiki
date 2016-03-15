@@ -1,4 +1,4 @@
-# Tools for reading SDMX data and metadata in R
+# rsdmx - Tools for reading SDMX data and metadata in R
 
 [rsdmx](https://github.com/opensdmx/rsdmx) is a package to read SDMX data and metadata in R. It provides an **SDMX format abstraction library**, and an **SDMX web-services interface**, including a embedded list of well-known national and international data providers. 
 
