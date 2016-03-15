@@ -1,6 +1,15 @@
-Welcome to the rsdmx wiki!
+# **rsdmx** - Tools for reading SDMX data and metadata in R
 
-[rsdmx](https://github.com/opensdmx/rsdmx) is a package to read SDMX data and metadata in R. The package is available for download in the [CRAN repository](http://cran.r-project.org/web/packages/rsdmx/index.html). For citation, please use [![DOI](https://zenodo.org/badge/5183/opensdmx/rsdmx.svg)](https://zenodo.org/badge/latestdoi/5183/opensdmx/rsdmx)
+[rsdmx](https://github.com/opensdmx/rsdmx) is a package to read SDMX data and metadata in R. It provides an **SDMX format abstraction library**, and an **SDMX web-services interface**, including a embedded list of well-known national and international data providers. 
+
+***
+With the aim to guarantee the sustainability of rsdmx, rsdmx is currently seeking for **institutional** or **individual** [**sponsors**](#package_development_funding) to fund the ``rsdmx`` package development in order to (1) enhance and strenghten existing functionalities, (2) provide new features, and (3) ensure rsdmx maintenance and users support.
+
+If you wish to sponsor rsdmx, do not hesitate to [contact me](mailto:emmanuel.blondel1@gmail.com) 
+
+***
+
+For citation, please use [![DOI](https://zenodo.org/badge/5183/opensdmx/rsdmx.svg)](https://zenodo.org/badge/latestdoi/5183/opensdmx/rsdmx)
 
 Do you need support to use ``rsdmx``? You may consider to:
 * ask on [http://stackoverflow.com](http://stackoverflow.com/search?tab=newest&q=rsdmx) or using the rsdmx [mailing list](#mailinglist_user)
@@ -9,7 +18,6 @@ Do you need support to use ``rsdmx``? You may consider to:
 Do you use ``rsdmx``? your feedback is welcome! You may consider to:
 * report a [bug](#package_issues)
 * send suggestions either by [email](mailto:emmanuel.blondel1@gmail.com?subject=rsdmx) or on the [dev mailing-list](#mailinglist_dev).
-* support ``rsdmx`` by funding the project!``rsdmx`` is currently seeking for [**fundings**](#package_development_funding) for making it growing and maintain the package to guarantee its sustainability.
 
 **Table of contents**
 
