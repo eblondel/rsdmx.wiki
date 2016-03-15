@@ -20,6 +20,7 @@ parameter to ``readSDMX``
 * [#90] (https://github.com/opensdmx/rsdmx/issues/90) Add [UNDATA](http://data.un.org/WS/rest) data provider (UNSD)
 * [#87] (https://github.com/opensdmx/rsdmx/issues/87) Add [INEGI](http://www.snieg.mx/opendata/NSIRestService) (Mexico) service provider
 * [#82] (https://github.com/opensdmx/rsdmx/issues/82) Add [KNOEMA](http://knoema.fr/api/1.0/sdmx) service provider
+* Update IMF web-service connector with new endpoint (http://dataservices.imf.org/REST/SDMX_XML.svc)
 
 **Bugs fixing**
 * [#86] (https://github.com/opensdmx/rsdmx/issues/86) Wrong column names in Generic Data parser output
@@ -45,7 +46,6 @@ parameter to ``readSDMX``
 * [#74] (https://github.com/opensdmx/rsdmx/issues/74) Add INSEE (France) service provider
 * [#73] (https://github.com/opensdmx/rsdmx/issues/73) Add NBB (Belgium) service provider
 * [#67] (https://github.com/opensdmx/rsdmx/issues/67) Add UIS (UNESCO) service provider
-* Update IMF web-service connector with new endpoint (http://dataservices.imf.org/REST/SDMX_XML.svc)
 
 **Bugs fixing**
 * [#80] (https://github.com/opensdmx/rsdmx/issues/80) Minor bug with multiple namespaces found
