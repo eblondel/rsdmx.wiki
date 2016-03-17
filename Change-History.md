@@ -1,5 +1,11 @@
 ### [rsdmx 0.5] (https://github.com/opensdmx/rsdmx/issues?milestone=5) - ONGOING
 
+#### **_0.5-4_**
+
+[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unavailable-orange.svg)](https://cran.r-project.org/package=rsdmx)
+
+* [#96] (https://github.com/opensdmx/rsdmx/issues/96) Temporary fix to allow handling EUROSTAT dataflows
+
 #### **_0.5-3_**
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
