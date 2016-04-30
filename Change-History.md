@@ -4,6 +4,7 @@
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unavailable-orange.svg)](https://cran.r-project.org/package=rsdmx)
 
+* [#99] (https://github.com/opensdmx/rsdmx/issues/99) Fix SDMXConceptScheme and SDMXDatastructure validation errors (tested with IMF)
 * [#98] (https://github.com/opensdmx/rsdmx/issues/98) Add [WBG_WITS](http://wits.worldbank.org/about_wits.html) (World Integrated Trade Solution) provider
 * [#96] (https://github.com/opensdmx/rsdmx/issues/96) Fix to allow handling EUROSTAT dataflows /datastructures
 
