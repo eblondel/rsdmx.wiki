@@ -9,7 +9,7 @@ If you wish to sponsor rsdmx, do not hesitate to [contact me](mailto:emmanuel.bl
 
 ***
 
-For citation, please use [![DOI](https://zenodo.org/badge/5183/opensdmx/rsdmx.svg)](https://zenodo.org/badge/latestdoi/5183/opensdmx/rsdmx)
+For citation, please use [![DOI](https://zenodo.org/badge/5183/opensdmx/rsdmx.svg)](http://dx.doi.org/10.5281/zenodo.31805)
 
 Do you need support to use ``rsdmx``? You may consider to:
 * ask on [http://stackoverflow.com](http://stackoverflow.com/search?tab=newest&q=rsdmx) or using the rsdmx [mailing list](#mailinglist_user)
