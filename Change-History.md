@@ -1,5 +1,12 @@
 ### [rsdmx 0.5] (https://github.com/opensdmx/rsdmx/issues?milestone=5) - ONGOING
 
+#### **_0.5-5_**
+
+[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
+
+* [#102] (https://github.com/opensdmx/rsdmx/issues/102) Enrichment of labels doesn't work in some case
+* [#101] (https://github.com/opensdmx/rsdmx/issues/101) Fix issues with authority multiple namespaces
+
 #### **_0.5-4_**
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
