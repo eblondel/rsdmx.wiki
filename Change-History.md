@@ -4,6 +4,7 @@
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
 
+* [#104] (https://github.com/opensdmx/rsdmx/issues/104) Add capacity to inherit DSD from ``SDMXDataFlows`` object
 * [#103] (https://github.com/opensdmx/rsdmx/issues/103) Support for ``StructureSpecificTimeSeriesData`` type
 * [#102] (https://github.com/opensdmx/rsdmx/issues/102) Enrichment of labels doesn't work in some case
 * [#101] (https://github.com/opensdmx/rsdmx/issues/101) Fix issues with authority multiple namespaces
