@@ -2,8 +2,9 @@
 
 [rsdmx](https://github.com/opensdmx/rsdmx) is a package to read SDMX data and metadata in R. It provides an **SDMX format abstraction library**, and an **SDMX web-services interface**, including a embedded list of well-known national and international data providers. 
 
-***
-With the aim to guarantee the sustainability of rsdmx, rsdmx is currently seeking for **institutional** or **individual** [**sponsors**](#package_development_funding) to fund the ``rsdmx`` package development in order to (1) enhance and strenghten existing functionalities, (2) provide new features, and (3) ensure rsdmx maintenance and users support.
+
+# Sponsors
+rsdmx is currently seeking for **institutional** or **individual** [**sponsors**](#package_development_funding) to fund the ``rsdmx`` package development in order to (1) enhance and strenghten existing functionalities, (2) provide new features, and (3) ensure rsdmx maintenance and users support.
 
 If you wish to sponsor rsdmx, do not hesitate to [contact me](mailto:emmanuel.blondel1@gmail.com) 
 
