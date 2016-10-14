@@ -4,6 +4,8 @@
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
 
+* [#106] (https://github.com/opensdmx/rsdmx/issues/106) Update INEGI service endpoint (embedded service provider)
+
 #### **_0.5-5_**
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
