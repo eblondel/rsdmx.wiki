@@ -2,7 +2,7 @@
 
 #### **_0.5-6_**
 
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-submitted-orange.svg)](https://cran.r-project.org/package=rsdmx)
+[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 * [#108] (https://github.com/opensdmx/rsdmx/issues/108) Major fix of data enrichement with DSD labels
 * [#106] (https://github.com/opensdmx/rsdmx/issues/106) Update INEGI service endpoint (embedded service provider)
