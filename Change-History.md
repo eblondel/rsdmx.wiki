@@ -1,5 +1,11 @@
 ### [rsdmx 0.5] (https://github.com/opensdmx/rsdmx/issues?milestone=5) - ONGOING
 
+### **_0.5-7_**
+
+[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
+
+* [#110] (https://github.com/opensdmx/rsdmx/issues/110) Make readSDMX explicitly check for a 200 HTTP status + follow redirection by default
+
 #### **_0.5-6_**
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
