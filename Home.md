@@ -2,11 +2,10 @@
 
 [rsdmx](https://github.com/opensdmx/rsdmx) is a package to read SDMX data and metadata in R. It provides an **SDMX format abstraction library**, and an **SDMX web-services interface**, including a embedded list of well-known national and international data providers. 
 
-
 # Sponsors
-rsdmx is currently seeking for **institutional** or **individual** [**sponsors**](#package_development_funding) to fund the ``rsdmx`` package development in order to (1) enhance and strenghten existing functionalities, (2) provide new features, and (3) ensure rsdmx maintenance and users support.
+rsdmx is currently seeking for **institutional** or **individual** [**sponsors**](#package_development_funding) to fund the ``rsdmx`` package development in order to (1) enhance and strenghten existing functionalities, (2) provide new functionalities, and (3) ensure rsdmx maintenance and users support.
 
-If you wish to sponsor rsdmx, do not hesitate to [contact me](mailto:emmanuel.blondel1@gmail.com) 
+If you wish to sponsor rsdmx and/or fund additional functionalities, do not hesitate to [contact me](mailto:emmanuel.blondel1@gmail.com) 
 
 ***
 
@@ -115,7 +114,7 @@ UN World Health Organization (WHO)|[Link](http://apps.who.int/gho/indicatorregis
 Organisation for Economic Co-operation and Development (OECD)| [Link](http://stats.oecd.org)|yes
 EUROSTAT|[Link](http://ec.europa.eu/eurostat/web/sdmx-web-services/rest-sdmx-2.1)|yes
 European Central Bank (ECB)|[Link](https://sdw-wsrest.ecb.europa.eu)|yes
-International Monetary Fund (IMF)|[Link](http://sdmxws.imf.org/Gateway2/)|yes
+International Monetary Fund (IMF)|[Link](https://sdmxcentral.imf.org/rest-get.html)|yes
 World Bank|[Link](http://databank.worldbank.org/data/home.aspx)|no
 World Integrated Trade Solution|[Link](http://wits.worldbank.org/about_wits.html)|yes
 Bank for International Settlements|[Link](http://stats.bis.org/bis-stats-tool/org.bis.stats.ui.StatsApplication/StatsApplication.html)|no
