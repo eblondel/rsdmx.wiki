@@ -1,8 +1,6 @@
-### [rsdmx 0.5] (https://github.com/opensdmx/rsdmx/issues?milestone=5) - ONGOING
+# **[rsdmx 0.5] (https://github.com/opensdmx/rsdmx/issues?milestone=5)** - ONGOING
 
-### **_0.5-7_**
-
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.5-7_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Improvements**
 * [#110] (https://github.com/opensdmx/rsdmx/issues/110) Make readSDMX explicitly check for a 200 HTTP status + follow redirection by default
@@ -10,9 +8,7 @@
 **Data providers**
 * [#111] (https://github.com/opensdmx/rsdmx/issues/111) Update IMF service provider with new endpoint
 
-#### **_0.5-6_**
-
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.5-6_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Corrections**
 * [#108] (https://github.com/opensdmx/rsdmx/issues/108) Major fix of data enrichement with DSD labels
@@ -20,9 +16,7 @@
 **Data providers**
 * [#106] (https://github.com/opensdmx/rsdmx/issues/106) Update INEGI service endpoint (embedded service provider)
 
-#### **_0.5-5_**
-
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.5-5_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Improvements**
 * [#104] (https://github.com/opensdmx/rsdmx/issues/104) Add capacity to inherit DSD from ``SDMXDataFlows`` object
@@ -35,9 +29,7 @@
 **Data providers**
 * [#91] (https://github.com/opensdmx/rsdmx/issues/91) Complete support for ISTAT provider
 
-#### **_0.5-4_**
-
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.5-4_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Corrections**
 * [#96] (https://github.com/opensdmx/rsdmx/issues/96) Fix to allow handling EUROSTAT dataflows /datastructures
@@ -49,15 +41,11 @@
 **Data testing**
 * [#97] (https://github.com/opensdmx/rsdmx/issues/97) Test rsdmx on data from Banque de France (without service connector)
 
-#### **_0.5-3_**
-
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.5-3_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 Fix issue with column names in ``SDMXGenericData`` ``as.data.frame`` method
 
-#### **_0.5-2_**
-
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.5-2_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Improvements**
 * [#95] (https://github.com/opensdmx/rsdmx/issues/95) Improve management of SDMX-ML namespaces
@@ -86,9 +74,7 @@ parameter to ``readSDMX``
 * [US Bureau of Labour Statistics](http://download.bls.gov/pub/time.series/sdmx/)
 * [UN World Health Organization (UN-WHO)](http://apps.who.int/gho/indicatorregistry/App_Main/indicator_registry.aspx) SDMX-HD Indicator and Measurement Registry
 
-#### **_0.5-1_**
-
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.5-1_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Improvements**
 * [#81] (https://github.com/opensdmx/rsdmx/issues/81) Support for ``CrossSectionalData`` message type
@@ -111,9 +97,7 @@ parameter to ``readSDMX``
 **Others**
 * [#9] (https://github.com/opensdmx/rsdmx/issues/9) Oxygenize R documentation
 
-#### **_0.5-0_**
-
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.5-0_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Improvements**
 * [#45] (https://github.com/opensdmx/rsdmx/issues/45) Enable default data providers and ``readSDMX`` helper method
@@ -124,11 +108,9 @@ parameter to ``readSDMX``
 **Others**
 * [#66] (https://github.com/opensdmx/rsdmx/issues/66) Make the vignette part of the package build
 
-### [rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4)
+# **[rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4)**
 
-#### **_0.4-7_**
-
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.4-7_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 * [#61] (https://github.com/opensdmx/rsdmx/issues/61) Update imports for CRAN submission
 * [#60] (https://github.com/opensdmx/rsdmx/issues/60) Make DataStructure/KeyFamilies SDMXTimeDimension as optional
@@ -138,51 +120,39 @@ parameter to ``readSDMX``
 * [#55] (https://github.com/opensdmx/rsdmx/issues/55) Remove internal functions from ``NAMESPACE``
 * [#54] (https://github.com/opensdmx/rsdmx/issues/54) Add quickstart vignette
 
-#### **_0.4-6_**
-
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.4-6_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 * [#52] (https://github.com/opensdmx/rsdmx/issues/52) Issue with ``nchar`` - Errors with new R-devel
 * [#51] (https://github.com/opensdmx/rsdmx/issues/50) Add ``SDMXDataStructureDefinition`` support in ``SDMX`` ``2.1`` standard format
 * [#50] (https://github.com/opensdmx/rsdmx/issues/50) Add ``SDMXFooter`` ``SDMXFooterMessage`` support
 * [#47] (https://github.com/opensdmx/rsdmx/issues/47) Minor fixs in ``SDMXGenericData`` and ``SDMXCode`` parsers - enabling data from the [Statistics Canada](http://www.statcan.gc.ca/)
 
-#### **_0.4-5_**
-
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.4-5_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 * [#43] (https://github.com/opensdmx/rsdmx/issues/43) Fix the ``GenericData`` parser
 
-#### **_0.4-4_**
-
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.4-4_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 * [#41] (https://github.com/opensdmx/rsdmx/issues/41) Support for SDMX ``UtilityData`` - enabling data from the [Federal Reserve Bank of New York](http://newyorkfed.org)
 * [#40] (https://github.com/opensdmx/rsdmx/issues/40) Improve SDMX version 1.0 support - enabling data from the [Federal Reserve](http://www.federalreserve.gov)
 
-#### **_0.4-3_**
-
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.4-3_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 * [#39] (https://github.com/opensdmx/rsdmx/issues/39) Error in ``as.data.frame`` method for series with a single attribute
 * [#38] (https://github.com/opensdmx/rsdmx/issues/38) Enable ``readSDMX`` to work on ``https`` web-resources
 
-#### **_0.4-2_**
-
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.4-2_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 * [#35] (https://github.com/opensdmx/rsdmx/issues/35) Enable reading ECB data (support of SDMXMessageGroup dataset class wrapper to apply correct ``as.data.frame`` method)
 
-#### **_0.4-1_**
-
-[![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.4-1_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 * [#34] (https://github.com/opensdmx/rsdmx/issues/34) Control xml validity of getURL result
 * [#33] (https://github.com/opensdmx/rsdmx/issues/33) enable SDMX 1.0 version & minor tests
 * [#32] (https://github.com/opensdmx/rsdmx/issues/32) improve ``CompactData`` as.data.frame method
 * [#31] (https://github.com/opensdmx/rsdmx/issues/31) improve XML namespaces resolving
 
-### [rsdmx 0.3] (https://github.com/opensdmx/rsdmx/issues?milestone=3&state=closed)
+# **[rsdmx 0.3] (https://github.com/opensdmx/rsdmx/issues?milestone=3&state=closed)**
 
 * [#30] (https://github.com/opensdmx/rsdmx/issues/30) Submit package to CRAN
 * [#22] (https://github.com/opensdmx/rsdmx/issues/22) Support for DataStructureDefinition (DSD)
@@ -199,7 +169,7 @@ parameter to ``readSDMX``
 * [#15] (https://github.com/opensdmx/rsdmx/issues/15) Add 1st support for SDMX 2.1 schema (with tests based Eurostat)
 * [#14] (https://github.com/opensdmx/rsdmx/pull/14) Add tests for Eurostat data
 
-### [rsdmx 0.2] (https://github.com/opensdmx/rsdmx/issues?milestone=2&state=closed)
+# **[rsdmx 0.2] (https://github.com/opensdmx/rsdmx/issues?milestone=2&state=closed)**
 
 * [#13] (https://github.com/opensdmx/rsdmx/issues/13) Support series without observations (absence data)
 * [#12] (https://github.com/opensdmx/rsdmx/issues/12) Fix ``version.SDMXSchema`` parser function
@@ -207,7 +177,7 @@ parameter to ``readSDMX``
 * [#10] (https://github.com/opensdmx/rsdmx/issues/10) Implement SDMX ``ComplexData`` parser
 * [#8] (https://github.com/opensdmx/rsdmx/issues/8) Make available R documentation
 
-### [rsdmx 0.1] (https://github.com/opensdmx/rsdmx/issues?milestone=1&state=closed)
+# **[rsdmx 0.1] (https://github.com/opensdmx/rsdmx/issues?milestone=1&state=closed)**
 
 * [#7] (https://github.com/opensdmx/rsdmx/issues/7) Set-up a R Unit testing approach with ``testthat``
 * [#6](https://github.com/opensdmx/rsdmx/issues/6) ``SDMXDataSet`` ``as.data.frame`` function does not work with data having no NS prefix
