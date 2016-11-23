@@ -4,11 +4,8 @@
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
 
-**Improvements **
+**Improvements**
 * [#110] (https://github.com/opensdmx/rsdmx/issues/110) Make readSDMX explicitly check for a 200 HTTP status + follow redirection by default
-
-**Corrections**
-_None_
 
 **Data providers**
 * [#111] (https://github.com/opensdmx/rsdmx/issues/111) Update IMF service provider with new endpoint
@@ -16,9 +13,6 @@ _None_
 #### **_0.5-6_**
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
-
-**Improvements**
-_None_
 
 **Corrections**
 * [#108] (https://github.com/opensdmx/rsdmx/issues/108) Major fix of data enrichement with DSD labels
@@ -44,9 +38,6 @@ _None_
 #### **_0.5-4_**
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
-
-**Improvements**
-_None_
 
 **Corrections**
 * [#96] (https://github.com/opensdmx/rsdmx/issues/96) Fix to allow handling EUROSTAT dataflows /datastructures
