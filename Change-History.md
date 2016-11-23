@@ -4,33 +4,59 @@
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
 
+**Improvements **
 * [#110] (https://github.com/opensdmx/rsdmx/issues/110) Make readSDMX explicitly check for a 200 HTTP status + follow redirection by default
+
+**Corrections**
+_None_
+
+**Data providers**
+* [#111] (https://github.com/opensdmx/rsdmx/issues/111) Update IMF service provider with new endpoint
 
 #### **_0.5-6_**
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
+**Improvements**
+_None_
+
+**Corrections**
 * [#108] (https://github.com/opensdmx/rsdmx/issues/108) Major fix of data enrichement with DSD labels
+
+**Data providers**
 * [#106] (https://github.com/opensdmx/rsdmx/issues/106) Update INEGI service endpoint (embedded service provider)
 
 #### **_0.5-5_**
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
-* [#91] (https://github.com/opensdmx/rsdmx/issues/91) Complete support for ISTAT provider
+**Improvements**
 * [#104] (https://github.com/opensdmx/rsdmx/issues/104) Add capacity to inherit DSD from ``SDMXDataFlows`` object
 * [#103] (https://github.com/opensdmx/rsdmx/issues/103) Support for ``StructureSpecificTimeSeriesData`` type
+
+**Corrections**
 * [#102] (https://github.com/opensdmx/rsdmx/issues/102) Enrichment of labels doesn't work in some case
 * [#101] (https://github.com/opensdmx/rsdmx/issues/101) Fix issues with authority multiple namespaces
+
+**Data providers**
+* [#91] (https://github.com/opensdmx/rsdmx/issues/91) Complete support for ISTAT provider
 
 #### **_0.5-4_**
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
-* [#99] (https://github.com/opensdmx/rsdmx/issues/99) Fix SDMXConceptScheme and SDMXDatastructure validation errors (tested with IMF)
-* [#98] (https://github.com/opensdmx/rsdmx/issues/98) Add [WBG_WITS](http://wits.worldbank.org/about_wits.html) (World Integrated Trade Solution) provider
-* [#97] (https://github.com/opensdmx/rsdmx/issues/97) Test rsdmx on data from Banque de France (without service connector)
+**Improvements**
+_None_
+
+**Corrections**
 * [#96] (https://github.com/opensdmx/rsdmx/issues/96) Fix to allow handling EUROSTAT dataflows /datastructures
+* [#99] (https://github.com/opensdmx/rsdmx/issues/99) Fix SDMXConceptScheme and SDMXDatastructure validation errors (tested with IMF)
+
+**Data providers**
+* [#98] (https://github.com/opensdmx/rsdmx/issues/98) Add [WBG_WITS](http://wits.worldbank.org/about_wits.html) (World Integrated Trade Solution) provider
+
+**Data testing**
+* [#97] (https://github.com/opensdmx/rsdmx/issues/97) Test rsdmx on data from Banque de France (without service connector)
 
 #### **_0.5-3_**
 
@@ -42,8 +68,7 @@ Fix issue with column names in ``SDMXGenericData`` ``as.data.frame`` method
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
-**Core improvements**
-
+**Improvements**
 * [#95] (https://github.com/opensdmx/rsdmx/issues/95) Improve management of SDMX-ML namespaces
 * [#94] (https://github.com/opensdmx/rsdmx/issues/94) Add ``validate`` argument to ``readSDMX`` function, to skip by default SDMX compliance validation
 * [#89] (https://github.com/opensdmx/rsdmx/issues/89) Enrich SDMXServiceProviders ``data.frame`` with builder/compliant properties
@@ -54,17 +79,17 @@ parameter to ``readSDMX``
 * [#82] (https://github.com/opensdmx/rsdmx/issues/82) Add ``as.data.frame`` method for ``SDMXComponents``
 * [#77] (https://github.com/opensdmx/rsdmx/issues/77) Improve encoding of SDMX data.frame label/description outputs
 
-**New data providers**
+**Corrections**
+* [#86] (https://github.com/opensdmx/rsdmx/issues/86) Wrong column names in Generic Data parser output
+* [#93] (https://github.com/opensdmx/rsdmx/issues/93) Check and remove XML comments
+
+**Data providers**
 * [#92] (https://github.com/opensdmx/rsdmx/issues/92) Add [IMF](http://sdmxws.imf.org/Gateway/Help.aspx) data provider
 * [#91] (https://github.com/opensdmx/rsdmx/issues/91) Add [ISTAT](http://sdmx.istat.it/) (Italy) data provider (partial support including dataflows and data.)
 * [#90] (https://github.com/opensdmx/rsdmx/issues/90) Add [UNDATA](http://data.un.org/WS/rest) data provider (UNSD)
 * [#87] (https://github.com/opensdmx/rsdmx/issues/87) Add [INEGI](http://www.snieg.mx/opendata/NSIRestService) (Mexico) service provider
 * [#82] (https://github.com/opensdmx/rsdmx/issues/82) Add [KNOEMA](http://knoema.fr/api/1.0/sdmx) service provider
 * Update IMF web-service connector with new endpoint (http://dataservices.imf.org/REST/SDMX_XML.svc)
-
-**Bugs fixing**
-* [#86] (https://github.com/opensdmx/rsdmx/issues/86) Wrong column names in Generic Data parser output
-* [#93] (https://github.com/opensdmx/rsdmx/issues/93) Check and remove XML comments
 
 **Data testing** (in addition to embedded data providers)
 * [US Bureau of Labour Statistics](http://download.bls.gov/pub/time.series/sdmx/)
@@ -74,7 +99,7 @@ parameter to ``readSDMX``
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
-**Core improvements**
+**Improvements**
 * [#81] (https://github.com/opensdmx/rsdmx/issues/81) Support for ``CrossSectionalData`` message type
 * [#76] (https://github.com/opensdmx/rsdmx/issues/76) Support for SDMX REST ``dataflow`` resource
 * [#72] (https://github.com/opensdmx/rsdmx/issues/72) Support for REST web-service ``datastructure`` resource
@@ -83,14 +108,14 @@ parameter to ``readSDMX``
 * [#69] (https://github.com/opensdmx/rsdmx/issues/69) Align parameter namings on SDMX web-service specifications
 * [#68] (https://github.com/opensdmx/rsdmx/issues/68) Standardize SDMX REST request builder (for 'data' resources)
 
-**New data providers**
+**Corrections**
+* [#80] (https://github.com/opensdmx/rsdmx/issues/80) Minor bug with multiple namespaces found
+
+**Data providers**
 * [#75] (https://github.com/opensdmx/rsdmx/issues/75) Add ABS (Australia) service provider
 * [#74] (https://github.com/opensdmx/rsdmx/issues/74) Add INSEE (France) service provider
 * [#73] (https://github.com/opensdmx/rsdmx/issues/73) Add NBB (Belgium) service provider
 * [#67] (https://github.com/opensdmx/rsdmx/issues/67) Add UIS (UNESCO) service provider
-
-**Bugs fixing**
-* [#80] (https://github.com/opensdmx/rsdmx/issues/80) Minor bug with multiple namespaces found
 
 **Others**
 * [#9] (https://github.com/opensdmx/rsdmx/issues/9) Oxygenize R documentation
@@ -99,7 +124,7 @@ parameter to ``readSDMX``
 
 [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
-**Core improvements**
+**Improvements**
 * [#45] (https://github.com/opensdmx/rsdmx/issues/45) Enable default data providers and ``readSDMX`` helper method
 * [#65] (https://github.com/opensdmx/rsdmx/issues/65) Add as.data.frame method for DataStructures
 * [#64] (https://github.com/opensdmx/rsdmx/issues/64) SDMXComponents should be optional in DataStructures
