@@ -5,6 +5,9 @@
 **Improvements**
 * [#110] (https://github.com/opensdmx/rsdmx/issues/110) Make readSDMX explicitly check for a 200 HTTP status + follow redirection by default
 
+**Corrections**
+* [#112] (https://github.com/opensdmx/rsdmx/issues/112) readSDMX with provider (SDMXServiceProvider object) argument doesn't work
+
 **Data providers**
 * [#111] (https://github.com/opensdmx/rsdmx/issues/111) Update IMF service provider with new endpoint
 
