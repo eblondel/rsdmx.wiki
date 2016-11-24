@@ -9,6 +9,7 @@
 * [#112] (https://github.com/opensdmx/rsdmx/issues/112) readSDMX with provider (SDMXServiceProvider object) argument doesn't work
 
 **Data providers**
+* [#113] (https://github.com/opensdmx/rsdmx/issues/113) Update ABS.Stats SDMX endpoint
 * [#111] (https://github.com/opensdmx/rsdmx/issues/111) Update IMF service provider with new endpoint
 
 ## **_0.5-6_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
