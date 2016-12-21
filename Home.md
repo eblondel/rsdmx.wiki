@@ -202,7 +202,7 @@ install_github("rsdmx", "opensdmx")
 
 ##### readSDMX as low-level function
 
-The ``readSDMX`` function is then first designed at low-level so it can take as parameters a _url_ (``isURL=TRUE`` by default) or a _file_. So wherever is located the SDMX document, ``readSDMX`` will allow you to read it, as follows:
+The ``readSDMX`` function is then first designed at low-level so it can take as parameters a _url_ (``isURL=TRUE`` by default) or a _file_ (from XML or RData file). So wherever is located the SDMX document, ``readSDMX`` will allow you to read it, as follows:
 
 ```{r, echo = FALSE}
 
@@ -211,6 +211,9 @@ The ``readSDMX`` function is then first designed at low-level so it can take as 
   
   #read a local file
   sdmx <- readSDMX(file = "somelocalfile", isURL = FALSE)
+
+  #read a SDMX object from RData
+  sdmx <- readSDMX(file = "tmp.RData", isRData = TRUE)
 
 ```
 
@@ -315,6 +318,25 @@ Now you know how to add a SDMX provider, you can consider using ``readSDMX`` wit
 ```{r, echo = FALSE}
 sdmx <- readSDMX(agencyId = "MYORG", operation = "data", key="MYSERIE",
                  key="ALL", key.mode="SDMX", start = 2000, end = 2015)
+```
+
+##### Save & Reload SDMX R objects
+
+It is possible to save SDMX R objects as RData file (.RData, .rda, .rds), to then
+be able to reload them into the R session. It could be of added value for users that
+want to keep their SDMX objects in R data files, but also for fast loading of large SDMX
+objects (e.g. DSD objects) for use in statistical analyses and R-based web-applications.
+
+To save a SDMX R object to RData file:
+
+```{r, echo = FALSE}
+saveSDMX(sdmx, "tmp.RData")
+```
+
+To reload a SDMX R object from RData file:
+
+```{r, echo = FALSE}
+readSDMX("tmp.RData", isRData = TRUE)
 ```
 
 The following sections will show you how to query SDMX documents, by using ``readSDMX`` in different ways: either for _local_ or _remote_ files, using ``readSDMX`` as low-level or with the helpers.
@@ -436,25 +458,6 @@ codelist <- as.data.frame(slot(dsd, "codelists"), codelistId = "CL_TABLE1_FLOWS"
 
 #get concepts from DSD
 concepts <- as.data.frame(slot(dsd, "concepts"))
-```
-
-##### Save & Reload SDMX R objects
-
-It is possible to save SDMX R objects as RData file (.RData, .rda, .rds), to then
-be able to reload them into the R session. It could be of added value for users that
-want to keep their SDMX objects in R data files, but also for fast loading of large SDMX
-objects (e.g. DSD objects) for use in statistical analyses and R-based web-applications.
-
-To save a SDMX R object to RData file:
-
-```{r, echo = FALSE}
-saveSDMX(sdmx, "tmp.RData")
-```
-
-To reload a SDMX R object from RData file:
-
-```{r, echo = FALSE}
-readSDMX("tmp.RData", isRData = TRUE)
 ```
 
 <a name="usecases"/>
