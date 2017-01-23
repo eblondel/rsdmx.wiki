@@ -3,12 +3,16 @@
 ## **_0.5-7_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Improvements**
+* [#117] ((https://github.com/opensdmx/rsdmx/issues/117) readSDMX support of new ``providerKey`` optional argument
 * [#110] (https://github.com/opensdmx/rsdmx/issues/110) Make readSDMX explicitly check for a 200 HTTP status + follow redirection by default
 
 **Corrections**
 * [#112] (https://github.com/opensdmx/rsdmx/issues/112) readSDMX with provider (SDMXServiceProvider object) argument doesn't work
 
 **Data providers**
+* [#118] (https://github.com/opensdmx/rsdmx/issues/118) Add new UIS2 (UNESCO new API) SDMX service endpoint 
+* [#115] (https://github.com/opensdmx/rsdmx/issues/115) Add NOMIS UK SDMX Service provider (basic support)
+* [#114] (https://github.com/opensdmx/rsdmx/issues/114) Add Widukind (International Economics Database) SDMX service provider
 * [#113] (https://github.com/opensdmx/rsdmx/issues/113) Update ABS.Stats SDMX endpoint
 * [#111] (https://github.com/opensdmx/rsdmx/issues/111) Update IMF service provider with new endpoint
 
