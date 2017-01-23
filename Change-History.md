@@ -4,6 +4,7 @@
 
 **Improvements**
 * [#117] (https://github.com/opensdmx/rsdmx/issues/117) readSDMX support of new ``providerKey`` optional argument
+* [#116] (https://github.com/opensdmx/rsdmx/issues/116) Add saveSDMX utility function & readSDMX support for RData
 * [#110] (https://github.com/opensdmx/rsdmx/issues/110) Make readSDMX explicitly check for a 200 HTTP status + follow redirection by default
 
 **Corrections**
