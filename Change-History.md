@@ -2,6 +2,9 @@
 
 ## **_0.5-8_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
 
+**Improvements**
+* [#122] (https://github.com/opensdmx/rsdmx/issues/122) Allow DSD association if only codelists are provided in DSD
+
 **Corrections**
 * [#120] (https://github.com/opensdmx/rsdmx/issues/120) Data parsers fail in case of numeric value "," decimal separator 
 * [#119] (https://github.com/opensdmx/rsdmx/issues/119) Issue with GenericData XML parser when one data dimension
