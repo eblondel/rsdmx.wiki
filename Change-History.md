@@ -4,6 +4,7 @@
 
 **Improvements**
 * [#122] (https://github.com/opensdmx/rsdmx/issues/122) Allow DSD association if only codelists are provided in DSD
+* [#121] (https://github.com/opensdmx/rsdmx/issues/121) Allow DSD association when codelists are embedded with dataset
 
 **Corrections**
 * [#120] (https://github.com/opensdmx/rsdmx/issues/120) Data parsers fail in case of numeric value "," decimal separator 
