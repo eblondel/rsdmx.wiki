@@ -24,22 +24,22 @@ Do you use ``rsdmx``? your feedback is welcome! You may consider to:
 [**1. Overview & Vision**](#package_overview)<br/>
 [**2. Package status**](#package_status)<br/>
 [**3. Success stories**](#success_stories)<br/>
-[3.1 Inventory of Data Sources](#success_datasources)<br/>
-[3.2 Projects using rsdmx](#success_projects)<br/>
+&nbsp;&nbsp;&nbsp;[3.1 Inventory of Data Sources](#success_datasources)<br/>
+&nbsp;&nbsp;&nbsp;[3.2 Projects using rsdmx](#success_projects)<br/>
 [**4. Credits**](#package_credits)<br/>
 [**5. Fundings**](#package_development_funding)<br/>
 [**6. User guide**](#user_guide)<br/>
-[6.1 Install rsdmx](#install_guide)<br/>
-[6.2 readSDMX](#readSDMX)<br/>
-[6.2 Examples](#examples)<br/>
-[6.3 Community use cases](#usecases)<br/>
-[6.4 R documentation](#R_doc)<br/>
-[6.5 User mailing list](#mailinglist_user)<br/>
+&nbsp;&nbsp;&nbsp;[6.1 Install rsdmx](#install_guide)<br/>
+&nbsp;&nbsp;&nbsp;[6.2 readSDMX](#readSDMX)<br/>
+&nbsp;&nbsp;&nbsp;[6.2 Examples](#examples)<br/>
+&nbsp;&nbsp;&nbsp;[6.3 Community use cases](#usecases)<br/>
+&nbsp;&nbsp;&nbsp;[6.4 R documentation](#R_doc)<br/>
+&nbsp;&nbsp;&nbsp;[6.5 User mailing list](#mailinglist_user)<br/>
 [**7. Developer guide**](#developer_guide)<br/>
-[7.1 How to contribute](#package_contributions)<br/>
-[7.2 Unit tests](#package_unit_tests)<br/>
-[7.3 Build tests](#package_build_tests)<br/>
-[7.4 Developers mailing list](#mailinglist_dev)<br/>
+&nbsp;&nbsp;&nbsp;[7.1 How to contribute](#package_contributions)<br/>
+&nbsp;&nbsp;&nbsp;[7.2 Unit tests](#package_unit_tests)<br/>
+&nbsp;&nbsp;&nbsp;[7.3 Build tests](#package_build_tests)<br/>
+&nbsp;&nbsp;&nbsp;[7.4 Developers mailing list](#mailinglist_dev)<br/>
 [**8. Issue reporting**](#package_issues)<br/>
 
 <a name="package_overview"/>
