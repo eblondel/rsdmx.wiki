@@ -3,6 +3,7 @@
 ## **_0.5-8_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Improvements**
+* [#123] (https://github.com/opensdmx/rsdmx/issues/123) Replace invalid XML entities prior to XML parsing
 * [#122] (https://github.com/opensdmx/rsdmx/issues/122) Allow DSD association if only codelists are provided in DSD
 * [#121] (https://github.com/opensdmx/rsdmx/issues/121) Allow DSD association when codelists are embedded with dataset
 
