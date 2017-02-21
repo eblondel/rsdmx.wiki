@@ -1,6 +1,6 @@
 # **[rsdmx 0.5] (https://github.com/opensdmx/rsdmx/issues?milestone=5)** - ONGOING
 
-## **_0.5-8_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-submitted-orange.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.5-8_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Improvements**
 * [#123] (https://github.com/opensdmx/rsdmx/issues/123) Replace invalid XML entities prior to XML parsing
