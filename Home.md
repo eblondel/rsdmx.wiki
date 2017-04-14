@@ -43,6 +43,7 @@ Do you use ``rsdmx``? your feedback is welcome! You may consider to:
 [**8. Issue reporting**](#package_issues)<br/>
 
 <a name="package_overview"/>
+
 ### 1. Overview and vision
 ***
 
@@ -80,6 +81,7 @@ Currently, each main SDMX R object instantiated according to the SDMX-ML documen
 Moreover, reading SDMX-ML is one thing, but discovering and accessing SDMX data from web-services is another. Not all people know how to use SDMX web-services and related web protocols, and it is not necessarily straighforward for a user to prepare a SDMX query to get only the data he wants. _A future vision_ of the package is to extend the role of _SDMX format abstraction library_ to a _SDMX web-service R interface_, to facilitate the data discovery and data access for the R end-user.
 
 <a name="package_status"/>
+
 ### 2. Development status
 ***
 The package currently allows to read SDMX ``datasets``, and ``data structure definitions (DSD)`` (including ``concepts``, ``codelists`` and ``data structures``. For datasets, t has been successfully tested on both SDMX 1.0 (``CompactData``), 2.0 (``GenericData`` and ``CompactData`` types) and 2.1 (``GenericData``).
@@ -93,12 +95,14 @@ Check the [Change History] (https://github.com/opensdmx/rsdmx/wiki/Change-Histor
 Check also the [**success stories**](#success_stories) to see how and where **rsdmx** is used!
 
 <a name="success_stories"/>
+
 ### 3. Success stories
 ***
 
 While the **rsdmx** is still growing, it is worth mentioning that its user community is growing, and positive feedback and acknowledgments were provided about its use. Support was provided to users either by supplying examples and help or even by improving the package (enhancements, bug fixing).
 
 <a name="success_datasources"/>
+
 #### 3.1 Inventory of Data Sources
 
 As success stories, the **rsdmx** package was used as SDMX data abstraction library in multiple both **international** and **regional** data sources, listed here below:
@@ -149,6 +153,7 @@ Name | SDMX Web resource | Embedded web-service interface
 KNOEMA Knowledge Plateform|[Link](http://knoema.fr/dev/opendata/sdmx)|yes
 
 <a name="success_projects"/>
+
 #### 3.2 Projects using rsdmx
 
 The ``rsdmx`` package has also been used in the following projects:
@@ -157,6 +162,7 @@ The ``rsdmx`` package has also been used in the following projects:
 * [**Live Labour Force**](http://hackerspace.govhack.org/content/live-labour-force) project, to allow reading SDMX datasets from the Australian Bureau of Statistics (ABS) portal (ABS.Stat). The project won the first prize in the category _Best Statistical Storytelling with ABS.Stat (API)_ at the [Australian GovHack 2014 edition](http://www.govhack.org/2014-winners).
 
 <a name="package_credits"/>
+
 ### 4. Credits
 ***
 
@@ -165,6 +171,7 @@ Did you use ``rsdmx`` in your work?
 We would be very grateful if you can add a citation in your published work. By citing ``rsdmx``, beyond acknowledging the work, you contribute to make it more visible and guarantee its growing and sustainability. For this, please use the DOI [![DOI](https://zenodo.org/badge/5183/opensdmx/rsdmx.svg)](http://dx.doi.org/10.5281/zenodo.31805)
 
 <a name="package_development_funding"/>
+
 ### 5. Project Fundings
 ***
 
@@ -181,10 +188,12 @@ Enhancement | Description | Ticket
 **SDMX-ML ``writeSDMX`` support** | Supporting a SDMX-ML document writer in R, to faciliate SDMX data exchange for R users.
 
 <a name="user_guide"/>
+
 ### 6. User guide
 ***
 
 <a name="install_guide"/>
+
 #### 6.1 How to install RSDMX in R
 
 The package installation requires at least R 2.15 and installing the devtools package
@@ -198,6 +207,7 @@ install_github("rsdmx", "opensdmx")
 ```
 
 <a name="readSDMX"/>
+
 #### 6.2 readSDMX & helper functions
 ***
 
@@ -462,6 +472,7 @@ concepts <- as.data.frame(slot(dsd, "concepts"))
 ```
 
 <a name="usecases"/>
+
 #### 6.4 Community use cases
 
 Description | Link
@@ -470,11 +481,13 @@ A good introduction to the SDMX standard and the use of [rsdmx](https://github.c
 A nice example on how to use [rsdmx](https://github.com/opensdmx/rsdmx) to extract multiple SDMX unemployment timeseries, merge them and then display statistics in graphs & maps | [Link](https://github.com/rbagd/eu-unemployment)
 
 <a name="R_doc"/>
+
 #### 6.5 R package documentation
 
 The package embedds R documentation accessible from the R console (e.g. doing ``?readSDMX``), or as PDF documentation available, once installed, in the package directory.
 
 <a name="mailinglist_user"/>
+
 #### 6.6 User mailing list
 
 A google group / mailing list is available for users here: [https://groups.google.com/forum/#!forum/rsdmx](https://groups.google.com/forum/#!forum/rsdmx)
@@ -484,10 +497,12 @@ To send a post, use: [rsdmx@googlegroups.com](rsdmx@googlegroups.com)
 To unsubscribe, send an email to: [rsdmx+unsubscribe@googlegroups.com](rsdmx+unsubscribe@googlegroups.com)
 
 <a name="developer_guide"/>
+
 ### 7. Developer guide
 ***
 
 <a name="package_contributions"/>
+
 #### 7.1 How to contribute
 
 Here some guidelines how to contribute to the package:
@@ -498,6 +513,7 @@ Here some guidelines how to contribute to the package:
 * once you commited all the work, with a successfull package building made with ``R CMD check``, you can do a pull request
 
 <a name="package_unit_tests"/>
+
 #### 7.2 Unit tests
 * Each new feature should be accompanied with unit tests, by using the ```testthat``` R package.
 * For each R-script file named ```script.R```, a correspond test file should be created in ```tests/testthat``` directory, using the writing convention ```test_<script>.R```
@@ -518,11 +534,13 @@ test_that("Test2",{
 })
 ```
 <a name="package_build_tests"/>
+
 #### 7.3 Build tests
 * After any modification of the source code (bug fix, enhancement, added feature), a package build should be tested by the developer using the command ```R CMD check``` (requires installation of an R instance and RTools). The option ``--as-cran`` should be enabled to ensure the updated package will be later accepted by [CRAN](http://cran.r-project.org/). Such program will run a set of check operations required for a proper package build, including the unit tests.
 * In order to guarantee a proper R package build, the R CMD check will be performed automatically after each commit, through Travis Continuous Integration (see [https://travis-ci.org/opensdmx/rsdmx](https://travis-ci.org/opensdmx/rsdmx)). This second build test is required to ensure users will be able to successfully install the package from Github.
 
 <a name="mailinglist_dev"/>
+
 #### 7.4 Developers mailing list
 
 A google group / mailing list is available for discussing developments here: [https://groups.google.com/forum/#!forum/rsdmx-dev](https://groups.google.com/forum/#!forum/rsdmx)
@@ -533,6 +551,7 @@ To unsubscribe, send an email to: [rsdmx-dev+unsubscribe@googlegroups.com](rsdmx
 
 
 <a name="package_issues"/>
+
 ### 8. Issue reporting
 ***
 
