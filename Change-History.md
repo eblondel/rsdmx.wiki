@@ -89,7 +89,7 @@ parameter to ``readSDMX``
 * [#90](https://github.com/opensdmx/rsdmx/issues/90) Add [UNDATA](http://data.un.org/WS/rest) data provider (UNSD)
 * [#87](https://github.com/opensdmx/rsdmx/issues/87) Add [INEGI](http://www.snieg.mx/opendata/NSIRestService) (Mexico) service provider
 * [#82](https://github.com/opensdmx/rsdmx/issues/82) Add [KNOEMA](http://knoema.fr/api/1.0/sdmx) service provider
-* Update IMF web-service connector with new endpoint (http://dataservices.imf.org/REST/SDMX_XML.svc)
+* Update IMF web-service connector with new [endpoint](http://dataservices.imf.org/REST/SDMX_XML.svc)
 
 **Data testing** (in addition to embedded data providers)
 * [US Bureau of Labour Statistics](http://download.bls.gov/pub/time.series/sdmx/)
