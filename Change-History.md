@@ -1,4 +1,4 @@
-# **[rsdmx 0.5] (https://github.com/opensdmx/rsdmx/issues?milestone=5)** - ONGOING
+# **[rsdmx 0.5](https://github.com/opensdmx/rsdmx/issues?milestone=5)** - ONGOING
 
 ## **_0.5-8_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
@@ -128,7 +128,7 @@ parameter to ``readSDMX``
 **Others**
 * [#66] (https://github.com/opensdmx/rsdmx/issues/66) Make the vignette part of the package build
 
-# **[rsdmx 0.4] (https://github.com/opensdmx/rsdmx/issues?milestone=4)**
+# **[rsdmx 0.4](https://github.com/opensdmx/rsdmx/issues?milestone=4)**
 
 ## **_0.4-7_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
@@ -172,7 +172,7 @@ parameter to ``readSDMX``
 * [#32] (https://github.com/opensdmx/rsdmx/issues/32) improve ``CompactData`` as.data.frame method
 * [#31] (https://github.com/opensdmx/rsdmx/issues/31) improve XML namespaces resolving
 
-# **[rsdmx 0.3] (https://github.com/opensdmx/rsdmx/issues?milestone=3&state=closed)**
+# **[rsdmx 0.3](https://github.com/opensdmx/rsdmx/issues?milestone=3&state=closed)**
 
 * [#30] (https://github.com/opensdmx/rsdmx/issues/30) Submit package to CRAN
 * [#22] (https://github.com/opensdmx/rsdmx/issues/22) Support for DataStructureDefinition (DSD)
@@ -189,7 +189,7 @@ parameter to ``readSDMX``
 * [#15] (https://github.com/opensdmx/rsdmx/issues/15) Add 1st support for SDMX 2.1 schema (with tests based Eurostat)
 * [#14] (https://github.com/opensdmx/rsdmx/pull/14) Add tests for Eurostat data
 
-# **[rsdmx 0.2] (https://github.com/opensdmx/rsdmx/issues?milestone=2&state=closed)**
+# **[rsdmx 0.2](https://github.com/opensdmx/rsdmx/issues?milestone=2&state=closed)**
 
 * [#13] (https://github.com/opensdmx/rsdmx/issues/13) Support series without observations (absence data)
 * [#12] (https://github.com/opensdmx/rsdmx/issues/12) Fix ``version.SDMXSchema`` parser function
@@ -197,7 +197,7 @@ parameter to ``readSDMX``
 * [#10] (https://github.com/opensdmx/rsdmx/issues/10) Implement SDMX ``ComplexData`` parser
 * [#8] (https://github.com/opensdmx/rsdmx/issues/8) Make available R documentation
 
-# **[rsdmx 0.1] (https://github.com/opensdmx/rsdmx/issues?milestone=1&state=closed)**
+# **[rsdmx 0.1](https://github.com/opensdmx/rsdmx/issues?milestone=1&state=closed)**
 
 * [#7] (https://github.com/opensdmx/rsdmx/issues/7) Set-up a R Unit testing approach with ``testthat``
 * [#6](https://github.com/opensdmx/rsdmx/issues/6) ``SDMXDataSet`` ``as.data.frame`` function does not work with data having no NS prefix
