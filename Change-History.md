@@ -2,6 +2,12 @@
 
 ## **_0.5-9_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-topublish-red.svg)](https://cran.r-project.org/package=rsdmx)
 
+**Improvements**
+* [#129](https://github.com/opensdmx/rsdmx/issues/129) Support of OrganisationSchemes type
+* [#128](https://github.com/opensdmx/rsdmx/issues/128) Support of AgencyScheme type
+* [#127](https://github.com/opensdmx/rsdmx/issues/127) Support of Agency type
+
+**Corrections**
 * [#126](https://github.com/opensdmx/rsdmx/issues/126) readSDMX parsing issues with CANSIM Statistics Canada
 
 ## **_0.5-8_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
