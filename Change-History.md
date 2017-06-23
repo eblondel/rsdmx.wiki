@@ -10,6 +10,9 @@
 **Corrections**
 * [#126](https://github.com/opensdmx/rsdmx/issues/126) readSDMX parsing issues with CANSIM Statistics Canada
 
+**Data providers**
+* [#130](https://github.com/opensdmx/rsdmx/issues/130) Update INSEE SDMX endpoint
+
 ## **_0.5-8_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Improvements**
