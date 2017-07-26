@@ -1,6 +1,6 @@
 # **[rsdmx 0.5](https://github.com/opensdmx/rsdmx/issues?milestone=5)** - ONGOING
 
-## **_0.5-9_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-topublish-red.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.5-9_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-submitted-orange.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Improvements**
 * [#129](https://github.com/opensdmx/rsdmx/issues/129) Support of OrganisationSchemes type
