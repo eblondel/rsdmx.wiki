@@ -1,5 +1,10 @@
 # **[rsdmx 0.5](https://github.com/opensdmx/rsdmx/issues?milestone=5)** - ONGOING
 
+## **_0.5-10_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
+
+**Corrections**
+* [#132](https://github.com/opensdmx/rsdmx/issues/132) Parsing of MessageGroup fails in listing seriesKeys
+
 ## **_0.5-9_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Improvements**
