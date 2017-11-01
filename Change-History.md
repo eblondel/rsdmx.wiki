@@ -1,6 +1,6 @@
 # **[rsdmx 0.5](https://github.com/opensdmx/rsdmx/issues?milestone=5)** - ONGOING
 
-## **_0.5-10_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
+## **_0.5-10_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-submitted-yellow.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Corrections**
 * [#133](https://github.com/opensdmx/rsdmx/issues/133) Error converting SDMX objects without time series structure to data.frame
