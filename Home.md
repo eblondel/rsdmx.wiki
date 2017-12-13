@@ -428,7 +428,8 @@ head(stats)
 
 A similar use case is the download of ``SDMX`` data and metadata from the [UN data portal](http://data.un.org/Host.aspx?Content=API). For information, in such case, the ``XML`` files are wrapped in a ``SOAP`` request response, however ``rsdmx`` provides a convenience mechanism to detect and read the embedded ``SDMX-ML`` message.
 
-**SDMX Concepts**
+##### SDMX Concepts
+
 * Read concept schemes from [FAO data portal](http://data.fao.org/sdmx/index.html)
 ```R
 csUrl <- "http://data.fao.org/sdmx/registry/conceptscheme/FAO/ALL/LATEST/?detail=full&references=none&version=2.1"
@@ -437,7 +438,8 @@ csdf <- as.data.frame(csobj)
 head(csdf)
 ```
 
-**SDMX Codelists**
+##### SDMX Codelists
+
 * Read codelists from [FAO data portal](http://data.fao.org/sdmx/index.html)
 ```R
 clUrl <- "http://data.fao.org/sdmx/registry/codelist/FAO/CL_FAO_MAJOR_AREA/0.1"
@@ -446,8 +448,9 @@ cldf <- as.data.frame(clobj)
 head(cldf)
 ```
 
-**Data Structures (Key Families)**
-*Read the complete list of data structures (or key families) from the [OECD StatExtracts portal](http://stats.oecd.org)
+#####Data Structures (Key Families)
+
+* Read the complete list of data structures (or key families) from the [OECD StatExtracts portal](http://stats.oecd.org)
 
 ```R
 dsUrl <- "http://stats.oecd.org/restsdmx/sdmx.ashx/GetDataStructure/ALL"
@@ -456,7 +459,8 @@ dsdf <- as.data.frame(ds)
 head(dsdf)
 ```
 
-**SDMX DataStructureDefinition (DSD)**
+##### SDMX DataStructureDefinition (DSD)
+
 * Read a complete DSD from [OECD StatExtracts portal](http://stats.oecd.org)
 ```R
 dsdUrl <- "http://stats.oecd.org/restsdmx/sdmx.ashx/GetDataStructure/TABLE1"
