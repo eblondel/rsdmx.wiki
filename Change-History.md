@@ -1,5 +1,13 @@
 # **[rsdmx 0.5](https://github.com/opensdmx/rsdmx/issues?milestone=5)** - ONGOING
 
+## **_0.5-11_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
+
+**Corrections**
+* [#139](https://github.com/opensdmx/rsdmx/issues/139) Error in curlPerform: embedded nul in string
+
+**Data providers**
+* [#138](https://github.com/opensdmx/rsdmx/issues/138) Estonian statistics service provider
+
 ## **_0.5-10_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Corrections**
