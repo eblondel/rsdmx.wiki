@@ -5,7 +5,12 @@
 **Corrections**
 * [#139](https://github.com/opensdmx/rsdmx/issues/139) Error in curlPerform: embedded nul in string
 
+**Enhancements**
+* [#140](https://github.com/opensdmx/rsdmx/issues/140) Manage error status 301 (Moved permanently) to redirect SDMX requests
+* [#142](https://github.com/opensdmx/rsdmx/issues/142) Enhance GenericData for observations without Series
+
 **Data providers**
+* [#141](https://github.com/opensdmx/rsdmx/issues/141) Lithuania statistics service provider
 * [#138](https://github.com/opensdmx/rsdmx/issues/138) Estonian statistics service provider
 
 ## **_0.5-10_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
