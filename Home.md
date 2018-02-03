@@ -135,7 +135,7 @@ Country | Name | SDMX Web resource | Embedded web-service interface
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/est.svg"/> Estonia|Estonia Statistics|[Link](http://andmebaas.stat.ee)|yes
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/fra.svg"/> France|Banque de France|[Link](http://webstat.banque-france.fr/en/)|no
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/fra.svg"/> France|Institut National de la Statistique et des Etudes Economiques (INSEE)|[Link](http://www.bdm.insee.fr/bdm2/statique?page=sdmx)|yes
-<img alt="rsdmx" width=25 src="https://restcountries.eu/data/fra.svg"/> Italy|Istituto nazionale di statistica|[Link](http://www.istat.it/)|yes
+<img alt="rsdmx" width=25 src="https://restcountries.eu/data/ita.svg"/> Italy|Istituto nazionale di statistica|[Link](http://www.istat.it/)|yes
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/ltu.svg"/> Lithuania|Lithuanian Department of Statistics|[Link](https://osp.stat.gov.lt/en/rdb-rest)|yes
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/mex.svg"/> Mexico|Sistema Nacional de Información Estadística y Geográfica de México (SNIEG)|[Link](http://www.inegi.org.mx/inegi/contenidos/servicios/sdmx/#/reference-guide)|yes
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/nld.svg"/> Netherlands|De Nederlandsche Bank|[Link](http://www.dnb.nl/en/statistics/statistics-dnb/key-statistics-dutch-economy/national-summary-data-page-sdds/)|no
