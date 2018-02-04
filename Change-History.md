@@ -3,6 +3,7 @@
 ## **_0.5-11_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-red.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Corrections**
+* [#143](https://github.com/opensdmx/rsdmx/issues/143) Generic data parser / as.data.frame(), error when no obs Key values
 * [#139](https://github.com/opensdmx/rsdmx/issues/139) Error in curlPerform: embedded nul in string
 
 **Enhancements**
