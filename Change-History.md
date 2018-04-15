@@ -1,5 +1,14 @@
 # **[rsdmx 0.5](https://github.com/opensdmx/rsdmx/issues?milestone=5)** - ONGOING
 
+##**_0.5-12_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-orange.svg)](https://cran.r-project.org/package=rsdmx)
+
+**Corrections**
+* [#146](https://github.com/opensdmx/rsdmx/issues/146) Error with SDMXComponents as.data.frame with no concept dimensions
+* [#145](https://github.com/opensdmx/rsdmx/issues/145) ConceptSchemes - No parsing of codelist id in case of core representation
+
+**Enhancements**
+* [#144](https://github.com/opensdmx/rsdmx/issues/144) Handle SDMX code names AND description
+
 ## **_0.5-11_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Corrections**
