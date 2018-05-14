@@ -3,6 +3,7 @@
 ## **_0.5-12_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unpublished-orange.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Corrections**
+* [#147](https://github.com/opensdmx/rsdmx/issues/148) Error with SDMXComponents as.data.frame with missing attributes
 * [#146](https://github.com/opensdmx/rsdmx/issues/146) Error with SDMXComponents as.data.frame with no concept dimensions
 * [#145](https://github.com/opensdmx/rsdmx/issues/145) ConceptSchemes - No parsing of codelist id in case of core representation
 
