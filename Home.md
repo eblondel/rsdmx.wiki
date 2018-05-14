@@ -139,6 +139,7 @@ Country | Name | SDMX Web resource | Embedded web-service interface
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/ltu.svg"/> Lithuania|Lithuanian Department of Statistics|[Link](https://osp.stat.gov.lt/en/rdb-rest)|yes
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/mex.svg"/> Mexico|Sistema Nacional de Información Estadística y Geográfica de México (SNIEG)|[Link](http://www.inegi.org.mx/inegi/contenidos/servicios/sdmx/#/reference-guide)|yes
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/nld.svg"/> Netherlands|De Nederlandsche Bank|[Link](http://www.dnb.nl/en/statistics/statistics-dnb/key-statistics-dutch-economy/national-summary-data-page-sdds/)|no
+<img alt="rsdmx" width=25 src="https://restcountries.eu/data/omn.svg"/> Sultanate of Oman|National Center For Statistics & Information|[Link](https://data.gov.om/gttddwf/how-to-retrieve-data)|yes
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/esp.svg"/> Spain|Instituto Nacional de Estadística (España)|[Link](http://www.ine.es/fmi/nsdp.htm)|no
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/rus.svg"/> Russia|Government Statistics (Russian Federation)|[Link](https://www.fedstat.ru/)|no
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/swe.svg"/> Sweden|Statistics Sweden|[Link](http://www.scb.se/en_/Finding-statistics/Thematic-areas/Economic-statistics/SDDS-Plus-Economic-and-financial-data/)|no
