@@ -9,6 +9,9 @@
 **Enhancements**
 * [#144](https://github.com/opensdmx/rsdmx/issues/144) Handle SDMX code names AND description
 
+**Data providers**
+* [#147](https://github.com/opensdmx/rsdmx/issues/147) NCSI Oman Statistics service provider
+
 ## **_0.5-11_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Corrections**
