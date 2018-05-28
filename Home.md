@@ -145,6 +145,8 @@ Country | Name | SDMX Web resource | Embedded web-service interface
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/swe.svg"/> Sweden|Statistics Sweden|[Link](http://www.scb.se/en_/Finding-statistics/Thematic-areas/Economic-statistics/SDDS-Plus-Economic-and-financial-data/)|no
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/che.svg"/> Switzerland|Swiss Statistics (classifications)|[Link](http://www.bfs.admin.ch/bfs/portal/en/index/infothek/nomenklaturen/sdmx.html)|no
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/gbr.svg"/> UK|UK's Office of National Statistics (ONS)|[Link](https://www.ons.gov.uk/ons/apiservice/web/apiservice/home)|no
+<img alt="rsdmx" width=25 src="https://restcountries.eu/data/gbr.svg"/> UK|UK's official labour market statistics (NOMIS) |[Link](https://www.nomisweb.co.uk/)|yes
+<img alt="rsdmx" width=25 src="https://restcountries.eu/data/gbr.svg"/> UK|UK Data Service (UKDS)|[Link](https://stats.ukdataservice.ac.uk/guides/guides/api-guide-SDMX-ML.pdf)|yes
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/usa.svg"/> USA|US Federal Reserve|[Link](http://www.federalreserve.gov/)|no
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/usa.svg"/> USA|Federal Reserval Bank of New York|[Link](https://www.newyorkfed.org/xml/index.html)|no
 <img alt="rsdmx" width=25 src="https://restcountries.eu/data/usa.svg"/> USA|Bureau of Labour Statistics|[Link](http://download.bls.gov/pub/time.series/sdmx/)|no
