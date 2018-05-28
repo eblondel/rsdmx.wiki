@@ -13,6 +13,7 @@
 
 **Data providers**
 * [#147](https://github.com/opensdmx/rsdmx/issues/147) NCSI Oman Statistics service provider
+* [#150](https://github.com/opensdmx/rsdmx/issues/150) UK Data Service - UKDS service provider
 
 ## **_0.5-11_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
