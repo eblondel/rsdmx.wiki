@@ -10,6 +10,7 @@
 
 **Enhancements**
 * [#144](https://github.com/opensdmx/rsdmx/issues/144) Handle SDMX code names AND description
+* [#152](https://github.com/opensdmx/rsdmx/issues/152) Add http status code 302 in case of service provider redirecting URLs
 
 **Data providers**
 * [#147](https://github.com/opensdmx/rsdmx/issues/147) NCSI Oman Statistics service provider
