@@ -1,5 +1,15 @@
 # **[rsdmx 0.5](https://github.com/opensdmx/rsdmx/issues?milestone=5)** - ONGOING
 
+## **_0.5-13_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unavailable-orange.svg)](https://cran.r-project.org/package=rsdmx)
+
+**Corrections**
+
+**Enhancements**
+* [#154](https://github.com/opensdmx/rsdmx/issues/154) Issue with as.data.frame with labels=TRUE on Statistics Canada datasets
+
+**Data providers**
+* [#156](https://github.com/opensdmx/rsdmx/issues/156) World Bank service provider
+
 ## **_0.5-12_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
 **Corrections**
