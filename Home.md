@@ -119,7 +119,7 @@ Organisation for Economic Co-operation and Development (OECD)| [Link](http://sta
 EUROSTAT|[Link](http://ec.europa.eu/eurostat/web/sdmx-web-services/rest-sdmx-2.1)|yes
 European Central Bank (ECB)|[Link](https://sdw-wsrest.ecb.europa.eu)|yes
 International Monetary Fund (IMF)|[Link](https://sdmxcentral.imf.org/rest-get.html)|yes
-World Bank|[Link](http://databank.worldbank.org/data/home.aspx)|no
+World Bank|[Link](http://databank.worldbank.org/data/home.aspx)|yes
 World Integrated Trade Solution|[Link](http://wits.worldbank.org/about_wits.html)|yes
 Bank for International Settlements|[Link](http://stats.bis.org/bis-stats-tool/org.bis.stats.ui.StatsApplication/StatsApplication.html)|no
 
