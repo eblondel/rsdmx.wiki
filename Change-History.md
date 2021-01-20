@@ -6,11 +6,11 @@
 
 **Enhancements**
 
-*[#157](https://github.com/opensdmx/rsdmx/issues/157) Switch from RCurl to httr for SDMX requests
+* [#157](https://github.com/opensdmx/rsdmx/issues/157) Switch from RCurl to httr for SDMX requests
 
 **Data providers**
 
-*[#164](https://github.com/opensdmx/rsdmx/issues/164) Pacific Data Hub data provider
+* [#164](https://github.com/opensdmx/rsdmx/issues/164) Pacific Data Hub data provider
 
 # **[rsdmx 0.5](https://github.com/opensdmx/rsdmx/issues?milestone=5)**
 
