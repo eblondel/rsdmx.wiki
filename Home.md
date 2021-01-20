@@ -121,6 +121,7 @@ European Central Bank (ECB)|[Link](https://sdw-wsrest.ecb.europa.eu)|yes
 International Monetary Fund (IMF)|[Link](https://sdmxcentral.imf.org/rest-get.html)|yes
 World Bank|[Link](http://databank.worldbank.org/data/home.aspx)|yes
 World Integrated Trade Solution|[Link](http://wits.worldbank.org/about_wits.html)|yes
+Pacific Data Hub[[Link](https://pacificdata.org/)|yes
 Bank for International Settlements|[Link](http://stats.bis.org/bis-stats-tool/org.bis.stats.ui.StatsApplication/StatsApplication.html)|no
 
 * **national** data sources:
