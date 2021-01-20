@@ -1,4 +1,18 @@
-# **[rsdmx 0.5](https://github.com/opensdmx/rsdmx/issues?milestone=5)** - ONGOING
+# **[rsdmx 0.6](https://github.com/opensdmx/rsdmx/issues?milestone=6)**
+
+## **_0.6-0_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-unavailable-orange.svg)](https://cran.r-project.org/package=rsdmx)
+
+**Corrections**
+
+**Enhancements**
+
+*[#157](https://github.com/opensdmx/rsdmx/issues/157) Switch from RCurl to httr for SDMX requests
+
+**Data providers**
+
+*[#164](https://github.com/opensdmx/rsdmx/issues/164) Pacific Data Hub data provider
+
+# **[rsdmx 0.5](https://github.com/opensdmx/rsdmx/issues?milestone=5)**
 
 ## **_0.5-13_** | [![CRAN_Status_Badge](https://img.shields.io/badge/CRAN-published-blue.svg)](https://cran.r-project.org/package=rsdmx)
 
