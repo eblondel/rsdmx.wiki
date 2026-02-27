@@ -202,14 +202,13 @@ Enhancement | Description | Ticket
 
 #### 6.1 How to install RSDMX in R
 
-The package installation requires at least R 2.15 and installing the devtools package
+The package installation requires at least R 2.15 and installing the `remotes` package
 ```
-install.packages("devtools")
+install.packages("remotes")
 ```
-Once the devtools package loaded, you can use the install_github as follows:
+Once the `remotes` package loaded, you can use the `install_github` as follows:
 ```R
-require("devtools")
-install_github("rsdmx", "opensdmx")
+remotes::install_github("eblondel/rsdmx")
 ```
 
 <a name="readSDMX"/>
